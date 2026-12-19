@@ -12,7 +12,7 @@ const icons={
   menu:'<path d="M4 7h16M4 12h16M4 17h16"/>'
 };
 const icon=name=>'<svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[name]+'</svg>';
-const mark='<svg class="radar-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#3974F5"/><circle cx="20" cy="20" r="12" stroke="white" stroke-width="1.5" opacity=".55"/><circle cx="20" cy="20" r="7" stroke="white" stroke-width="1.5" opacity=".75"/><path d="M20 20 29 11" stroke="white" stroke-width="2.2" stroke-linecap="round"/><circle cx="20" cy="20" r="2.5" fill="white"/><circle cx="27" cy="24" r="2" fill="#A9DFFF"/></svg>';
+const mark='<svg class="radar-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#171717"/><path d="M9 29 18 10h4l9 19h-5l-2-5H16l-2 5H9Zm9-9h5l-2.5-6L18 20Z" fill="#fff"/></svg>';
 const groups=[
   ["Справочник",[["catalog","Каталог","./#catalog"],["models","Модели","models.html"],["quota","Бонусы и квоты","quotas.html"],["news","Обновления","news.html"]]],
   ["Рабочая область",[["saved","Избранное","./#saved"],["compare","Сравнение","./#compare"]]],
