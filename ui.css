@@ -360,3 +360,15 @@ dialog{border-radius:18px;box-shadow:0 18px 65px #00000040;padding:22px}
   .entry-actions button,.access-tabs button{min-height:38px}
   .entry .summary{font-size:15px}
 }
+
+/* Provider marks and catalogue focus */
+.radar-mark,.provider-logo img{filter:none}
+#page-catalog .hero .kicker,
+#page-catalog .hero p,
+#page-catalog .stamp,
+#page-catalog .catalog-overview{display:none}
+#page-catalog .hero{padding-bottom:16px}
+#page-catalog .hero h1{margin:0}
+#page-catalog .entry .tags span{background:transparent;border:0;padding:0 5px 0 0}
+#page-catalog .entry .tags span:not(:last-child)::after{content:" ·";color:var(--muted)}
+#page-catalog .entry .facts{background:var(--panel-soft)}
