@@ -1,7 +1,7 @@
 import {mkdir,copyFile,rm,readFile,writeFile,readdir} from "node:fs/promises";
 import {writeCatalog} from "./catalog-api.mjs";
 import {createHash} from "node:crypto";
-const files=["index.html","api.html","styles.css","theme.js","providers.js","brand-assets.js","offers.js","community.js","workspace.js","app.js",
+const files=["index.html","api.html","models.html","models.js","styles.css","theme.js","providers.js","brand-assets.js","offers.js","community.js","workspace.js","app.js",
   "assets/LICENSE-ai-welfare-hub.txt","assets/LICENSE-free-newapi.txt","assets/LICENSE-awesome-free-llm-api.txt","assets/LICENSE-free-models.txt",
   "assets/siliconflow.svg","assets/modelscope.svg","assets/tencent.svg","assets/a6api.svg","assets/favicon.svg","assets/gemini.svg","assets/groq.svg","assets/openrouter.svg","assets/cloudflare.svg","assets/sambanova.svg","assets/cohere.svg"];
 const root=new URL("../",import.meta.url);

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Модели и квоты · API Радар</title><script src="theme.js"></script><link rel="stylesheet" href="styles.css">
+<script src="providers.js" defer></script><script src="brand-assets.js" defer></script><script src="offers.js" defer></script><script src="models.js" defer></script>
+</head><body>
+<header class="mast"><a class="brand" href="./"><span class="mark">◉</span><span>API Радар<small>Поиск моделей</small></span></a><nav><a href="./">Каталог</a><a href="models.html" aria-current="page">Модели</a><a href="api.html">API</a></nav></header>
+<main class="model-page"><div class="section-title"><div class="kicker">СПРАВОЧНИК / МОДЕЛИ</div><h1>Бесплатные модели</h1><p>Ищите по точному ID, провайдеру и типу доступа. Условия взяты из документации.</p></div>
+<div class="model-controls"><label>Поиск<input id="model-query" type="search" placeholder="Например, Qwen или whisper"></label>
+<label>Доступ<select id="model-access"><option value="all">Все предложения</option><option value="free">Бесплатный уровень</option><option value="trial">Пробные квоты</option></select></label>
+<label>Задача<select id="model-kind"><option value="all">Все задачи</option></select></label></div>
+<p id="model-count" role="status"></p><div id="model-results" class="model-grid"></div>
+<div class="notice">Сведения отражают документацию на указанную дату. Доступность генерации и квота аккаунта не подтверждены. Некоторые предложения требуют оплаты после исчерпания квоты.</div>
+</main></body></html>

@@ -32,3 +32,6 @@ dialog{width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;backgrou
 .model-list{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 
 .offer-row{border-left:2px solid var(--blue);padding:4px 9px;font-size:13px;overflow-wrap:anywhere}.provider-logo img{width:25px;height:25px}
+
+.model-page{max-width:1250px;margin:auto;padding:28px 20px 60px}.model-controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin:22px 0}.model-controls label{display:grid;gap:6px;font-size:13px;font-weight:650}.model-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px;margin:16px 0 24px}.model-card{overflow-wrap:anywhere;align-content:start}.model-card h3{font-size:20px}.model-card button{justify-self:start}.model-card .type{justify-self:start}
+@media(max-width:680px){.model-controls{grid-template-columns:1fr}.model-page{padding:18px 14px 40px}}

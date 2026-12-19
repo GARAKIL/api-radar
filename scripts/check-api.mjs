@@ -1,3 +1,5 @@
+import vm from "node:vm";
+import {readFile} from "node:fs/promises";
 import assert from "node:assert/strict";
 import {loadCatalog} from "./catalog-api.mjs";
 const catalog=await loadCatalog();
@@ -11,3 +13,12 @@ for(const p of catalog.providers){
 }
 assert.ok(catalog.providers.some(p=>p.offer?.rows?.length));
 console.log("Public catalog API checks passed.");
+
+const modelScript=await readFile(new URL("../models.js",import.meta.url),"utf8");
+const helpers=vm.runInNewContext(modelScript+";({collectModelOffers,filterModelOffers})");
+const rows=helpers.collectModelOffers([{name:"Example",type:"free",start:"https://example.com"}],{
+  Example:{rows:[["model-a","Текст","Бесплатно"],["model-b","Аудио","Бесплатно"]],source:"https://example.com/docs",checked:"2026-12-19"}
+});
+assert.equal(rows.length,2);
+assert.equal(helpers.filterModelOffers(rows,"example model-a","free","Текст").length,1);
+assert.equal(helpers.filterModelOffers(rows,"","trial","all").length,0);
