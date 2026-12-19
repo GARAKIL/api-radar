@@ -372,3 +372,55 @@ dialog{border-radius:18px;box-shadow:0 18px 65px #00000040;padding:22px}
 #page-catalog .entry .tags span{background:transparent;border:0;padding:0 5px 0 0}
 #page-catalog .entry .tags span:not(:last-child)::after{content:" ·";color:var(--muted)}
 #page-catalog .entry .facts{background:var(--panel-soft)}
+
+/* Top navigation and simpler provider cards */
+body{display:block}
+.app-sidebar{
+  position:relative;top:auto;width:100%;height:auto;max-height:none;
+  flex-direction:row;align-items:center;gap:22px;overflow:visible;
+  padding:10px clamp(16px,3vw,40px);
+  background:var(--white);color:var(--ink);border-bottom:1px solid var(--line)
+}
+.app-sidebar .brand{margin:0;color:var(--ink);font-size:20px;white-space:nowrap}
+.app-sidebar .brand small{color:var(--muted)}
+.app-sidebar nav{flex:1;flex-direction:row;align-items:center;gap:4px;width:auto}
+.app-sidebar .nav-group{display:contents}
+.app-sidebar .nav-label,.app-sidebar .nav-link .ui-icon{display:none}
+.app-sidebar .nav-link{
+  min-height:38px;padding:7px 9px;color:var(--muted);border-radius:6px;
+  white-space:nowrap;box-shadow:none
+}
+.app-sidebar .nav-link:hover,.app-sidebar .nav-link[aria-current=page]{
+  background:var(--pale);color:var(--ink);box-shadow:none
+}
+.nav-link b{background:transparent;color:var(--muted);min-width:0;padding:0;margin:0!important}
+.sidebar-footer{margin:0 0 0 auto;padding:0}
+.sidebar-footer .theme-picker{font-size:0}
+.sidebar-footer select{width:auto;min-height:34px;background:var(--white);color:var(--ink);border-color:var(--line);color-scheme:inherit}
+body>main,body>footer{max-width:1400px;margin:0 auto}
+#cards,#saved-list{gap:16px}
+.entry{padding:18px;gap:10px;border-radius:10px}
+.provider-logo{width:44px;height:44px;background:transparent;border:0;border-radius:0}
+.provider-logo img{width:38px;height:38px;object-fit:contain}
+.fallback-logo{background:var(--pale);border-radius:8px}
+.entry-top{align-items:flex-start}
+.entry .type{font-size:12px}
+.entry h3{font-size:21px}
+.entry .facts{padding:8px 10px}
+.entry-actions button:first-child{background:var(--pale);color:var(--ink);border-color:transparent}
+@media(min-width:901px) and (max-width:1200px){
+  .app-sidebar{gap:10px;flex-wrap:wrap;padding:10px 16px}
+  .app-sidebar nav{gap:1px;flex-wrap:wrap}
+  .app-sidebar .nav-link{font-size:13px;padding:6px}
+}
+@media(max-width:900px){
+  .app-sidebar{position:sticky;top:0;z-index:10;flex-wrap:wrap;gap:8px;padding:10px 16px}
+  .app-sidebar .brand{margin-right:auto}
+  .menu-toggle{background:var(--white);color:var(--ink);border-color:var(--line)}
+  .app-sidebar.menu-open nav{display:flex;flex-direction:column;align-items:stretch;flex-basis:100%;gap:3px;padding:4px 0}
+  .app-sidebar.menu-open .sidebar-footer{width:auto;margin:0;padding:4px 0}
+}
+@media(max-width:680px){
+  .entry{padding:15px}
+  #cards,#saved-list{gap:10px}
+}
