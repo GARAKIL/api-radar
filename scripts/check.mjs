@@ -33,7 +33,7 @@ const storage=new Map();
 const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
 const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
 vm.runInNewContext(data,context);vm.runInNewContext(brands,context);vm.runInNewContext(offers,context);vm.runInNewContext(community,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
-assert.equal(get("#cards").children.length,24);
+assert.equal(get("#cards").children.length,Math.min(100,providers.length+imported.sites.length));
 get("#access").value="trial";get("#access").fire("change");
 assert.ok(get("#cards").children.length>=1);
 get("#access").value="free";get("#access").fire("change");

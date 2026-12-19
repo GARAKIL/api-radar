@@ -1,7 +1,8 @@
 providers.push(...communityCatalog.sites);
 const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
-let visibleLimit=24;
+const pageSize=100;
+let visibleLimit=pageSize;
 const pages={catalog:"Каталог",saved:"Избранное",compare:"Сравнение",method:"Источники"};
 let saved=new Set(),compared=new Set(),notes={},plans={},selectedTags=new Set(),pending=null;
 const names=providers.map(p=>p.name);
@@ -147,10 +148,10 @@ for(const tag of ["Текст","Изображения","Аудио","Эмбед
   input.addEventListener("change",()=>{if(input.checked)selectedTags.add(tag);else selectedTags.delete(tag);render();});
   label.append(input,el("span","",tag));$("#tag-filters").append(label);
 }
-$("#search").addEventListener("input",()=>{visibleLimit=24;render();});
-for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",()=>{visibleLimit=24;render();});
+$("#search").addEventListener("input",()=>{visibleLimit=pageSize;render();});
+for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",()=>{visibleLimit=pageSize;render();});
 $("#reset").addEventListener("click",()=>{
-  $("#search").value="";$("#region").value="china";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
+  $("#search").value="";$("#region").value="all";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
 });
 $("#close-detail").addEventListener("click",()=>$("#detail").close());
@@ -195,8 +196,8 @@ $("#reset").addEventListener("click",updateWebSearch);
 updateWebSearch();
 
 
-$("#show-all").addEventListener("click",()=>{$("#region").value="all";$("#access").value="all";$("#search").value="";selectedTags.clear();document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);visibleLimit=24;render();updateWebSearch();});
-$("#more").addEventListener("click",()=>{visibleLimit+=24;render();});
+$("#show-all").addEventListener("click",()=>{$("#region").value="all";$("#access").value="all";$("#search").value="";selectedTags.clear();document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);visibleLimit=pageSize;render();updateWebSearch();});
+$("#more").addEventListener("click",()=>{visibleLimit+=pageSize;render();});
 const communityInfo=$("#community-info");
 communityInfo.append(el("strong","","Каталоги сообщества"),
   el("p","","Обновлено "+new Date(communityCatalog.updatedAt).toLocaleString("ru-RU")+". Записи не подтверждают бесплатность или работоспособность."));
