@@ -118,7 +118,7 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
-  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access)&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
+  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
     [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...(p.offer?.rows||[]).flat(),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
   else list.sort((a,b)=>Number(b.region==="community")-Number(a.region==="community"));

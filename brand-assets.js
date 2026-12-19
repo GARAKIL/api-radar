@@ -2,7 +2,7 @@ const brandAssets={
   names:{
     "SiliconFlow 硅基流动":"siliconflow.png","ModelScope 魔搭":"modelscope.svg",
     "Google Gemini":"../gemini.svg","Groq":"groq.ico","OpenRouter":"../openrouter.svg",
-    "Cloudflare Workers AI":"../cloudflare.svg"
+    "Cloudflare Workers AI":"../cloudflare.svg","NVIDIA API Catalog":"nvidia.svg"
   },
   domains:{
     "agentrouter.org":"agentrouter.png","anyrouter.top":"anyrouter.ico",

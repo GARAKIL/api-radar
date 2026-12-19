@@ -36,3 +36,29 @@ const documentedOffers={
     rows:[]
   }
 };
+
+documentedOffers["Google Gemini"]={
+  checked:"2026-12-19",source:"https://ai.google.dev/gemini-api/docs/pricing",
+  note:"В таблице цен для указанных моделей вход и выход на Free Tier бесплатны. Доступность зависит от проекта. Google может использовать данные бесплатного уровня для улучшения продуктов.",
+  rows:[["gemini-3.5-flash-lite","Текст и мультимодальный ввод","Вход и выход Free Tier"],["gemini-3.1-flash-lite","Текст и мультимодальный ввод","Вход и выход Free Tier"]]
+};
+documentedOffers["Cloudflare Workers AI"]={
+  checked:"2026-12-19",source:"https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/",
+  note:"Workers Free включает 10 000 Neurons в сутки. Часть моделей требует платного плана. Список ниже приведён в официальном объявлении.",
+  rows:[["@cf/zai-org/glm-4.7-flash","Текст","Workers Free по объявлению"],["@cf/google/gemma-4-26b-a4b-it","Текст","Workers Free по объявлению"],["@cf/nvidia/nemotron-3-120b-a12b","Текст","Workers Free по объявлению"]]
+};
+documentedOffers["SambaNova"]={
+  checked:"2026-12-19",source:"https://docs.sambanova.ai/docs/en/models/rate-limits",
+  note:"Free Tier применяется без привязанного способа оплаты. Модели Preview предназначены для экспериментов.",
+  rows:[["gpt-oss-120b","Текст","20 запросов/мин · 20/день в таблице Free"],["gemma-4-31B-it","Текст","20 запросов/мин · 20/день в таблице Free"]]
+};
+documentedOffers["Alibaba Cloud Model Studio"]={
+  checked:"2026-12-19",source:"https://help.aliyun.com/en/model-studio/qwen-coder",
+  note:"Для Qwen-Coder указана квота новых пользователей в регионе Пекин на 90 дней. После окончания возможна оплата. Проверьте Free Quota Only.",
+  rows:[["Qwen-Coder","Семейство моделей","До 1 млн токенов на модель по документации"]]
+};
+documentedOffers["NVIDIA API Catalog"]={
+  checked:"2026-12-19",source:"https://build.nvidia.com/",
+  note:"Каталог помечает некоторые предложения Free Endpoint для разработки. Доступ и условия зависят от модели.",
+  rows:[]
+};
