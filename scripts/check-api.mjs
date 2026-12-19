@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import {loadCatalog} from "./catalog-api.mjs";
 const catalog=await loadCatalog();
 assert.ok(catalog.count>=10);
+assert.equal(new Set(catalog.providers.map(p=>p.name.trim().toLowerCase())).size,catalog.count);
 assert.equal(catalog.count,catalog.providers.length);
 assert.equal(new Set(catalog.providers.map(p=>p.id)).size,catalog.count);
 for(const p of catalog.providers){

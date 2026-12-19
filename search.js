@@ -25,9 +25,9 @@ function catalogSearchScore(p,query){
   if(!words.length)return 0;
   const name=normalizeSearch(p.name),models=normalizeSearch([...(p.models||[]),...(p.offer?.rows||[]).map(r=>r[0]),p.example].join(" "));
   const alias=normalizeSearch(Object.entries(searchAliases).filter(([key])=>(name+" "+models).includes(key)).flatMap(([,values])=>values).join(" "));
-  const other=normalizeSearch([p.focus,p.summary,p.searchTerms,...(p.tags||[])].join(" "));
+  const other=normalizeSearch([...(p.aliases||[]),p.focus,p.summary,p.searchTerms,...(p.tags||[])].join(" "));
   const fields=[name,models,alias,other],tokens=fields.map(searchWords);
-  const directAlias=normalizeSearch(Object.entries(searchAliases).filter(([key])=>name.includes(key)).flatMap(([,values])=>values).join(" "));
+  const directAlias=normalizeSearch(Object.entries(searchAliases).filter(([key])=>name.includes(key)||((p.aliases||[]).some(a=>normalizeSearch(a).includes(key)))).flatMap(([,values])=>values).join(" "));
   let score=name===normalizeSearch(query)?100:directAlias&&directAlias.includes(normalizeSearch(query))?80:0;
   for(const word of words){
     let best=0;

@@ -6,7 +6,7 @@ const [data,workspace,app,html,css]=await Promise.all(["providers.js","workspace
 const community=await read("community.js");
 const imported=vm.runInNewContext(community+";communityCatalog");
 assert.ok(imported.sites.length>=10);
-const brands=await read("brand-assets.js"),offers=await read("offers.js"),search=await read("search.js");
+const brands=await read("brand-assets.js"),offers=await read("offers.js"),search=await read("search.js"),merge=await read("merge-catalog.js");
 const providers=vm.runInNewContext(data+";providers");
 assert.equal(new Set(providers.map(p=>p.name)).size,providers.length);
 for(const p of providers){
@@ -31,9 +31,9 @@ const nodes=new Map(),get=s=>{if(!nodes.has(s))nodes.set(s,new Node());return no
 get("#region").value="all";get("#access").value="all";get("#sort").value="default";
 const storage=new Map();
 const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
-const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
-vm.runInNewContext(data,context);vm.runInNewContext(brands,context);vm.runInNewContext(offers,context);vm.runInNewContext(community,context);vm.runInNewContext(search,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
-assert.equal(get("#cards").children.length,Math.min(100,providers.length+imported.sites.length));
+const context={URL,document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
+vm.runInNewContext(data,context);vm.runInNewContext(brands,context);vm.runInNewContext(offers,context);vm.runInNewContext(community,context);vm.runInNewContext(merge,context);vm.runInNewContext(search,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
+assert.equal(get("#cards").children.length,Math.min(100,vm.runInNewContext(merge+";mergeCatalogProviders",{URL})(providers,imported.sites).length));
 get("#access").value="trial";get("#access").fire("change");
 assert.ok(get("#cards").children.length>=1);
 get("#access").value="free";get("#access").fire("change");

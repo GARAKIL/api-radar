@@ -18,9 +18,9 @@ export function makeCatalog(providers,offers,updatedAt){
   return {version:"1.0.0",catalogUpdatedAt:updatedAt,description:"Public catalog of AI API providers. Documentation evidence only; generation is not verified.",count:unique.length,providers:unique};
 }
 export async function loadCatalog(){
-  const context=vm.createContext({});
-  for(const file of ["providers.js","community.js","offers.js"])vm.runInContext(await read(file),context);
-  const data=vm.runInContext("({providers:[...providers,...communityCatalog.sites],offers:documentedOffers,quotas:quotaOffers,updatedAt:communityCatalog.updatedAt})",context);
+  const context=vm.createContext({URL});
+  for(const file of ["providers.js","community.js","offers.js","merge-catalog.js"])vm.runInContext(await read(file),context);
+  const data=vm.runInContext("({providers:mergeCatalogProviders(providers,communityCatalog.sites),offers:documentedOffers,quotas:quotaOffers,updatedAt:communityCatalog.updatedAt})",context);
   return {...makeCatalog(data.providers,data.offers,data.updatedAt),quotas:data.quotas};
 }
 export async function writeCatalog(output){

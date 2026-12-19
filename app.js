@@ -1,4 +1,5 @@
-providers.push(...communityCatalog.sites);
+const merged=mergeCatalogProviders(providers,communityCatalog.sites);
+providers.splice(0,providers.length,...merged);
 const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
 const pageSize=100;
@@ -205,7 +206,7 @@ communityInfo.append(el("strong","","Каталоги сообщества"),
 for(const source of communityCatalog.sources)communityInfo.append(external(source.name+" ↗",source.url));
 
 
-$("#catalog-total").textContent=providers.length+" записей в каталоге · "+communityCatalog.sites.length+" из открытых списков";
+$("#catalog-total").textContent=providers.length+" площадок в каталоге · дубли доменов объединены";
 
 $("#snapshot-date").textContent=new Date(communityCatalog.updatedAt).toLocaleString("ru-RU",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"})+" UTC";
 
