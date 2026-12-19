@@ -84,5 +84,3 @@ documentedOffers["OpenCode Console"]={checked:"2026-12-19",source:"https://openc
 documentedOffers["AI Horde"]={checked:"2026-12-19",source:"https://oai.aihorde.net/docs",note:"Добровольная сеть. Список моделей и время ожидания меняются.",rows:[]};
 documentedOffers["Cerebras Inference"]={checked:"2026-12-19",source:"https://inference-docs.cerebras.ai/support/rate-limits",note:"Пробные $5 действуют 30 дней после добавления проверенного платёжного метода.",rows:[]};
 quotaOffers.push({provider:"Cerebras Inference",kind:"trial",amount:5,unit:"usd",period:"30days",scope:"Free Trial",source:"https://inference-docs.cerebras.ai/console/account-billing",note:"Требуется проверенный платёжный метод. Кредиты сгорают через 30 дней."});
-
-quotaOffers.push({provider:"OpenMinds 公益站",kind:"earned",amount:null,unit:"points",period:"unknown",scope:"Ежедневное получение по сообщениям сообщества",source:"https://openminds.one/",note:"На главной упоминается ежедневная квота Codex. Размер, правила и баланс проверяйте в кабинете. Сторонние сообщения о сумме не подтверждены."});

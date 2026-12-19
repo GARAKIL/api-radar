@@ -34,7 +34,7 @@ if(typeof document!=="undefined"){
   const retired=new Set((typeof radarNews!=="undefined"?radarNews.entries:[]).filter(e=>e.kind==="retired").map(e=>e.provider+"|"+e.model));
   const merged=mergeCatalogProviders(providers,communityCatalog.sites);
   const documented=collectModelOffers(merged,documentedOffers).filter(r=>!retired.has(r.provider+"|"+r.id));
-  const rows=[...documented,...collectModelReports(merged,documented).filter(r=>!retired.has(r.provider+"|"+r.id))];
+  const rows=documented;
   const find=id=>document.getElementById(id);
   const make=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value)n.textContent=value;return n;};
   const query=find("model-query"),access=find("model-access"),kind=find("model-kind");

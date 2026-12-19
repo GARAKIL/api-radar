@@ -23,7 +23,7 @@ export async function loadCatalog(){
   const context=vm.createContext({URL});
   for(const file of ["providers.js","community.js","offers.js","merge-catalog.js"])vm.runInContext(await read(file),context);
   const data=vm.runInContext("({providers:mergeCatalogProviders(providers,communityCatalog.sites),offers:documentedOffers,quotas:quotaOffers,updatedAt:communityCatalog.updatedAt,sources:communityCatalog.sources,changes:communityCatalog.changes})",context);
-  return {...makeCatalog(data.providers,data.offers,data.updatedAt),quotas:data.quotas,sources:data.sources,changes:data.changes||[]};
+  return {...makeCatalog(data.providers,data.offers,data.updatedAt),quotas:data.quotas.filter(q=>Number.isFinite(q.amount)),sources:data.sources,changes:data.changes||[]};
 }
 export async function writeCatalog(output){
   const catalog=await loadCatalog();

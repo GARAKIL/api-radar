@@ -12,7 +12,7 @@ if(typeof document!=="undefined"){
  const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
  function render(){
   const unit=get("quota-unit").value,minimum=get("quota-min");minimum.disabled=unit==="all";
-  const rows=filterQuotas(quotaOffers,{query:get("quota-query").value,kind:get("quota-kind").value,unit,period:get("quota-period").value,min:unit==="all"?"":minimum.value});
+  const rows=filterQuotas(quotaOffers.filter(r=>Number.isFinite(r.amount)),{query:get("quota-query").value,kind:get("quota-kind").value,unit,period:get("quota-period").value,min:unit==="all"?"":minimum.value});
   get("quota-count").textContent="Найдено "+rows.length+" предложений";
   const cards=rows.map(r=>{
     const card=make("article","entry model-card");
