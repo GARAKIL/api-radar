@@ -1,22 +1,45 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
-
-const homepage = await readFile(new URL("../index.html", import.meta.url), "utf8");
-const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
-const css = await readFile(new URL("../styles.css", import.meta.url), "utf8");
-const seeds = JSON.parse(await readFile(new URL("../data/seeds.json", import.meta.url), "utf8"));
-const live = JSON.parse(await readFile(new URL("../data/live.json", import.meta.url), "utf8"));
-
-assert.equal(seeds.length, 4, "the four example sites are included");
-assert.equal(new Set(seeds.map((site) => new URL(site.homepage).hostname)).size, 4);
-assert.equal(new Set(live.sites.map((site) => site.domain)).size, live.sites.length, "catalog domains are unique");
-assert.ok(live.sites.some((site) => site.domain === "rubk.ai"), "the Rubk example is present");
-assert.ok(live.sites.some((site) => site.api.state === "models" && site.api.modelCount > 0), "at least one public model endpoint was actually observed");
-assert.ok(live.sites.some((site) => site.domain === "a6api.cc" && site.api.state === "auth"), "the observed A6API endpoint requires a key");
-assert.ok(live.sites.some((site) => site.domain === "xingchiapi.com" && site.api.state === "auth"), "the observed Xingchi endpoint requires a key");
-assert.ok(homepage.includes("styles.css") && homepage.includes("app.js"), "the static page loads its assets");
-assert.ok(app.includes("data/live.json") && app.includes("matchesStatus"), "search and status filters are wired to the data");
-assert.ok(css.includes("@media(max-width:580px)"), "the catalog includes mobile styling");
-assert.ok(homepage.includes("Предложить площадку"), "visitors can submit a new API through GitHub Issues");
-
-console.log(`OK: ${seeds.length} seeded stations, ${live.sites.length} unique records, static page and mobile styles.`);
+import {readFile} from "node:fs/promises";
+import vm from "node:vm";
+const read=name=>readFile(new URL("../"+name,import.meta.url),"utf8");
+const [data,workspace,app,html,css]=await Promise.all(["providers.js","workspace.js","app.js","index.html","styles.css"].map(read));
+const providers=vm.runInNewContext(data+";providers");
+assert.equal(new Set(providers.map(p=>p.name)).size,providers.length);
+for(const p of providers){
+  assert.ok(["free","trial"].includes(p.type));
+  assert.equal(new URL(p.docs).protocol,"https:");
+  assert.equal(new URL(p.start).protocol,"https:");
+  for(const field of ["limit","caution","evidence","reviewed"])assert.ok(p[field]);
+}
+assert.ok(html.includes("providers.js")&&html.includes("workspace.js"));
+assert.ok(css.includes("@media(max-width:680px)"));
+class Node{
+  constructor(){this.children=[];this.events={};this.attrs={};this.value="";}
+  append(...n){this.children.push(...n);}
+  replaceChildren(...n){this.children=n;}
+  setAttribute(k,v){this.attrs[k]=v;}
+  removeAttribute(k){delete this.attrs[k];}
+  addEventListener(k,f){(this.events[k]??=[]).push(f);}
+  fire(k){for(const f of this.events[k]||[])f({preventDefault(){}});}
+  showModal(){}close(){}click(){this.fire("click");}
+}
+const nodes=new Map(),get=s=>{if(!nodes.has(s))nodes.set(s,new Node());return nodes.get(s);};
+get("#access").value="free";get("#sort").value="default";
+const storage=new Map();
+const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
+const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
+vm.runInNewContext(data,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
+assert.equal(get("#cards").children.length,providers.filter(p=>p.type==="free").length);
+get("#access").value="trial";get("#access").fire("change");
+assert.equal(get("#cards").children.length,1);
+get("#access").value="free";get("#access").fire("change");
+const card=get("#cards").children[0];
+const save=card.children[0].children[1];save.fire("click");
+assert.equal(get("#saved-list").children.length,1);
+const actions=get("#cards").children[0].children.at(-1);actions.children[1].fire("click");
+assert.equal(get("#compare-count").textContent,1);
+const parse=vm.runInNewContext(workspace+";parseWorkspaceBackup");
+const backup=parse(JSON.stringify({saved:[providers[0].name,"unknown"],compared:[],notes:{}}),providers.map(p=>p.name));
+assert.equal(backup.saved.length,1);
+assert.throws(()=>parse("{",[]));
+console.log("Catalog, evidence fields, filters, saved, comparison and backup checks passed.");

@@ -1,73 +1,43 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101114">
-    <meta name="description" content="Обновляемый каталог AI API: ищите открытые шлюзы, смотрите модели и время последней проверки.">
-    <title>API Радар — каталог AI API</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="API Радар — главная">
-        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="12" r="7.1"/><path d="m16 17.2 4.3 4.3M10.8 8.1v7.8m-3.9-3.9h7.8"/></svg></span>
-        <span>api<span class="brand-muted">радар</span></span>
-      </a>
-      <a class="top-link" href="https://github.com/GARAKIL/api-radar" target="_blank" rel="noopener noreferrer">Исходный код <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-heading">
-        <div class="hero-content">
-          <div class="eyebrow"><span class="live-dot"></span>ОТКРЫТЫЙ КАТАЛОГ · ПРОВЕРКА РАЗ В ДЕНЬ</div>
-          <h1 id="hero-heading">Найди API,<br>который <span>ещё жив.</span></h1>
-          <p class="hero-copy">Проверяем публичные AI-шлюзы: отвечает ли сайт, открывается ли список моделей и когда прошла последняя проверка.</p>
-          <a class="hero-action" href="#catalog">Смотреть каталог <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="radar-core"><svg viewBox="0 0 120 120" fill="none"><circle cx="60" cy="60" r="44"/><circle cx="60" cy="60" r="27"/><circle cx="60" cy="60" r="9"/><path d="M60 60 92 29M60 16v9m0 70v9M16 60h9m70 0h9"/><path class="radar-sweep" d="M60 60 60 16a44 44 0 0 1 35 17z"/></svg><i class="ping ping-one"></i><i class="ping ping-two"></i><i class="ping ping-three"></i></div>
-          <span class="art-coordinate coordinate-one">45°31′ N</span><span class="art-coordinate coordinate-two">135° E</span>
-        </div>
-        <div class="hero-foot"><span>НЕЗАВИСИМЫЕ ПРОВЕРКИ</span><span class="hero-foot-line"></span><span>БЕЗ ВХОДА И ОПЛАТЫ</span></div>
-      </section>
-
-      <section class="catalog" id="catalog" aria-labelledby="catalog-heading">
-        <div class="section-heading">
-          <div><div class="section-kicker">БАЗА СТАНЦИЙ</div><h2 id="catalog-heading">Каталог <span id="result-count" class="count-badge">…</span></h2></div>
-          <div class="updated-label"><span class="live-dot"></span><span id="update-time">Получаем результаты проверки…</span></div>
-        </div>
-
-        <div class="toolbar">
-          <label class="search-box"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.7" cy="8.7" r="5.8"/><path d="m13 13 4 4"/></svg><input id="search" type="search" placeholder="Поиск по названию или домену" autocomplete="off"><kbd>/</kbd></label>
-          <label class="select-wrap"><span>СТАТУС</span><select id="status-filter"><option value="all">Все площадки</option><option value="models">Список моделей доступен</option><option value="auth">Нужен ключ</option><option value="reachable">Сайт отвечает</option><option value="offline">Временно недоступен</option></select></label>
-          <label class="select-wrap"><span>СОРТИРОВКА</span><select id="sort-filter"><option value="status">Сначала доступные</option><option value="name">По названию</option><option value="checked">Недавно проверены</option></select></label>
-        </div>
-
-        <div class="table-head" aria-hidden="true"><span>ПЛОЩАДКА</span><span>API / МОДЕЛИ</span><span>ПРОВЕРЕН</span><span></span></div>
-        <div id="site-list" class="site-list" aria-live="polite"><div class="loading-state"><span class="loader"></span>Загружаем каталог…</div></div>
-        <div id="empty-state" class="empty-state" hidden><span class="empty-icon">⌕</span><h3>Ничего не нашлось</h3><p>Измените запрос или выберите другой статус.</p><button id="reset-filters" type="button">Сбросить фильтры</button></div>
-        <div class="catalog-foot"><span id="source-count">Источники каталога загружаются…</span><span>Проверка автоматически раз в сутки</span></div>
-      </section>
-
-      <section class="how-it-works" aria-labelledby="checks-heading">
-        <div class="how-heading"><div><div class="section-kicker">ЧЕСТНЫЙ СТАТУС</div><h2 id="checks-heading">Что значит <span>«доступен»?</span></h2></div><p>Быстрая проверка помогает отличить живой адрес от сайта, который уже не отвечает. Она не заменяет тест реального запроса с ключом.</p></div>
-        <div class="check-grid">
-          <article class="check-item"><span class="check-number">01</span><span class="check-icon green">↗</span><h3>Сайт отвечает</h3><p>Главная страница открывается. Это ещё не подтверждает работу API.</p></article>
-          <article class="check-item"><span class="check-number">02</span><span class="check-icon yellow">⌁</span><h3>Нужен ключ</h3><p>API ответил, но запрос списка моделей требует API-ключ.</p></article>
-          <article class="check-item"><span class="check-number">03</span><span class="check-icon purple">✳</span><h3>Модели доступны</h3><p>Публичный эндпоинт вернул список моделей без проверки ключа.</p></article>
-        </div>
-      </section>
-
-      <section class="sources-note"><span class="sources-mark" aria-hidden="true">i</span><p><strong>Информация может устареть.</strong> Список обновляется из публичного каталога с открытой лицензией. Статус — только проверка сетевого ответа; тарифы, качество и безопасность не проверяем. Не отправляйте сторонним площадкам секретные данные.</p><a href="https://github.com/GARAKIL/api-radar/issues/new?template=add-api.yml" target="_blank" rel="noopener noreferrer">Предложить площадку ↗</a><a href="https://github.com/wynx1123/ai-welfare-hub" target="_blank" rel="noopener noreferrer">Источник данных ↗</a></section>
-    </main>
-
-    <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="12" r="7.1"/><path d="m16 17.2 4.3 4.3M10.8 8.1v7.8m-3.9-3.9h7.8"/></svg></span><span>api<span class="brand-muted">радар</span></span></a><span>Просто проверяем. Не обещаем лишнего.</span><span>Сделано для поиска, а не для хранения ключей.</span></footer>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f3ee">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>API Радар — справочник бесплатных AI API</title>
+<script src="theme.js"></script><link rel="stylesheet" href="styles.css">
+<script src="providers.js" defer></script><script src="workspace.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="mast">
+<a class="brand" href="#catalog"><span class="mark">◉</span><span>API Радар<small>Справочник AI API</small></span></a>
+<div class="header-tools"><label class="theme-picker">Тема<select id="theme-select" aria-label="Тема оформления"><option value="system">Системная</option><option value="light">Светлая</option><option value="dark">Тёмная</option></select></label></div>
+<nav aria-label="Разделы"><a href="#catalog" data-page="catalog">Каталог</a><a href="#saved" data-page="saved">Избранное <b id="saved-count">0</b></a><a href="#compare" data-page="compare">Сравнение <b id="compare-count">0</b></a><a href="#method" data-page="method">Источники</a></nav>
+</header>
+<main>
+<section id="page-catalog" class="page"><span id="catalog"></span>
+<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Бесплатные AI API</h1><p>Выбирайте по условиям доступа. У каждой записи есть ссылка на документацию и пояснение ограничений.</p></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Ручная сверка источников</small></div></div>
+<div class="workspace">
+<aside class="filters">
+<h2>Подбор</h2>
+<label>Поиск<input id="search" type="search" placeholder="Название, модель"></label>
+<label>Доступ<select id="access"><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="all">Все бесплатные варианты</option></select></label>
+<fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
+<button id="reset">Сбросить фильтры</button>
+</aside>
+<div class="results"><div class="result-head"><span id="count" role="status"></span><label class="sort-label">Порядок<select id="sort"><option value="default">По умолчанию</option><option value="name">По названию</option></select></label></div>
+<div id="cards"></div><p id="empty" hidden>По этим условиям ничего не найдено.</p></div>
+</div>
+</section>
+<section id="page-saved" class="page" hidden><span id="saved"></span><div class="section-title"><div class="kicker">ЛИЧНЫЙ СПИСОК</div><h1>Избранное</h1><p>Сохранённые записи и личные заметки хранятся в браузере.</p></div><div id="saved-list"></div><p id="saved-empty" hidden>Сохраните записи из <a href="#catalog">каталога</a>.</p></section>
+<section id="page-compare" class="page" hidden><span id="compare"></span><div class="section-title"><div class="kicker">ПОДБОР</div><h1>Сравнение</h1><p>До трёх вариантов рядом.</p></div><div id="comparison"></div></section>
+<section id="page-method" class="page" hidden><span id="method"></span><div class="section-title"><div class="kicker">ПРОИСХОЖДЕНИЕ ДАННЫХ</div><h1>Источники и ограничения</h1><p>Сведения сверены с официальными страницами 19 декабря 2026 года. Условия могут измениться.</p></div>
+<div class="notice">Сверка документации подтверждает опубликованные условия на дату просмотра. Она не подтверждает доступность генерации, региональную доступность или квоту вашего аккаунта.</div>
+<div id="source-list"></div>
+<div class="backup"><h2>Резервная копия</h2><p>Перенесите избранное, сравнение и заметки в другой браузер.</p><div class="actions"><button id="export">Экспорт JSON</button><button id="import">Импорт JSON</button></div><p id="backup-error" role="status"></p><input id="file" type="file" accept=".json,application/json" hidden></div>
+</section>
+</main>
+<footer>API Радар · Открытый справочник · <a href="#method">Как проверены сведения</a></footer>
+<dialog id="detail"><div id="detail-content"></div><button id="close-detail">Закрыть</button></dialog>
+<dialog id="restore"><h2>Восстановить копию?</h2><p id="restore-summary"></p><p>Текущие сохранённые данные будут заменены.</p><div class="actions"><button id="restore-confirm">Восстановить</button><button id="restore-cancel">Отмена</button></div></dialog>
+</body></html>

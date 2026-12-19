@@ -1,189 +1,163 @@
-const list = document.querySelector("#site-list");
-const search = document.querySelector("#search");
-const statusFilter = document.querySelector("#status-filter");
-const sortFilter = document.querySelector("#sort-filter");
-const emptyState = document.querySelector("#empty-state");
-const resultCount = document.querySelector("#result-count");
-
-let sites = [];
-let lastUpdated = null;
-
-const statusCopy = {
-  models: { label: "Модели доступны", className: "models", rank: 0 },
-  auth: { label: "Нужен API-ключ", className: "auth", rank: 1 },
-  limited: { label: "Доступ ограничен", className: "limited", rank: 2 },
-  reachable: { label: "Сайт отвечает", className: "unknown", rank: 3 },
-  unsupported: { label: "Эндпоинт не найден", className: "unknown", rank: 4 },
-  offline: { label: "API временно недоступен", className: "offline", rank: 5 },
-  unknown: { label: "Ещё не проверено", className: "unknown", rank: 6 },
-};
-
-function formatDate(value, includeTime = false) {
-  if (!value) return "—";
-  const date = new Date(value);
-  if (Number.isNaN(date.valueOf())) return "—";
-  const options = includeTime
-    ? { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }
-    : { day: "numeric", month: "short" };
-  return new Intl.DateTimeFormat("ru-RU", options).format(date).replace(" г.", "");
+const $=s=>document.querySelector(s);
+const types={free:"Бесплатный уровень",trial:"Пробный доступ"};
+const pages={catalog:"Каталог",saved:"Избранное",compare:"Сравнение",method:"Источники"};
+let saved=new Set(),compared=new Set(),notes={},plans={},selectedTags=new Set(),pending=null;
+const names=providers.map(p=>p.name);
+try {
+  const old=JSON.parse(localStorage.getItem("api-radar-saved")||"[]");
+  if(Array.isArray(old))saved=new Set(old.filter(n=>names.includes(n)));
+  const state=JSON.parse(localStorage.getItem("api-radar-workspace")||"{}");
+  if(Array.isArray(state.compared))compared=new Set(state.compared.filter(n=>names.includes(n)).slice(0,3));
+  if(state.notes&&typeof state.notes==="object")notes=state.notes;
+  if(state.plans&&typeof state.plans==="object")plans=state.plans;
+} catch {}
+function persist(){
+  try{
+    localStorage.setItem("api-radar-saved",JSON.stringify([...saved]));
+    localStorage.setItem("api-radar-workspace",JSON.stringify({compared:[...compared],notes,plans}));
+  }catch{}
 }
-
-function statusFor(site) {
-  const api = site.api;
-  if (api?.state === "models") return statusCopy.models;
-  if (api?.state === "auth") return statusCopy.auth;
-  if (api?.state === "limited") return statusCopy.limited;
-  if (api?.state === "reachable") return statusCopy.reachable;
-  if (api?.state === "unsupported") return statusCopy.unsupported;
-  if (site.home?.state === "offline" && api?.state !== "auth") return statusCopy.offline;
-  if (api?.state === "offline") return statusCopy.offline;
-  return statusCopy.unknown;
+function el(tag,cls,text){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!==undefined)n.textContent=text;
+  return n;
 }
-
-function matchesStatus(site, filter) {
-  if (filter === "all") return true;
-  const state = statusFor(site);
-  if (filter === "models") return state.className === "models";
-  if (filter === "auth") return state.className === "auth" || state.className === "limited";
-  if (filter === "reachable") return site.home?.state === "reachable" || ["models", "auth", "limited", "reachable"].includes(site.api?.state);
-  return state.className === "offline";
+function button(text,fn,pressed){
+  const b=el("button","",text);b.type="button";
+  if(pressed!==undefined)b.setAttribute("aria-pressed",String(pressed));
+  b.addEventListener("click",fn);return b;
 }
-
-function checkedTime(site) {
-  return site.api?.checkedAt || site.home?.checkedAt || lastUpdated;
+function external(text,url){
+  const a=el("a","",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
-
-function renderSite(site) {
-  const status = statusFor(site);
-  const row = document.createElement("article");
-  row.className = "site-row";
-
-  const identity = document.createElement("div");
-  identity.className = "site-name-cell";
-  const nameLine = document.createElement("div");
-  nameLine.className = "site-topline";
-  const name = document.createElement("span");
-  name.className = "site-name";
-  name.textContent = site.name;
-  nameLine.append(name);
-  if (site.source === "community") {
-    const badge = document.createElement("span");
-    badge.className = "source-tag";
-    badge.textContent = "КАТАЛОГ";
-    nameLine.append(badge);
+function changed(){persist();render();}
+const marks={"Google Gemini":"gemini","Groq":"groq","OpenRouter":"openrouter","Cloudflare Workers AI":"cloudflare","SambaNova":"sambanova","Cohere":"cohere"};
+function logo(p){
+  const box=el("span","provider-logo");
+  const img=el("img");img.src="assets/"+marks[p.name]+".svg";img.alt="";img.width=24;img.height=24;
+  box.append(img);return box;
+}
+function entry(p,withNote=false){
+  const n=el("article","entry");
+  const top=el("div","entry-top"),id=el("div","provider-id");
+  id.append(logo(p),el("span","type",types[p.type]));
+  top.append(id,button(saved.has(p.name)?"★ Сохранено":"☆ Сохранить",()=>{
+    if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
+  },saved.has(p.name)));
+  n.append(top,el("h3","",p.name),el("p","summary",p.summary));
+  const facts=el("div","facts");
+  facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
+  n.append(facts);
+  const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));n.append(tags);
+  if(withNote){
+    const label=el("label","","Личная заметка"),input=el("textarea");
+    input.value=typeof notes[p.name]==="string"?notes[p.name]:"";input.maxLength=2000;
+    input.addEventListener("input",()=>{notes[p.name]=input.value;persist();});label.append(input);n.append(label);
   }
-  const domain = document.createElement("div");
-  domain.className = "site-domain";
-  domain.textContent = site.domain;
-  identity.append(nameLine, domain);
-
-  const apiInfo = document.createElement("div");
-  apiInfo.className = "api-cell";
-  const statusLine = document.createElement("div");
-  statusLine.className = "status-line";
-  const marker = document.createElement("span");
-  marker.className = `status-marker ${status.className}`;
-  const label = document.createElement("span");
-  label.textContent = status.label;
-  statusLine.append(marker, label);
-  apiInfo.append(statusLine);
-  if (site.api?.modelCount > 0) {
-    const models = document.createElement("span");
-    models.className = "model-caption";
-    const examples = (site.api.modelNames || []).slice(0, 2).join(" · ");
-    models.textContent = `${site.api.modelCount} моделей${examples ? ` · ${examples}` : ""}`;
-    models.title = examples;
-    apiInfo.append(models);
-  } else {
-    const details = document.createElement("span");
-    details.className = "model-caption";
-    details.textContent = site.api?.detail || "Проверка /v1/models";
-    apiInfo.append(details);
-  }
-
-  const checked = document.createElement("time");
-  checked.className = "checked-cell";
-  const time = checkedTime(site);
-  if (time) checked.dateTime = time;
-  checked.textContent = formatDate(time);
-  checked.title = time ? `Последняя проверка: ${formatDate(time, true)}` : "Ожидает автоматической проверки";
-
-  const link = document.createElement("a");
-  link.className = "open-link";
-  link.href = site.homepage;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.textContent = "↗";
-  link.setAttribute("aria-label", `Открыть ${site.name} в новой вкладке`);
-
-  row.append(identity, apiInfo, checked, link);
-  return row;
+  const actions=el("div","entry-actions");
+  const cmp=button(compared.has(p.name)?"В сравнении":"Сравнить",()=>{
+    if(compared.has(p.name))compared.delete(p.name);else if(compared.size<3)compared.add(p.name);changed();
+  },compared.has(p.name));
+  cmp.disabled=compared.size>=3&&!compared.has(p.name);
+  actions.append(button("Условия и источник →",()=>detail(p)),cmp);n.append(actions);
+  return n;
 }
-
-function render() {
-  const query = search.value.trim().toLocaleLowerCase("ru-RU");
-  const visible = sites.filter((site) => {
-    const searchable = `${site.name} ${site.domain}`.toLocaleLowerCase("ru-RU");
-    return searchable.includes(query) && matchesStatus(site, statusFilter.value);
+function detail(p){
+  const n=$("#detail-content");
+  n.replaceChildren(logo(p),el("div","kicker",types[p.type]),el("h2","",p.name),el("p","",p.summary),
+    el("strong","","Опубликованный лимит"),el("p","",p.limit),el("strong","","Ограничения"),
+    el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
+    el("p","source-date","Сверено 19.12.2026 · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
+  const form=el("form","quota-form");
+  form.append(el("strong","","Мой расчёт квоты"),el("p","source-date","Введите собственный дневной лимит запросов."));
+  const inputs={};
+  for(const [key,label,value,min] of [["requests","Запросов в день",plans[p.name]?.requests??30,0],["quota","Лимит запросов в день",plans[p.name]?.quota??"",1]]){
+    const l=el("label","",label),i=el("input");i.type="number";i.min=min;i.max=1000000000;i.step=1;i.required=true;i.value=value;
+    inputs[key]=i;l.append(i);form.append(l);
+  }
+  const submit=el("button","","Рассчитать");submit.type="submit";
+  const result=el("p","source-date");result.setAttribute("role","status");form.append(submit,result);
+  form.addEventListener("submit",e=>{
+    e.preventDefault();const requests=Number(inputs.requests.value),quota=Number(inputs.quota.value);
+    if(!Number.isSafeInteger(requests)||!Number.isSafeInteger(quota)||requests<0||quota<1)return;
+    plans[p.name]={requests,quota,tokens:plans[p.name]?.tokens??1000};persist();
+    result.textContent=new Intl.NumberFormat("ru-RU",{maximumFractionDigits:1}).format(requests/quota*100)+"% квоты · "+(requests>quota?"Лимит превышен":"Остаток "+(quota-requests));
   });
-
-  if (sortFilter.value === "name") {
-    visible.sort((a, b) => a.name.localeCompare(b.name, "ru"));
-  } else if (sortFilter.value === "checked") {
-    visible.sort((a, b) => new Date(checkedTime(b) || 0) - new Date(checkedTime(a) || 0));
-  } else {
-    visible.sort((a, b) => statusFor(a).rank - statusFor(b).rank || a.name.localeCompare(b.name, "ru"));
-  }
-
-  resultCount.textContent = String(visible.length);
-  emptyState.hidden = visible.length !== 0;
-  list.replaceChildren(...visible.map(renderSite));
+  n.append(form);$("#detail").showModal();
 }
-
-search.addEventListener("input", render);
-statusFilter.addEventListener("change", render);
-sortFilter.addEventListener("change", render);
-document.querySelector("#reset-filters").addEventListener("click", () => {
-  search.value = "";
-  statusFilter.value = "all";
-  sortFilter.value = "status";
-  search.focus();
-  render();
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "/" && !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) {
-    event.preventDefault();
-    search.focus();
+function comparison(){
+  const target=$("#comparison"),list=providers.filter(p=>compared.has(p.name));
+  if(!list.length){target.replaceChildren(el("p","empty","Добавьте до трёх сервисов из каталога."));return;}
+  const wrap=el("div","table-wrap"),table=el("table"),thead=el("thead"),head=el("tr");
+  head.append(el("th","","Параметр"));list.forEach(p=>head.append(el("th","",p.name)));thead.append(head);table.append(thead);
+  const body=el("tbody");
+  for(const [label,get] of [["Доступ",p=>types[p.type]],["Лимит",p=>p.limit],["Возможности",p=>p.tags.join(", ")],["Ограничения",p=>p.caution]]){
+    const row=el("tr"),th=el("th","",label);th.scope="row";row.append(th);
+    list.forEach(p=>row.append(el("td","",get(p))));body.append(row);
   }
-  if (event.key === "Escape" && document.activeElement === search) {
-    search.value = "";
-    search.blur();
-    render();
-  }
-});
-
-async function loadCatalog() {
-  try {
-    const response = await fetch(`data/live.json?v=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`Catalog request failed: ${response.status}`);
-    const catalog = await response.json();
-    if (!Array.isArray(catalog.sites)) throw new Error("Catalog data is missing its sites list");
-    sites = catalog.sites;
-    lastUpdated = catalog.updatedAt;
-    document.querySelector("#update-time").textContent = lastUpdated
-      ? `Проверено ${formatDate(lastUpdated, true)}`
-      : "Первая проверка скоро";
-    document.querySelector("#source-count").textContent = `Источники: ${catalog.sources?.join(" · ") || "каталог обновляется автоматически"} · статус проверен без API-ключа`;
-    render();
-  } catch {
-    list.replaceChildren();
-    emptyState.hidden = false;
-    emptyState.querySelector("h3").textContent = "Каталог пока не загрузился";
-    emptyState.querySelector("p").textContent = "Обновите страницу чуть позже — список снова загрузится автоматически.";
-    resultCount.textContent = "—";
-    document.querySelector("#update-time").textContent = "Не удалось загрузить каталог";
-    document.querySelector("#source-count").textContent = "Статический сайт загружен; проверяем соединение с файлом каталога.";
-  }
+  const row=el("tr");row.append(el("th","","Действия"));
+  list.forEach(p=>{const cell=el("td");cell.append(button("Убрать",()=>{compared.delete(p.name);changed();}));row.append(cell);});
+  body.append(row);table.append(body);wrap.append(table);target.replaceChildren(wrap);
 }
+function render(){
+  const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
+  const list=providers.filter(p=>(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
+    [p.name,p.example,p.focus,...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
+  if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
+  $("#count").textContent="Найдено "+list.length;
+  $("#cards").replaceChildren(...list.map(p=>entry(p)));
+  $("#empty").hidden=!!list.length;
+  $("#saved-count").textContent=saved.size;$("#compare-count").textContent=compared.size;
+  const favorites=providers.filter(p=>saved.has(p.name));
+  $("#saved-list").replaceChildren(...favorites.map(p=>entry(p,true)));
+  $("#saved-empty").hidden=!!favorites.length;comparison();
+}
+function navigate(){
+  const hash=location.hash.slice(1),page=Object.hasOwn(pages,hash)?hash:"catalog";
+  document.querySelectorAll(".page").forEach(n=>n.hidden=n.id!=="page-"+page);
+  document.querySelectorAll("[data-page]").forEach(n=>{
+    if(n.dataset.page===page)n.setAttribute("aria-current","page");else n.removeAttribute("aria-current");
+  });
+}
+for(const tag of ["Текст","Изображения","Аудио","Эмбеддинги"]){
+  const label=el("label","check"),input=el("input");input.type="checkbox";input.value=tag;
+  input.addEventListener("change",()=>{if(input.checked)selectedTags.add(tag);else selectedTags.delete(tag);render();});
+  label.append(input,el("span","",tag));$("#tag-filters").append(label);
+}
+$("#search").addEventListener("input",render);
+for(const id of ["#access","#sort"])$(id).addEventListener("change",render);
+$("#reset").addEventListener("click",()=>{
+  $("#search").value="";$("#access").value="free";$("#sort").value="default";selectedTags.clear();
+  document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
+});
+$("#close-detail").addEventListener("click",()=>$("#detail").close());
+$("#source-list").replaceChildren(...providers.map(p=>{
+  const n=el("article","source-row");n.append(el("strong","",p.name),el("span","",p.evidence),el("span","source-date",p.reviewed),external("Источник ↗",p.docs));return n;
+}));
+$("#export").addEventListener("click",()=>{
+  const blob=new Blob([JSON.stringify({version:2,saved:[...saved],compared:[...compared],notes,plans},null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="api-radar-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+$("#import").addEventListener("click",()=>{$("#file").value="";$("#file").click();});
+$("#file").addEventListener("change",async e=>{
+  const file=e.target.files?.[0];if(!file)return;
+  try{
+    if(file.size>1000000)throw new Error("Файл слишком большой.");
+    pending=parseWorkspaceBackup(await file.text(),names);
+    $("#restore-summary").textContent="Избранное "+pending.saved.length+" · Сравнение "+pending.compared.length+" · Заметки "+Object.keys(pending.notes).length;
+    $("#restore").showModal();
+  }catch(error){pending=null;$("#backup-error").textContent=error.message;}
+});
+$("#restore-confirm").addEventListener("click",()=>{
+  if(!pending)return;
+  saved=new Set(pending.saved);compared=new Set(pending.compared);notes=pending.notes;plans=pending.plans;
+  pending=null;$("#restore").close();changed();
+});
+$("#restore-cancel").addEventListener("click",()=>{$("#restore").close();pending=null;});
+window.addEventListener("hashchange",navigate);
+navigate();render();
 
-loadCatalog();
+const themeSelect=$("#theme-select");
+themeSelect.value=window.radarTheme.get();
+themeSelect.addEventListener("change",()=>window.radarTheme.set(themeSelect.value));

@@ -1,0 +1,1 @@
+Provider marks for Gemini, OpenRouter and Cloudflare are from Simple Icons 16.41.0 (CC0-1.0). Brand names and marks may be trademarks of their owners. Groq, SambaNova and Cohere use original letter tiles.
