@@ -39,7 +39,7 @@ get("#access").value="trial";get("#access").fire("change");
 assert.ok(get("#cards").children.length>=1);
 get("#access").value="free";get("#access").fire("change");
 const card=get("#cards").children[0];
-const save=card.children[0].children[1];save.fire("click");
+const save=card.children.at(-1).children[2];save.fire("click");
 assert.equal(get("#saved-list").children.length,1);
 const actions=get("#cards").children[0].children.at(-1);actions.children[1].fire("click");
 assert.equal(get("#compare-count").textContent,1);
