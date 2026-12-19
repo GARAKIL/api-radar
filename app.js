@@ -36,7 +36,10 @@ function external(text,url){
 function changed(){persist();render();}
 for(const p of providers){
   const offer=documentedOffers[p.name];
-  if(offer)p.offer=offer;
+  if(offer){
+    const retired=new Set((typeof radarNews!=="undefined"?radarNews.entries:[]).filter(e=>e.kind==="retired"&&e.provider===p.name).map(e=>e.model));
+    p.offer={...offer,rows:offer.rows.filter(row=>!retired.has(row[0]))};
+  }
 }
 function logo(p){
   const box=el("span","provider-logo"),file=brandImageFor(p);
@@ -47,7 +50,7 @@ function logo(p){
 }function entry(p,withNote=false){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
-  id.append(logo(p),el("span","type",types[p.type]));
+  id.append(logo(p),el("span","type",p.region==="community"?"Сообщество · без сверки":types[p.type]+" · по документации"));
   top.append(id,button(saved.has(p.name)?"★ Сохранено":"☆ Сохранить",()=>{
     if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
   },saved.has(p.name)));
@@ -55,6 +58,7 @@ function logo(p){
   const facts=el("div","facts");
   facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
   n.append(facts);
+  n.append(el("p","source-date",p.reviewed?"Документация: "+p.reviewed:"Условия не сверены"));
   if(p.offer)n.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
   if(p.models?.length)n.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
   const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(!p.tags.length)tags.append(el("span","","Возможности не указаны"));n.append(tags);
@@ -82,7 +86,7 @@ function detail(p){
     for(const [model,kind,price] of p.offer.rows)n.append(el("p","offer-row",model+" · "+kind+" · "+price));
     n.append(external("Источник условий ↗",p.offer.source));
   }
-  n.append(el("p","source-date","Генерация не проверялась."));
+  n.append(el("p","source-date","Генерация и личная квота не проверялись."));
   const form=el("form","quota-form");
   form.append(el("strong","","Мой расчёт квоты"),el("p","source-date","Введите собственный дневной лимит запросов."));
   const inputs={};
@@ -118,10 +122,10 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
-  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
+  const list=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
     [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...(p.offer?.rows||[]).flat(),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
-  else list.sort((a,b)=>Number(b.region==="community")-Number(a.region==="community"));
+  else list.sort((a,b)=>Number(a.region==="community")-Number(b.region==="community"));
   $("#count").textContent="Найдено "+list.length+" из "+providers.length;
   $("#cards").replaceChildren(...list.slice(0,visibleLimit).map(p=>entry(p)));
   $("#more").hidden=list.length<=visibleLimit;
@@ -200,3 +204,5 @@ for(const source of communityCatalog.sources)communityInfo.append(external(sourc
 
 
 $("#catalog-total").textContent=providers.length+" записей в каталоге · "+communityCatalog.sites.length+" из открытых списков";
+
+$("#snapshot-date").textContent=new Date(communityCatalog.updatedAt).toLocaleString("ru-RU",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"})+" UTC";

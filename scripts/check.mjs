@@ -28,7 +28,7 @@ class Node{
   showModal(){}close(){}click(){this.fire("click");}
 }
 const nodes=new Map(),get=s=>{if(!nodes.has(s))nodes.set(s,new Node());return nodes.get(s);};
-get("#region").value="china";get("#access").value="all";get("#sort").value="default";
+get("#region").value="all";get("#access").value="all";get("#sort").value="default";
 const storage=new Map();
 const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
 const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};

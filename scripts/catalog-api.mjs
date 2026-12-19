@@ -25,6 +25,13 @@ export async function loadCatalog(){
 }
 export async function writeCatalog(output){
   const catalog=await loadCatalog();
+  const newsContext=vm.createContext({});
+  vm.runInContext(await read("news-data.js"),newsContext);
+  const news=vm.runInContext("radarNews",newsContext);
+  for(const p of catalog.providers)if(p.offer){
+    const retired=new Set(news.entries.filter(e=>e.kind==="retired"&&e.provider===p.name).map(e=>e.model));
+    p.offer={...p.offer,rows:p.offer.rows.filter(row=>!retired.has(row[0]))};
+  }
   const dir=new URL("api/v1/",output);
   await mkdir(new URL("providers/",dir),{recursive:true});
   const save=(path,data)=>writeFile(new URL(path,dir),JSON.stringify(data,null,2)+"\n");
@@ -32,9 +39,6 @@ export async function writeCatalog(output){
   await save("index.json",{version:catalog.version,catalogUpdatedAt:catalog.catalogUpdatedAt,count:catalog.count,
     resources:{catalog:"catalog.json",providers:"providers/{id}.json",offers:"offers.json",models:"models.json",quotas:"quotas.json",news:"news.json",openapi:"openapi.json"},documentation:"../../api.html"});
   await save("offers.json",{version:catalog.version,offers:catalog.providers.filter(p=>p.offer).map(p=>({providerId:p.id,name:p.name,...p.offer}))});
-  const newsContext=vm.createContext({});
-  vm.runInContext(await read("news-data.js"),newsContext);
-  const news=vm.runInContext("radarNews",newsContext);
   await save("news.json",news);
   await save("quotas.json",{version:catalog.version,quotas:catalog.quotas});
   const models=catalog.providers.flatMap(p=>(p.offer?.rows||[]).map(([model,task,terms])=>({model,task,terms,providerId:p.id,provider:p.name,access:p.type,source:p.offer.source,reviewedAt:p.offer.checked,generationVerified:false})));

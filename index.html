@@ -6,7 +6,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <title>API Радар — справочник бесплатных AI API</title>
 <script src="theme.js"></script><link rel="stylesheet" href="styles.css">
-<script src="providers.js" defer></script><script src="brand-assets.js" defer></script><script src="offers.js" defer></script><script src="community.js" defer></script><script src="workspace.js" defer></script><script src="app.js" defer></script>
+<script src="providers.js" defer></script><script src="brand-assets.js" defer></script><script src="offers.js" defer></script><script src="community.js" defer></script><script src="workspace.js" defer></script><script src="news-data.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
 <header class="mast">
@@ -16,12 +16,12 @@
 </header>
 <main>
 <section id="page-catalog" class="page"><span id="catalog"></span>
-<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Поиск по китайским площадкам и открытым каталогам. Условия сообщества требуют отдельного подтверждения. Логотипы и сведения об источниках доступны в карточках.</p><div id="catalog-total" class="catalog-total"></div></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Официальные записи</small></div></div>
+<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Поиск по китайским площадкам и открытым каталогам. Условия сообщества требуют отдельного подтверждения. Логотипы и сведения об источниках доступны в карточках.</p><div id="catalog-total" class="catalog-total"></div></div><div class="stamp"><span>ОБНОВЛЕНИЕ КАТАЛОГА</span><strong id="snapshot-date">Загрузка</strong><small>Публичный снимок</small></div></div>
 <div class="workspace">
 <aside class="filters">
 <h2>Подбор</h2>
 <label>Поиск<input id="search" type="search" placeholder="Название, модель"></label>
-<label>Регион<select id="region"><option value="china">Китайские и сообщества</option><option value="global">Другие площадки</option><option value="all">Все регионы</option></select></label>
+<label>Регион<select id="region"><option value="china">Китайские площадки</option><option value="global">Другие площадки</option><option value="community">Каталог сообщества</option><option value="all">Все регионы</option></select></label>
 <label>Доступ<select id="access"><option value="all">Все статусы</option><option value="documented">Есть сведения о моделях и условиях</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
 <fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
 <button id="reset">Сбросить фильтры</button><button id="show-all">Все площадки</button><p class="filter-note">При выборе возможностей записи без описания остаются в выдаче.</p>
@@ -33,7 +33,7 @@
 </section>
 <section id="page-saved" class="page" hidden><span id="saved"></span><div class="section-title"><div class="kicker">ЛИЧНЫЙ СПИСОК</div><h1>Избранное</h1><p>Сохранённые записи и личные заметки хранятся в браузере.</p></div><div id="saved-list"></div><p id="saved-empty" hidden>Сохраните записи из <a href="#catalog">каталога</a>.</p></section>
 <section id="page-compare" class="page" hidden><span id="compare"></span><div class="section-title"><div class="kicker">ПОДБОР</div><h1>Сравнение</h1><p>До трёх вариантов рядом.</p></div><div id="comparison"></div></section>
-<section id="page-method" class="page" hidden><span id="method"></span><div class="section-title"><div class="kicker">ПРОИСХОЖДЕНИЕ ДАННЫХ</div><h1>Источники и ограничения</h1><p>Сведения сверены с доступными страницами 19 декабря 2026 года. Статус без подтверждения отмечен отдельно.</p></div>
+<section id="page-method" class="page" hidden><span id="method"></span><div class="section-title"><div class="kicker">ПРОИСХОЖДЕНИЕ ДАННЫХ</div><h1>Источники и ограничения</h1><p>Источники и даты сверки указаны в карточках. Записи сообщества требуют отдельного подтверждения.</p></div>
 <div class="notice">Сверка документации подтверждает опубликованные условия на дату просмотра. Она не подтверждает доступность генерации, региональную доступность или квоту вашего аккаунта.</div>
 <div id="source-list"></div><div class="notice" id="community-info"></div>
 <div class="backup"><h2>Резервная копия</h2><p>Перенесите избранное, сравнение и заметки в другой браузер.</p><div class="actions"><button id="export">Экспорт JSON</button><button id="import">Импорт JSON</button></div><p id="backup-error" role="status"></p><input id="file" type="file" accept=".json,application/json" hidden></div>
