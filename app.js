@@ -4,6 +4,7 @@ const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
 const pageSize=100;
 let visibleLimit=pageSize;
+let urlUpdateTimer;
 const pages={catalog:"Каталог",saved:"Избранное",compare:"Сравнение",method:"Источники"};
 let saved=new Set(),compared=new Set(),notes={},plans={},selectedTags=new Set(),pending=null;
 const names=providers.map(p=>p.name);
@@ -135,7 +136,7 @@ function render(){
   const region=$("#region").value;
   const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
   $("#filter-active").textContent=activeFilters?String(activeFilters):"";
-  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t))))
+  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
     .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
   if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
   else matches.sort((a,b)=>b.score-a.score||Number(a.p.region==="community")-Number(b.p.region==="community")||
@@ -149,6 +150,16 @@ function render(){
   const favorites=providers.filter(p=>saved.has(p.name));
   $("#saved-list").replaceChildren(...favorites.map(p=>entry(p,true)));
   $("#saved-empty").hidden=!!favorites.length;comparison();
+  if(typeof window.history?.replaceState==="function"){
+    const params=new URLSearchParams();
+    for(const [key,value,defaultValue] of [["q",q,""],["region",region,"all"],["access",access,"all"],["sort",$("#sort").value,"default"]]){
+      if(value!==defaultValue)params.set(key,value);
+    }
+    if(selectedTags.size)params.set("tags",[...selectedTags].join(","));
+    const suffix=params.toString();
+    clearTimeout(urlUpdateTimer);
+    urlUpdateTimer=setTimeout(()=>window.history.replaceState(null,"",location.pathname+(suffix?"?"+suffix:"")+location.hash),250);
+  }
 }
 function navigate(){
   const hash=location.hash.slice(1),page=Object.hasOwn(pages,hash)?hash:"catalog";
@@ -196,6 +207,21 @@ $("#restore-confirm").addEventListener("click",()=>{
 });
 $("#restore-cancel").addEventListener("click",()=>{$("#restore").close();pending=null;});
 window.addEventListener("hashchange",navigate);
+if(typeof window.location?.search==="string"){
+  const params=new URLSearchParams(window.location.search);
+  $("#search").value=(params.get("q")||"").slice(0,200);
+  for(const [id,allowed] of [["region",["all","china","global","community"]],["access",["all","documented","free","trial","unknown","community"]],["sort",["default","name"]]]){
+    if(allowed.includes(params.get(id)))$("#"+id).value=params.get(id);
+  }
+  const tags=new Set((params.get("tags")||"").split(","));
+  document.querySelectorAll("#tag-filters input").forEach(n=>{
+    if(tags.has(n.value)){n.checked=true;selectedTags.add(n.value);}
+  });
+}
+document.addEventListener?.("keydown",e=>{
+  if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey||e.target?.closest?.("input,textarea,select,[contenteditable],dialog"))return;
+  if(!$("#page-catalog").hidden){e.preventDefault();$("#search").focus();}
+});
 navigate();render();
 
 

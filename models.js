@@ -13,9 +13,22 @@ function collectModelReports(providers,documented){
   })));
 }
 function filterModelOffers(rows,query,access,kind){
+  if(typeof catalogSearchScore==="function"){
+    return rows.filter(r=>(access==="all"||r.access===access)&&(kind==="all"||r.kind===kind))
+      .map(r=>({r,score:catalogSearchScore(modelSearchRecord(r),query)}))
+      .filter(x=>x.score>=0).sort((a,b)=>b.score-a.score).map(x=>x.r);
+  }
   const words=query.toLocaleLowerCase("ru").trim().split(/\s+/).filter(Boolean);
   return rows.filter(r=>(access==="all"||r.access===access)&&(kind==="all"||r.kind===kind)&&
     words.every(w=>[r.id,r.kind,r.provider,r.terms].join(" ").toLocaleLowerCase("ru").includes(w)));
+}
+const modelSearchRecords=new WeakMap();
+function modelSearchRecord(r){
+  if(!modelSearchRecords.has(r))modelSearchRecords.set(r,{
+    name:r.id,models:[r.id],aliases:[r.provider],tags:[r.kind],type:r.access,
+    summary:[r.provider,r.kind,r.terms,r.note].join(" ")
+  });
+  return modelSearchRecords.get(r);
 }
 if(typeof document!=="undefined"){
   const retired=new Set((typeof radarNews!=="undefined"?radarNews.entries:[]).filter(e=>e.kind==="retired").map(e=>e.provider+"|"+e.model));
