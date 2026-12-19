@@ -62,3 +62,13 @@ documentedOffers["NVIDIA API Catalog"]={
   note:"Каталог помечает некоторые предложения Free Endpoint для разработки. Доступ и условия зависят от модели.",
   rows:[]
 };
+
+const quotaOffers=[
+ {provider:"OpenRouter",kind:"recurring",amount:50,unit:"requests",period:"day",scope:"Без покупки кредитов",source:"https://openrouter.ai/collections/free-models/",note:"20 запросов в минуту. 1 000 в день требуют покупки кредитов."},
+ {provider:"Cloudflare Workers AI",kind:"recurring",amount:10000,unit:"neurons",period:"day",scope:"Workers Free",source:"https://developers.cloudflare.com/workers-ai/platform/pricing/",note:"Сброс в 00:00 UTC. Часть моделей платная."},
+ {provider:"Alibaba Cloud Model Studio",kind:"trial",amount:1000000,unit:"tokens",period:"90days",scope:"Qwen-Coder, на модель",source:"https://help.aliyun.com/en/model-studio/qwen-coder",note:"Пекин, подтверждение личности. После квоты возможна оплата. Проверьте Free Quota Only."},
+ {provider:"Groq",kind:"recurring",amount:100,unit:"requests",period:"day",scope:"Для отдельных моделей Free",source:"https://console.groq.com/docs/rate-limits",note:"Квоты зависят от модели и организации. В таблице есть также лимиты токенов."},
+ {provider:"SambaNova",kind:"recurring",amount:20,unit:"requests",period:"day",scope:"Free Tier, отдельные модели",source:"https://docs.sambanova.ai/docs/en/models/rate-limits",note:"Без привязанного способа оплаты. Preview предназначен для экспериментов."},
+ {provider:"ModelScope 魔搭",kind:"earned",amount:null,unit:"points",period:"unknown",scope:"Баллы 魔粒",source:"https://modelscope.cn/posts/435591",note:"Баллы получают за действия сообщества. Размер зависит от правил. Точный баланс смотрите в кабинете."},
+ {provider:"Tencent TokenHub 腾讯云",kind:"trial",amount:null,unit:"tokens",period:"unknown",scope:"Пакет для новых пользователей",source:"https://cloud.tencent.com/document/product/1823/130058",note:"Объём и срок зависят от пакета в консоли. Требуется подтверждение личности."}
+];

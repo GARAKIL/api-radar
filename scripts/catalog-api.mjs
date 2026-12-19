@@ -20,8 +20,8 @@ export function makeCatalog(providers,offers,updatedAt){
 export async function loadCatalog(){
   const context=vm.createContext({});
   for(const file of ["providers.js","community.js","offers.js"])vm.runInContext(await read(file),context);
-  const data=vm.runInContext("({providers:[...providers,...communityCatalog.sites],offers:documentedOffers,updatedAt:communityCatalog.updatedAt})",context);
-  return makeCatalog(data.providers,data.offers,data.updatedAt);
+  const data=vm.runInContext("({providers:[...providers,...communityCatalog.sites],offers:documentedOffers,quotas:quotaOffers,updatedAt:communityCatalog.updatedAt})",context);
+  return {...makeCatalog(data.providers,data.offers,data.updatedAt),quotas:data.quotas};
 }
 export async function writeCatalog(output){
   const catalog=await loadCatalog();
@@ -30,14 +30,15 @@ export async function writeCatalog(output){
   const save=(path,data)=>writeFile(new URL(path,dir),JSON.stringify(data,null,2)+"\n");
   await save("catalog.json",catalog);
   await save("index.json",{version:catalog.version,catalogUpdatedAt:catalog.catalogUpdatedAt,count:catalog.count,
-    resources:{catalog:"catalog.json",providers:"providers/{id}.json",offers:"offers.json",models:"models.json",openapi:"openapi.json"},documentation:"../../api.html"});
+    resources:{catalog:"catalog.json",providers:"providers/{id}.json",offers:"offers.json",models:"models.json",quotas:"quotas.json",openapi:"openapi.json"},documentation:"../../api.html"});
   await save("offers.json",{version:catalog.version,offers:catalog.providers.filter(p=>p.offer).map(p=>({providerId:p.id,name:p.name,...p.offer}))});
+  await save("quotas.json",{version:catalog.version,quotas:catalog.quotas});
   const models=catalog.providers.flatMap(p=>(p.offer?.rows||[]).map(([model,task,terms])=>({model,task,terms,providerId:p.id,provider:p.name,access:p.type,source:p.offer.source,reviewedAt:p.offer.checked,generationVerified:false})));
   await save("models.json",{version:catalog.version,count:models.length,models});
   const response=description=>({description,content:{"application/json":{schema:{type:"object"}}}});
   const get=summary=>({summary,responses:{"200":response("JSON document")}});
   await save("openapi.json",{openapi:"3.0.3",info:{title:"API Radar Catalog",version:catalog.version,description:catalog.description},servers:[{url:"."}],paths:{
-    "/index.json":{get:get("API metadata")},"/catalog.json":{get:get("Complete catalog")},"/offers.json":{get:get("Documented offers")},"/models.json":{get:get("Documented model offers")},
+    "/index.json":{get:get("API metadata")},"/catalog.json":{get:get("Complete catalog")},"/offers.json":{get:get("Documented offers")},"/models.json":{get:get("Documented model offers")},"/quotas.json":{get:get("Documented quotas")},
     "/providers/{id}.json":{get:{...get("Provider record"),parameters:[{name:"id",in:"path",required:true,schema:{type:"string"}}],responses:{"200":response("Provider record"),"404":{description:"Record not found"}}}}
   }});
   for(const p of catalog.providers)await save("providers/"+p.id+".json",p);

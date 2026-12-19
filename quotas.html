@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бонусы и квоты · API Радар</title><script src="theme.js"></script><link rel="stylesheet" href="styles.css">
+<script src="offers.js" defer></script><script src="quotas.js" defer></script></head><body>
+<header class="mast"><a class="brand" href="./"><span class="mark">◉</span><span>API Радар<small>Бонусы и квоты</small></span></a><nav><a href="./">Каталог</a><a href="models.html">Модели</a><a href="quotas.html" aria-current="page">Бонусы</a><a href="api.html">API</a></nav></header>
+<main class="model-page"><div class="section-title"><div class="kicker">БЕСПЛАТНЫЙ ДОСТУП</div><h1>Бонусы для AI API</h1><p>Сравнивайте пробные пакеты, регулярные квоты и баллы. Значения взяты из документации.</p></div>
+<div class="model-controls"><label>Поиск<input id="quota-query" type="search" placeholder="Площадка или бонус"></label>
+<label>Тип<select id="quota-kind"><option value="all">Все типы</option><option value="recurring">Регулярная квота</option><option value="trial">Пробный пакет</option><option value="earned">Баллы за активность</option></select></label>
+<label>Единица<select id="quota-unit"><option value="all">Все единицы</option><option value="tokens">Токены</option><option value="requests">Запросы</option><option value="neurons">Neurons</option><option value="points">Баллы</option></select></label>
+<label>Период<select id="quota-period"><option value="all">Любой</option><option value="day">В сутки</option><option value="90days">90 дней</option><option value="unknown">Не указан</option></select></label>
+<label>Минимум<input id="quota-min" type="number" min="0" placeholder="Любой"></label></div>
+<p id="quota-count" role="status"></p><div id="quota-results" class="model-grid"></div>
+<div class="notice">Запросы, токены, баллы и Neurons нельзя напрямую сравнивать. Минимум применяется только после выбора единицы. Текущий баланс аккаунта неизвестен. Условия могут измениться.</div></main>
+</body></html>
