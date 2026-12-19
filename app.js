@@ -81,7 +81,8 @@ function logo(p){
     if(compared.has(p.name))compared.delete(p.name);else if(compared.size<3)compared.add(p.name);changed();
   },compared.has(p.name));
   cmp.disabled=compared.size>=3&&!compared.has(p.name);
-  actions.append(button("Подробнее →",()=>detail(p)),cmp);n.append(actions);
+  const visit=external("Сайт ↗",p.start);visit.className="provider-visit";
+  actions.append(button("Подробнее →",()=>detail(p)),cmp,visit);n.append(actions);
   return n;
 }
 function detail(p){
@@ -134,6 +135,10 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   document.querySelectorAll("[data-access]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.access===access)));
+  document.querySelectorAll("[data-task]").forEach(b=>{
+    const tag=b.dataset.task;
+    b.setAttribute("aria-pressed",String(tag?selectedTags.size===1&&selectedTags.has(tag):selectedTags.size===0));
+  });
   const region=$("#region").value;
   $("#free-explanation").hidden=access!=="free";
   const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
@@ -175,6 +180,13 @@ for(const tag of ["Текст","Изображения","Аудио","Эмбед
   input.addEventListener("change",()=>{if(input.checked)selectedTags.add(tag);else selectedTags.delete(tag);render();});
   label.append(input,el("span","",tag));$("#tag-filters").append(label);
 }
+document.querySelectorAll("[data-task]").forEach(b=>b.addEventListener("click",()=>{
+  const tag=b.dataset.task;
+  selectedTags.clear();if(tag)selectedTags.add(tag);
+  document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=selectedTags.has(n.value));
+  $("#search").value="";$("#region").value="all";$("#access").value="free";
+  visibleLimit=pageSize;render();
+}));
 $("#search").addEventListener("input",()=>{visibleLimit=pageSize;render();});
 for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",()=>{visibleLimit=pageSize;render();});
 document.querySelectorAll("[data-access]").forEach(b=>b.addEventListener("click",()=>{
