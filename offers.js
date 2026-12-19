@@ -72,3 +72,10 @@ const quotaOffers=[
  {provider:"ModelScope 魔搭",kind:"earned",amount:null,unit:"points",period:"unknown",scope:"Баллы 魔粒",source:"https://modelscope.cn/posts/435591",note:"Баллы получают за действия сообщества. Размер зависит от правил. Точный баланс смотрите в кабинете."},
  {provider:"Tencent TokenHub 腾讯云",kind:"trial",amount:null,unit:"tokens",period:"unknown",scope:"Пакет для новых пользователей",source:"https://cloud.tencent.com/document/product/1823/130058",note:"Объём и срок зависят от пакета в консоли. Требуется подтверждение личности."}
 ];
+
+documentedOffers["Volcengine Ark 火山方舟"]={checked:"2026-12-19",source:"https://docs.volcengine.com/docs/ark/free-inference-quota?lang=en",note:"Квоты онлайн-инференса выдаются по моделям. Плагины, базы знаний и пакетный инференс не покрываются.",rows:[]};
+documentedOffers["Baidu Qianfan AI Search 百度千帆"]={checked:"2026-12-19",source:"https://cloud.baidu.com/doc/qianfan-api/s/emwbl4sab",note:"Квота относится к высокопроизводительному поиску с генерацией. После квоты возможна оплата.",rows:[["AI Search Web Summary","Поиск","100 запросов в день по документации"]]};
+quotaOffers.push({provider:"Volcengine Ark 火山方舟",kind:"trial",amount:null,unit:"tokens",period:"unknown",scope:"Новые пользователи",source:"https://docs.volcengine.com/docs/ark/free-inference-quota?lang=en",note:"Квоты зависят от модели. Размер и остаток смотрите в консоли."},{provider:"Baidu Qianfan AI Search 百度千帆",kind:"recurring",amount:100,unit:"requests",period:"day",scope:"AI Search Web Summary",source:"https://cloud.baidu.com/doc/qianfan-api/s/emwbl4sab",note:"Отдельный поисковый API. Сверх квоты возможна оплата."});
+
+documentedOffers["iFlytek Spark 讯飞星火"]={checked:"2026-12-19",source:"https://www.xfyun.cn/activities/discount",note:"На странице пакетов Spark указан личный бесплатный пакет на год. Наличие пакета зависит от версии и аккаунта.",rows:[]};
+quotaOffers.push({provider:"iFlytek Spark 讯飞星火",kind:"trial",amount:2000000,unit:"tokens",period:"year",scope:"Личный пакет Spark",source:"https://www.xfyun.cn/activities/discount",note:"На странице пакетов указаны 2 млн токенов на год. Проверьте условия конкретной версии."});
