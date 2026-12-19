@@ -26,6 +26,9 @@ jobs:
       - name: Update public directory snapshots
         run: node scripts/sync-catalog.mjs
 
+      - name: Refresh official documentation notices
+        run: node scripts/sync-news.mjs
+
       - run: npm run check
       - run: npm run build
       - uses: actions/configure-pages@v5

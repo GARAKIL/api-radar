@@ -10,7 +10,8 @@ function filterModelOffers(rows,query,access,kind){
     words.every(w=>[r.id,r.kind,r.provider,r.terms].join(" ").toLocaleLowerCase("ru").includes(w)));
 }
 if(typeof document!=="undefined"){
-  const rows=collectModelOffers(providers,documentedOffers);
+  const retired=new Set((typeof radarNews!=="undefined"?radarNews.entries:[]).filter(e=>e.kind==="retired").map(e=>e.provider+"|"+e.model));
+  const rows=collectModelOffers(providers,documentedOffers).filter(r=>!retired.has(r.provider+"|"+r.id));
   const find=id=>document.getElementById(id);
   const make=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value)n.textContent=value;return n;};
   const query=find("model-query"),access=find("model-access"),kind=find("model-kind");
