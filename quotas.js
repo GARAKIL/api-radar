@@ -6,8 +6,8 @@ function filterQuotas(rows,{query="",kind="all",unit="all",period="all",min=""}=
 }
 if(typeof document!=="undefined"){
  const get=id=>document.getElementById(id);
- const units={tokens:"токенов",requests:"запросов",neurons:"Neurons",points:"баллов"};
- const periods={day:"в сутки",year:"на год","90days":"на 90 дней",unknown:"период уточняется"};
+ const units={tokens:"токенов",requests:"запросов",neurons:"Neurons",points:"баллов",usd:"$"};
+ const periods={day:"в сутки",year:"на год","30days":"на 30 дней","90days":"на 90 дней",unknown:"период уточняется"};
  const kinds={recurring:"Регулярная квота",trial:"Пробный пакет",earned:"Баллы за активность"};
  const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
  function render(){

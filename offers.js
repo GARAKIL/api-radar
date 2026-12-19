@@ -79,3 +79,8 @@ quotaOffers.push({provider:"Volcengine Ark 火山方舟",kind:"trial",amount:nul
 
 documentedOffers["iFlytek Spark 讯飞星火"]={checked:"2026-12-19",source:"https://www.xfyun.cn/activities/discount",note:"На странице пакетов Spark указан личный бесплатный пакет на год. Наличие пакета зависит от версии и аккаунта.",rows:[]};
 quotaOffers.push({provider:"iFlytek Spark 讯飞星火",kind:"trial",amount:2000000,unit:"tokens",period:"year",scope:"Личный пакет Spark",source:"https://www.xfyun.cn/activities/discount",note:"На странице пакетов указаны 2 млн токенов на год. Проверьте условия конкретной версии."});
+
+documentedOffers["OpenCode Console"]={checked:"2026-12-19",source:"https://opencode.ai/docs/console/models/",note:"Модели предложены бесплатно на ограниченное время. Региональные ограничения возможны.",rows:[["Big Pickle","Текст","Временно бесплатно"],["MiMo-V2.6-Flash Free","Текст","Временно бесплатно"],["DeepSeek V4.1 Flash 1214 Free","Текст","Временно бесплатно"]]};
+documentedOffers["AI Horde"]={checked:"2026-12-19",source:"https://oai.aihorde.net/docs",note:"Добровольная сеть. Список моделей и время ожидания меняются.",rows:[]};
+documentedOffers["Cerebras Inference"]={checked:"2026-12-19",source:"https://inference-docs.cerebras.ai/support/rate-limits",note:"Пробные $5 действуют 30 дней после добавления проверенного платёжного метода.",rows:[]};
+quotaOffers.push({provider:"Cerebras Inference",kind:"trial",amount:5,unit:"usd",period:"30days",scope:"Free Trial",source:"https://inference-docs.cerebras.ai/console/account-billing",note:"Требуется проверенный платёжный метод. Кредиты сгорают через 30 дней."});
