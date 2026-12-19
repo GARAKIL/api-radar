@@ -6,6 +6,7 @@
   "scripts": {
     "refresh": "node scripts/refresh.mjs",
     "check": "node scripts/check.mjs && node scripts/check-api.mjs",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "check:release": "npm run build && node scripts/check-release.mjs"
   }
 }
