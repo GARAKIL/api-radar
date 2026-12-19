@@ -10,7 +10,8 @@ const sources=[
   {name:"Awesome Free AI Providers",url:"https://raw.githubusercontent.com/ai-gateways/awesome-free-ai-providers/main/README.md",page:"https://github.com/ai-gateways/awesome-free-ai-providers"},
   {name:"Free Models",url:"https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",page:"https://github.com/justjavac/free-models"},
   {name:"Manifest Free LLM APIs",url:"https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/data.json",page:"https://github.com/mnfst/awesome-free-llm-apis"},
-  {name:"FreeLLM Catalog",url:"https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",page:"https://github.com/open-free-llm-api/awesome-freellm-apis"}
+  {name:"FreeLLM Catalog",url:"https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",page:"https://github.com/open-free-llm-api/awesome-freellm-apis"},
+  {name:"Awesome Free AI · LLM",url:"https://raw.githubusercontent.com/KhairallahA/awesome-free-ai/main/providers/llm.md",page:"https://github.com/KhairallahA/awesome-free-ai"}
 ];
 function homepage(value){
   try{
@@ -141,9 +142,27 @@ export function parseFreeLLMCatalog(text,source=sources[6]){
     return [p];
   });
 }
+export function parseFreeAIReference(text,source=sources[7]){
+  const result=[];
+  for(const line of text.split(/\r?\n/)){
+    const cells=line.split("|").map(c=>c.trim());
+    if(cells.length<8)continue;
+    const service=cells[1].match(/^\[\*\*(.+?)\*\*\]\((https:\/\/[^\s)]+)\)/);
+    if(!service)continue;
+    const p=record(service[1],service[2],source);
+    if(!p)continue;
+    const proof=cells[7].match(/\]\((https:\/\/[^\s)]+)\)/)?.[1];
+    p.reportedTerms=[cells[2],cells[3],cells[5]].join(" · ").slice(0,1200);
+    p.termsSource=source.name;p.termsSourceUrl=proof||source.page;
+    p.tags=["Текст"];
+    p.searchTerms=cells.slice(1,7).join(" ").slice(0,2000);
+    result.push(p);
+  }
+  return result;
+}
 async function main(){
   const input=process.argv.slice(2);
-  const parsers=[t=>parseHub(JSON.parse(t.replace(/^\uFEFF/,""))),parseNewAPI,parseAwesome,parseProviderDirectory,parseFreeModels,parseManifest,parseFreeLLMCatalog];
+  const parsers=[t=>parseHub(JSON.parse(t.replace(/^\uFEFF/,""))),parseNewAPI,parseAwesome,parseProviderDirectory,parseFreeModels,parseManifest,parseFreeLLMCatalog,parseFreeAIReference];
   let previous=null;
   if(!input.length&&process.env.CATALOG_OFFLINE!=="1"){
     try{

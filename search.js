@@ -4,6 +4,17 @@ const searchAliases={
   gemini:["джемини","гемини"],openrouter:["опенроутер","опен маршрутизатор"],
   groq:["грок"],cloudflare:["клаудфлер"],glm:["чатглм","智谱"]
 };
+const searchFacets={
+  free:"бесплатно бесплатный free zero",
+  trial:"пробный тестовый бонус trial credits",
+  community:"сообщество community неподтвержденный",
+  china:"китай китайский china chinese 中国",
+  global:"глобальный международный global",
+  "Текст":"текст text chat чат llm",
+  "Изображения":"изображения картинки image vision фото",
+  "Аудио":"аудио audio speech голос речь",
+  "Эмбеддинги":"эмбеддинги embeddings embedding vectors векторы"
+};
 function normalizeSearch(value){
   return String(value??"").normalize("NFKC").toLocaleLowerCase("ru")
     .replace(/ё/g,"е").replace(/[^\p{L}\p{N}]+/gu," ").trim();
@@ -32,7 +43,8 @@ function indexProvider(p){
   const models=normalizeSearch([...(p.models||[]),...(p.offer?.rows||[]).map(r=>r[0]),p.example].join(" "));
   const alias=normalizeSearch(Object.entries(searchAliases)
     .filter(([key])=>(name+" "+models).includes(key)).flatMap(([,v])=>v).join(" "));
-  const other=normalizeSearch([...(p.aliases||[]),p.focus,p.summary,p.searchTerms,p.source,p.evidence,
+  const facets=[p.type,p.region,...(p.tags||[])].map(key=>searchFacets[key]||"");
+  const other=normalizeSearch([...(p.aliases||[]),...facets,p.focus,p.summary,p.searchTerms,p.source,p.evidence,
     p.modelsSource,p.termsSource,p.start,...(p.tags||[])].join(" "));
   const fields=[name,models,alias,other];
   const result={name,fields,tokens:fields.map(searchWords)};

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:36:22.051Z",
+  "updatedAt": "2026-12-19T22:54:51.868Z",
   "sources": [
     {
       "name": "AI Welfare Hub",
       "url": "https://github.com/wynx1123/ai-welfare-hub",
       "feedUrl": "https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/data/sites.json",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -1064,8 +1064,8 @@
       "name": "Free NewAPI",
       "url": "https://github.com/kirito8/free-newapi",
       "feedUrl": "https://raw.githubusercontent.com/kirito8/free-newapi/main/README.md",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -1414,8 +1414,8 @@
       "name": "Awesome Free LLM API",
       "url": "https://github.com/peter123023/awesome-free-llm-api",
       "feedUrl": "https://raw.githubusercontent.com/peter123023/awesome-free-llm-api/main/README.md",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -1785,8 +1785,8 @@
       "name": "Awesome Free AI Providers",
       "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
       "feedUrl": "https://raw.githubusercontent.com/ai-gateways/awesome-free-ai-providers/main/README.md",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -2594,8 +2594,8 @@
       "name": "Free Models",
       "url": "https://github.com/justjavac/free-models",
       "feedUrl": "https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -2985,8 +2985,8 @@
       "name": "Manifest Free LLM APIs",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
       "feedUrl": "https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/data.json",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -3574,8 +3574,8 @@
       "name": "FreeLLM Catalog",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
       "feedUrl": "https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",
-      "checkedAt": "2026-12-19T18:36:22.051Z",
-      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
       "state": "current",
       "sites": [
         {
@@ -4041,9 +4041,2418 @@
           "searchTerms": "Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud. ollama-cloud"
         }
       ]
+    },
+    {
+      "name": "Awesome Free AI · LLM",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "feedUrl": "https://raw.githubusercontent.com/KhairallahA/awesome-free-ai/main/providers/llm.md",
+      "checkedAt": "2026-12-19T22:54:51.868Z",
+      "attemptedAt": "2026-12-19T22:54:51.868Z",
+      "state": "current",
+      "sites": [
+        {
+          "name": "AI Horde",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "aihorde.net",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://aihorde.net/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free community-run image and text generation, usable anonymously with no account · Queue-based; anonymous users get lower queue priority than registered free API keys; volunteer workers, no SLA",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://github.com/Haidra-Org/AI-Horde",
+          "searchTerms": "[**AI Horde**](https://aihorde.net) 🟢 Always free Free community-run image and text generation, usable anonymously with no account `https://oai.aihorde.net/v1` Queue-based; anonymous users get lower queue priority than registered free API keys; volunteer workers, no SLA ✅"
+        },
+        {
+          "name": "BeatAPI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "beatapi.io",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://beatapi.io/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · 3 models free for a limited time: DeepSeek V4.1 Flash, GLM 5.3 Flash, Hunyuan HY4 Flash · Limited time, may be withdrawn; 1 free request/min before first top-up; daily allowance can change",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://beatapi.io/",
+          "searchTerms": "[**BeatAPI**](https://beatapi.io) 🟢 Always free 3 models free for a limited time: DeepSeek V4.1 Flash, GLM 5.3 Flash, Hunyuan HY4 Flash `https://api.beatapi.io/v1` Limited time, may be withdrawn; 1 free request/min before first top-up; daily allowance can change ❔"
+        },
+        {
+          "name": "BlockRun",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "blockrun.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://blockrun.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · 9 open-source models free, no key, no wallet, no signup · 10 requests/minute and 100 requests/hour per IP; busy free models may be answered by another free model",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://blockrun.ai/free",
+          "searchTerms": "[**BlockRun**](https://blockrun.ai/free) 🟢 Always free 9 open-source models free, no key, no wallet, no signup `https://blockrun.ai/api/v1` 10 requests/minute and 100 requests/hour per IP; busy free models may be answered by another free model ✅"
+        },
+        {
+          "name": "Cohere",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cohere.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cohere.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Trial API key, created automatically on sign-up; calls are free · 1,000 API calls/month, 20 requests/min; trial keys not permitted for production or commercial use",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.cohere.com/docs/rate-limits",
+          "searchTerms": "[**Cohere**](https://cohere.com/) 🟢 Always free Trial API key, created automatically on sign-up; calls are free — 1,000 API calls/month, 20 requests/min; trial keys not permitted for production or commercial use ❔"
+        },
+        {
+          "name": "FreeInference",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "freeinference.org",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://freeinference.org/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free OpenAI- and Anthropic-compatible API with frontier open models, no credit card · Research/education focus; 18+ only; prompts and responses logged for research; quota not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://freeinference.org",
+          "searchTerms": "[**FreeInference**](https://freeinference.org) 🟢 Always free Free OpenAI- and Anthropic-compatible API with frontier open models, no credit card `https://freeinference.org/v1` Research/education focus; 18+ only; prompts and responses logged for research; quota not published ✅"
+        },
+        {
+          "name": "Google AI Studio (Gemini API)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "aistudio.google.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://aistudio.google.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free tier: input and output free of charge on many models, e.g. Gemini 3.8 Flash, 3.5 Flash-Lite, Gemma 4 · Per-model RPM/TPM/RPD limits; free-tier content used to improve Google products; some models have no free tier",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+          "searchTerms": "[**Google AI Studio (Gemini API)**](https://aistudio.google.com) 🟢 Always free Free tier: input and output free of charge on many models, e.g. Gemini 3.8 Flash, 3.5 Flash-Lite, Gemma 4 `https://generativelanguage.googleapis.com/v1beta/openai/` Per-model RPM/TPM/RPD limits; free-tier content used to improve Google products; some models have no free tier ✅"
+        },
+        {
+          "name": "Groq",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "console.groq.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://console.groq.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free plan with per-model limits, e.g. openai/gpt-oss-120b: 10 RPM, 100 RPD, 8K TPM, 200K TPD · Free plan limits are lower than Developer plan; limits vary by model and are listed per model",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://console.groq.com/docs/rate-limits",
+          "searchTerms": "[**Groq**](https://console.groq.com) 🟢 Always free Free plan with per-model limits, e.g. openai/gpt-oss-120b: 10 RPM, 100 RPD, 8K TPM, 200K TPD `https://api.groq.com/openai/v1` Free plan limits are lower than Developer plan; limits vary by model and are listed per model ❔"
+        },
+        {
+          "name": "iFlytek Spark Lite",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.xfyun.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.xfyun.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Spark Lite model supports free use; free quota can be claimed on the product page · Quota amount not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+          "searchTerms": "[**iFlytek Spark Lite**](https://www.xfyun.cn/doc/spark/HTTP调用文档.html) 🟢 Always free Spark Lite model supports free use; free quota can be claimed on the product page `https://spark-api-open.xf-yun.com/v1` Quota amount not published ❔"
+        },
+        {
+          "name": "Kado",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "kado.so",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://kado.so/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Permanent $0 ad-funded LLM API (Managed Free), no paid tier · No card; email verification needed; Sandbox tier allows 5 daily users, dev/testing only; ad-funded",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://kado.so/docs/products/llm",
+          "searchTerms": "[**Kado**](https://kado.so/) 🟢 Always free Permanent $0 ad-funded LLM API (Managed Free), no paid tier `https://api.kado.so/v1` No card; email verification needed; Sandbox tier allows 5 daily users, dev/testing only; ad-funded ✅"
+        },
+        {
+          "name": "Kilo AI Gateway",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "kilo.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://kilo.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free models via Kilo Gateway, including Auto Free (kilo-auto/free) router · Free models may be rate limited upstream; Auto Free may route to providers that log and train on prompts",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+          "searchTerms": "[**Kilo AI Gateway**](https://kilo.ai) 🟢 Always free Free models via Kilo Gateway, including Auto Free (kilo-auto/free) router `https://ai-gateway.kilo.ai/api/v1` Free models may be rate limited upstream; Auto Free may route to providers that log and train on prompts ❔"
+        },
+        {
+          "name": "KRAFTON Raon",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "raon.krafton.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://raon.krafton.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · API access free for a limited time to celebrate the model release · Sign-up required for API; per-user token and request limits may apply; future charges not announced",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://raon.krafton.ai/en/",
+          "searchTerms": "[**KRAFTON Raon**](https://raon.krafton.ai/en/) 🟢 Always free API access free for a limited time to celebrate the model release `https://raon-api.krafton.ai/v1` Sign-up required for API; per-user token and request limits may apply; future charges not announced ❔"
+        },
+        {
+          "name": "LLM.kiwi",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "llm.kiwi",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://llm.kiwi/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free plan at EUR 0.00 for the OpenAI-compatible API, no card · Baseline rate limits, exact numbers not published on pricing page; Pro is EUR 29.99/month",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://llm.kiwi/pricing",
+          "searchTerms": "[**LLM.kiwi**](https://llm.kiwi/pricing) 🟢 Always free Free plan at EUR 0.00 for the OpenAI-compatible API, no card `https://api.llm.kiwi/v1` Baseline rate limits, exact numbers not published on pricing page; Pro is EUR 29.99/month ✅"
+        },
+        {
+          "name": "Logfare",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "logfare.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://logfare.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free LLM inference with fair-use limits, no credit card · Logs every request (prompts, completions, metadata), may be used after PII scrubbing; 20/min, 2,500/day",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://logfare.ai/",
+          "searchTerms": "[**Logfare**](https://logfare.ai) 🟢 Always free Free LLM inference with fair-use limits, no credit card `https://logfare.ai/v1` Logs every request (prompts, completions, metadata), may be used after PII scrubbing; 20/min, 2,500/day ✅"
+        },
+        {
+          "name": "Merkium",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.merkium.nl",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.merkium.nl/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Current models available through the Merkium API at no charge · Pricing may change; free tier 30 requests per minute per API key, one request every 2 seconds",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.merkium.nl/pricing",
+          "searchTerms": "[**Merkium**](https://www.merkium.nl/pricing) 🟢 Always free Current models available through the Merkium API at no charge `https://chat.merkium.nl/api/v1` Pricing may change; free tier 30 requests per minute per API key, one request every 2 seconds ❔"
+        },
+        {
+          "name": "Mixlayer",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.mixlayer.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.mixlayer.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free model qwen/qwen3.5-4b-free at $0.00 per 1M input and output tokens · Free models do not require prepaid credit; free-model rate limits not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://mixlayer.com/pricing",
+          "searchTerms": "[**Mixlayer**](https://docs.mixlayer.com/credits-and-limits) 🟢 Always free Free model qwen/qwen3.5-4b-free at $0.00 per 1M input and output tokens `https://mixlayer.ai/v1` Free models do not require prepaid credit; free-model rate limits not published ❔"
+        },
+        {
+          "name": "ModelScope API-Inference",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "modelscope.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://modelscope.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free API-Inference calls on open models for registered users; limits adjust dynamically · Needs Alibaba Cloud account binding and real-name verification; non-commercial; single-concurrency target",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
+          "searchTerms": "[**ModelScope API-Inference**](https://modelscope.cn) 🟢 Always free Free API-Inference calls on open models for registered users; limits adjust dynamically `https://api-inference.modelscope.cn/v1/` Needs Alibaba Cloud account binding and real-name verification; non-commercial; single-concurrency target ✅"
+        },
+        {
+          "name": "NLP Cloud",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "nlpcloud.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://nlpcloud.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free plan at $0 to test the models, no credit card · Throughput very limited; 2 parallel requests; free-plan request rate marked Variable",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://nlpcloud.com/pricing.html",
+          "searchTerms": "[**NLP Cloud**](https://nlpcloud.com/) 🟢 Always free Free plan at $0 to test the models, no credit card — Throughput very limited; 2 parallel requests; free-plan request rate marked Variable ✅"
+        },
+        {
+          "name": "Nous Portal",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "portal.nousresearch.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://portal.nousresearch.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free model in catalog: Upstage Solar Mini 4.5 (free), priced FREE · Free-model rate limits not published; other models are paid per token or discounted",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://portal.nousresearch.com/models",
+          "searchTerms": "[**Nous Portal**](https://portal.nousresearch.com) 🟢 Always free Free model in catalog: Upstage Solar Mini 4.5 (free), priced FREE `https://inference-api.nousresearch.com/v1` Free-model rate limits not published; other models are paid per token or discounted ❔"
+        },
+        {
+          "name": "NVIDIA NIM (build.nvidia.com)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "build.nvidia.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://build.nvidia.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free access to NIM API endpoints for prototyping for NVIDIA Developer Program members · For prototyping and development, not production; production needs NVIDIA AI Enterprise license",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.api.nvidia.com/nim/docs/product",
+          "searchTerms": "[**NVIDIA NIM (build.nvidia.com)**](https://build.nvidia.com) 🟢 Always free Free access to NIM API endpoints for prototyping for NVIDIA Developer Program members `https://integrate.api.nvidia.com/v1` For prototyping and development, not production; production needs NVIDIA AI Enterprise license ❔"
+        },
+        {
+          "name": "OpenRouter",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "openrouter.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://openrouter.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free plan: 25+ free models from 4 free providers, 50 requests/day, 20 requests/minute · Free models end in :free; daily cap rises to 1,000 requests after purchasing at least 10 credits all time",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://openrouter.ai/pricing",
+          "searchTerms": "[**OpenRouter**](https://openrouter.ai) 🟢 Always free Free plan: 25+ free models from 4 free providers, 50 requests/day, 20 requests/minute `https://openrouter.ai/api/v1` Free models end in :free; daily cap rises to 1,000 requests after purchasing at least 10 credits all time ✅"
+        },
+        {
+          "name": "OpenTyphoon (Typhoon API)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "opentyphoon.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://opentyphoon.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Typhoon API is free to use (research showcase); free API key from the playground · Rate limited: 5 RPS / 200 RPM for chat models, 2 RPS / 20 RPM for OCR; usage data collected",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.opentyphoon.ai/en/faq/",
+          "searchTerms": "[**OpenTyphoon (Typhoon API)**](https://opentyphoon.ai) 🟢 Always free Typhoon API is free to use (research showcase); free API key from the playground `https://api.opentyphoon.ai/v1` Rate limited: 5 RPS / 200 RPM for chat models, 2 RPS / 20 RPM for OCR; usage data collected ❔"
+        },
+        {
+          "name": "OVHcloud AI Endpoints",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "endpoints.ai.cloud.ovh.net",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://endpoints.ai.cloud.ovh.net/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Anonymous access without an API key works; 13 of 33 catalog models are priced at $0 (e.g. whisper-large-v3) · Anonymous: 2 requests/min per IP and per model; most LLMs priced; anonymous billing of paid models not stated",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+          "searchTerms": "[**OVHcloud AI Endpoints**](https://endpoints.ai.cloud.ovh.net) 🟢 Always free Anonymous access without an API key works; 13 of 33 catalog models are priced at $0 (e.g. whisper-large-v3) `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` Anonymous: 2 requests/min per IP and per model; most LLMs priced; anonymous billing of paid models not stated ✅"
+        },
+        {
+          "name": "PLaMo API (Preferred Networks)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.plamo.preferredai.jp",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.plamo.preferredai.jp/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · plamo-3.0-fin-beta has no token charge on any plan; plamo-3.0-translate-trial is 0 yen until January 31, 2027 · Free plan stores inputs and outputs and uses them for training; quotas not published on this page",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.plamo.preferredai.jp/en/pricing",
+          "searchTerms": "[**PLaMo API (Preferred Networks)**](https://docs.plamo.preferredai.jp/en/pricing) 🟢 Always free plamo-3.0-fin-beta has no token charge on any plan; plamo-3.0-translate-trial is 0 yen until January 31, 2027 `https://api.platform.preferredai.jp/v1` Free plan stores inputs and outputs and uses them for training; quotas not published on this page ❔"
+        },
+        {
+          "name": "Plugsky",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "plugsky.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://plugsky.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free plan at $0: 500 requests/day and 250K tokens/day (100 / 50K for new accounts) · No card; Micro and Lite models only; 32K input / 2K output; 2 concurrent (1 new), 30 RPM",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://plugsky.com/pricing",
+          "searchTerms": "[**Plugsky**](https://plugsky.com/) 🟢 Always free Free plan at $0: 500 requests/day and 250K tokens/day (100 / 50K for new accounts) `https://api.plugsky.com/v1` No card; Micro and Lite models only; 32K input / 2K output; 2 concurrent (1 new), 30 RPM ✅"
+        },
+        {
+          "name": "Requesty",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "requesty.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://requesty.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free models with 200 requests per day · No credit card, no trial expiry; only free models on the free tier",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.requesty.ai/free-models",
+          "searchTerms": "[**Requesty**](https://requesty.ai/) 🟢 Always free Free models with 200 requests per day `https://router.requesty.ai/v1` No credit card, no trial expiry; only free models on the free tier ✅"
+        },
+        {
+          "name": "Routeway",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "routeway.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://routeway.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free models (IDs ending in :free) cost $0.00 for all tokens · 200 requests/day, resets 00:00 UTC; RPM listed as 20 (FAQ) and 5 (rate limits page); dev/testing only, no SLA",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.routeway.ai/getting-started/models.md",
+          "searchTerms": "[**Routeway**](https://routeway.ai/) 🟢 Always free Free models (IDs ending in :free) cost $0.00 for all tokens `https://api.routeway.ai/v1` 200 requests/day, resets 00:00 UTC; RPM listed as 20 (FAQ) and 5 (rate limits page); dev/testing only, no SLA ❔"
+        },
+        {
+          "name": "SEA-LION API",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.sea-lion.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.sea-lion.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free SEA-LION API for proof-of-concept development (Trial API Key) · 10 requests per minute per user; no limit increases on free POC tier; not for production",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.sea-lion.ai/overview/readme/faq.md",
+          "searchTerms": "[**SEA-LION API**](https://docs.sea-lion.ai/guides/inferencing/api) 🟢 Always free Free SEA-LION API for proof-of-concept development (Trial API Key) `https://api.sea-lion.ai/v1` 10 requests per minute per user; no limit increases on free POC tier; not for production ❔"
+        },
+        {
+          "name": "SenseNova (SenseTime)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.sensenova.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.sensenova.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free public-beta plan at CNY 0/month with SenseNova 6.9 Flash and U1.6 Lite · Public beta, limited-time capacity release; paid tiers coming soon; usage limits not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.sensenova.cn/token-plan",
+          "searchTerms": "[**SenseNova (SenseTime)**](https://www.sensenova.cn/token-plan) 🟢 Always free Free public-beta plan at CNY 0/month with SenseNova 6.9 Flash and U1.6 Lite — Public beta, limited-time capacity release; paid tiers coming soon; usage limits not published ❔"
+        },
+        {
+          "name": "SiliconFlow",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.siliconflow.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.siliconflow.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Several models are free (e.g. GLM-Z1-9B, Hunyuan-MT-7B, bge-m3, Kolors, SenseVoiceSmall) · New users usually also get sign-up credit (amount not stated); free-model rate limits not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.siliconflow.cn/pricing",
+          "searchTerms": "[**SiliconFlow**](https://www.siliconflow.cn/pricing) 🟢 Always free Several models are free (e.g. GLM-Z1-9B, Hunyuan-MT-7B, bge-m3, Kolors, SenseVoiceSmall) `https://api.siliconflow.cn/v1` New users usually also get sign-up credit (amount not stated); free-model rate limits not published ❔"
+        },
+        {
+          "name": "Tinker (Thinking Machines Lab)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "thinkingmachines.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://thinkingmachines.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free-tier model ID for Inkling 2 Mini priced at $0.00 for prefill, sample and train · 64K context limit on the free tier; subject to rate limits, exact limits not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://thinkingmachines.ai/tinker/pricing/",
+          "searchTerms": "[**Tinker (Thinking Machines Lab)**](https://thinkingmachines.ai/tinker/pricing/) 🟢 Always free Free-tier model ID for Inkling 2 Mini priced at $0.00 for prefill, sample and train `https://tinker.thinkingmachines.dev/services/tinker-prod/oai/api/v1` 64K context limit on the free tier; subject to rate limits, exact limits not published ❔"
+        },
+        {
+          "name": "Together AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.together.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.together.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · One model priced Free on the price list: Ternary Bonsai 27B · Only this model is listed as Free; all other models are paid per token",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.together.ai/pricing",
+          "searchTerms": "[**Together AI**](https://www.together.ai) 🟢 Always free One model priced Free on the price list: Ternary Bonsai 27B `https://api.together.ai/v1` Only this model is listed as Free; all other models are paid per token ❔"
+        },
+        {
+          "name": "Z.ai (Zhipu GLM) Flash models",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "z.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://z.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Three models priced Free: GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash · Only these Flash models are free; others are paid (Limited-time Free applies to cached input storage only)",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.z.ai/guides/overview/pricing",
+          "searchTerms": "[**Z.ai (Zhipu GLM) Flash models**](https://z.ai) 🟢 Always free Three models priced Free: GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash `https://api.z.ai/api/paas/v4/` Only these Flash models are free; others are paid (Limited-time Free applies to cached input storage only) ❔"
+        },
+        {
+          "name": "Zhipu BigModel (China)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.bigmodel.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.bigmodel.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🟢 Always free · Free models incl. GLM-4.7-Flash, GLM-4.5-Flash, GLM-4-Flash-250414, GLM-4.6V-Flash, CogView-3-Flash · Concurrency limits per model and account tier; exact free-model limits not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+          "searchTerms": "[**Zhipu BigModel (China)**](https://docs.bigmodel.cn/cn/guide/start/model-overview) 🟢 Always free Free models incl. GLM-4.7-Flash, GLM-4.5-Flash, GLM-4-Flash-250414, GLM-4.6V-Flash, CogView-3-Flash `https://open.bigmodel.cn/api/paas/v4` Concurrency limits per model and account tier; exact free-model limits not published ❔"
+        },
+        {
+          "name": "Aion Labs",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.aionlabs.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.aionlabs.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free Tier ($0) with a daily credit allowance for agent jobs, the API and browser chat · Payment card is verified to activate the free tier (never charged); credit amount not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.aionlabs.ai/pricing/",
+          "searchTerms": "[**Aion Labs**](https://www.aionlabs.ai/pricing/) 🔁 Renews Free Tier ($0) with a daily credit allowance for agent jobs, the API and browser chat `https://api.aionlabs.ai/v1` Payment card is verified to activate the free tier (never charged); credit amount not published 💳"
+        },
+        {
+          "name": "AMD Radeon Cloud (Token Factory)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "developer.amd.com.cn",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://developer.amd.com.cn/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Token Factory hosted models are free via an OpenAI-compatible API, no credits spent · RPM and concurrency limits; daily points cap resets 00:00 Beijing time; trial/dev use, not production",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+          "searchTerms": "[**AMD Radeon Cloud (Token Factory)**](https://developer.amd.com.cn/radeon/tokenfactory) 🔁 Renews Token Factory hosted models are free via an OpenAI-compatible API, no credits spent `https://developer.amd.com.cn/radeon/api/v1` RPM and concurrency limits; daily points cap resets 00:00 Beijing time; trial/dev use, not production ❔"
+        },
+        {
+          "name": "AnyAPI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "anyapi.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://anyapi.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free plan: 100K ANY Tokens per day with access to free models · No credit card required; limited API calls; community support",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://anyapi.ai/pricing",
+          "searchTerms": "[**AnyAPI**](https://anyapi.ai/pricing) 🔁 Renews Free plan: 100K ANY Tokens per day with access to free models `https://api.anyapi.ai/v1` No credit card required; limited API calls; community support ✅"
+        },
+        {
+          "name": "AxForge",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "axforge.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://axforge.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 3M free serverless tokens every 30 days for every new account · Card check required (nothing charged); EU-hosted",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://axforge.ai/",
+          "searchTerms": "[**AxForge**](https://axforge.ai/) 🔁 Renews 3M free serverless tokens every 30 days for every new account `https://api.axforge.ai/v1` Card check required (nothing charged); EU-hosted 💳"
+        },
+        {
+          "name": "BazaarLink",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "bazaarlink.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://bazaarlink.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 6 free models, no credit card required · No credit: 10 RPM, 60 weighted units/day shared across free models; with credit 20 RPM/120; resets 00:00 UTC",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://bazaarlink.ai/free",
+          "searchTerms": "[**BazaarLink**](https://bazaarlink.ai/free) 🔁 Renews 6 free models, no credit card required `https://api.bazaarlink.ai/v1` No credit: 10 RPM, 60 weighted units/day shared across free models; with credit 20 RPM/120; resets 00:00 UTC ✅"
+        },
+        {
+          "name": "Bytez",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.bytez.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.bytez.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free plan: $1 in free credits, refreshed every 4 weeks · Open models up to 7B; 1 concurrent request (open models); credits expire 4 weeks after grant",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.bytez.com/model-api/docs/billing",
+          "searchTerms": "[**Bytez**](https://docs.bytez.com/model-api/docs/billing) 🔁 Renews Free plan: $1 in free credits, refreshed every 4 weeks `https://api.bytez.com/models/v2/openai/v1` Open models up to 7B; 1 concurrent request (open models); credits expire 4 weeks after grant ❔"
+        },
+        {
+          "name": "CheapLLM",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cheapllm.shop",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cheapllm.shop/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 25,000 input + 2,000 output tokens/hour on deepseek-v4.1-flash-1017; qwen4-35b-a3b free, no hourly limit · Free tier refills hourly; deepseek-v4.1-flash-1214 is paid only; no card; requests may queue when busy",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://cheapllm.shop/",
+          "searchTerms": "[**CheapLLM**](https://cheapllm.shop/) 🔁 Renews 25,000 input + 2,000 output tokens/hour on deepseek-v4.1-flash-1017; qwen4-35b-a3b free, no hourly limit — Free tier refills hourly; deepseek-v4.1-flash-1214 is paid only; no card; requests may queue when busy ✅"
+        },
+        {
+          "name": "Cloudflare Workers AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "developers.cloudflare.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://developers.cloudflare.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 10,000 Neurons per day at no charge on the Workers Free plan · Resets daily at 00:00 UTC; above 10,000 Neurons/day needs Workers Paid plan; some models require paid billing",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "searchTerms": "[**Cloudflare Workers AI**](https://developers.cloudflare.com/workers-ai/) 🔁 Renews 10,000 Neurons per day at no charge on the Workers Free plan `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` Resets daily at 00:00 UTC; above 10,000 Neurons/day needs Workers Paid plan; some models require paid billing ✅"
+        },
+        {
+          "name": "Cloudflare Workers AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "dash.cloudflare.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://dash.cloudflare.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 10,000 Neurons per day at no charge on the Workers Free plan · Resets daily at 00:00 UTC; above the free allocation you must upgrade to Workers Paid; standard limit 20 RPM",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "searchTerms": "[**Cloudflare Workers AI**](https://dash.cloudflare.com/) 🔁 Renews 10,000 Neurons per day at no charge on the Workers Free plan `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` Resets daily at 00:00 UTC; above the free allocation you must upgrade to Workers Paid; standard limit 20 RPM ❔"
+        },
+        {
+          "name": "Cohere",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "dashboard.cohere.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://dashboard.cohere.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free trial API key, limited to 1,000 API calls a month · Trial keys are rate limited (e.g. 20 req/min on Chat) and not permitted for production or commercial purposes",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.cohere.com/docs/rate-limits",
+          "searchTerms": "[**Cohere**](https://dashboard.cohere.com) 🔁 Renews Free trial API key, limited to 1,000 API calls a month `https://api.cohere.ai/compatibility/v1` Trial keys are rate limited (e.g. 20 req/min on Chat) and not permitted for production or commercial purposes ✅"
+        },
+        {
+          "name": "Gonka Broker",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "gonkabroker.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://gonkabroker.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · At least 1M tokens per month on any model, renewed every calendar month · No credit card; sign-up mentions adding a card for paid use; free tokens spent first if you top up",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://gonkabroker.com",
+          "searchTerms": "[**Gonka Broker**](https://gonkabroker.com) 🔁 Renews At least 1M tokens per month on any model, renewed every calendar month `https://proxy.gonkabroker.com/v1` No credit card; sign-up mentions adding a card for paid use; free tokens spent first if you top up ✅"
+        },
+        {
+          "name": "IBM watsonx.ai (Lite plan)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.ibm.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.ibm.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free plan: up to 300,000 foundation model tokens per month · Free plan also lists up to 20 CUH per month; card requirement not stated on pricing page",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.ibm.com/products/watsonx-ai/pricing",
+          "searchTerms": "[**IBM watsonx.ai (Lite plan)**](https://www.ibm.com/products/watsonx-ai/pricing) 🔁 Renews Free plan: up to 300,000 foundation model tokens per month — Free plan also lists up to 20 CUH per month; card requirement not stated on pricing page ❔"
+        },
+        {
+          "name": "Inferbase",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "inferbase.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://inferbase.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 5,000 requests a month free · No card; gateway that routes across models",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://inferbase.ai",
+          "searchTerms": "[**Inferbase**](https://inferbase.ai) 🔁 Renews 5,000 requests a month free `https://api.inferbase.ai/v1` No card; gateway that routes across models ✅"
+        },
+        {
+          "name": "Inpherio",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "inpherio.co.uk",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://inpherio.co.uk/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Models badged Free* at no cost: per-model hourly limit (up to 20 calls/hour) and 25 free calls a day total · Verified email required, no card; free models can change; paid traffic gets priority",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://inpherio.co.uk/",
+          "searchTerms": "[**Inpherio**](https://inpherio.co.uk/) 🔁 Renews Models badged Free* at no cost: per-model hourly limit (up to 20 calls/hour) and 25 free calls a day total — Verified email required, no card; free models can change; paid traffic gets priority ✅"
+        },
+        {
+          "name": "Kiosapi.id",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "kiosapi.id",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://kiosapi.id/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 3 models marked Gratis (Gemma 4 26B, SEA-LION 27B, GLM-4.7 Flash) within a daily quota · Daily quota size not published; prepaid Rupiah balance for paid models",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://kiosapi.id/pricing",
+          "searchTerms": "[**Kiosapi.id**](https://kiosapi.id/pricing) 🔁 Renews 3 models marked Gratis (Gemma 4 26B, SEA-LION 27B, GLM-4.7 Flash) within a daily quota `https://api.kiosapi.id/v1` Daily quota size not published; prepaid Rupiah balance for paid models ❔"
+        },
+        {
+          "name": "LLMTR",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "llmtr.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://llmtr.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Several $0 models (Nemotron 3 Ultra, Qwen3.8 27B free, Nemotron 3.5 Super VL free) with daily quota · Daily quota size not published; some free models limited-time (Muse Ember free until 16 Dec 2026)",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://llmtr.com/llms-full.txt",
+          "searchTerms": "[**LLMTR**](https://llmtr.com/en/terms) 🔁 Renews Several $0 models (Nemotron 3 Ultra, Qwen3.8 27B free, Nemotron 3.5 Super VL free) with daily quota — Daily quota size not published; some free models limited-time (Muse Ember free until 16 Dec 2026) ❔"
+        },
+        {
+          "name": "MegaNova AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.meganova.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.meganova.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Tier 1 free registration: 50 free requests per day on selected models (Manta Mini, Manta Flash and others) · No credit card; free quota resets daily at 00:00 UTC; higher tiers need deposits or spend",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.meganova.ai/free-model-quota",
+          "searchTerms": "[**MegaNova AI**](https://docs.meganova.ai/tiers) 🔁 Renews Tier 1 free registration: 50 free requests per day on selected models (Manta Mini, Manta Flash and others) — No credit card; free quota resets daily at 00:00 UTC; higher tiers need deposits or spend ✅"
+        },
+        {
+          "name": "Moark (Gitee AI)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "moark.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://moark.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 100 free API calls per day with the free trial access token · Models marked free need purchase of any resource pack (FAQ Q1); trial token capped at 100 calls/day",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://moark.com/docs/FAQ",
+          "searchTerms": "[**Moark (Gitee AI)**](https://moark.com/docs/FAQ) 🔁 Renews 100 free API calls per day with the free trial access token `https://api.moark.com/v1` Models marked free need purchase of any resource pack (FAQ Q1); trial token capped at 100 calls/day ❔"
+        },
+        {
+          "name": "Munito AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.munito.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.munito.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free tier with daily token caps: 2,000,000 tokens/day for some models, 4,000,000 for others · Verified phone number required; spare capacity only, lower priority; resets 00:00 UTC; 256K context",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.munito.ai/pricing",
+          "searchTerms": "[**Munito AI**](https://docs.munito.ai/pricing) 🔁 Renews Free tier with daily token caps: 2,000,000 tokens/day for some models, 4,000,000 for others `https://api.munito.ai/inference/v1` Verified phone number required; spare capacity only, lower priority; resets 00:00 UTC; 256K context ❔"
+        },
+        {
+          "name": "NovAI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "aiapi-pro.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://aiapi-pro.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · 5 free Chinese models, 10 free-model calls a day, 5 requests per minute · No credit card, deposit or phone; resets 00:00 UTC+8; cogvideox-flash capped at 5 free videos/day",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://aiapi-pro.com/free/index.html",
+          "searchTerms": "[**NovAI**](https://aiapi-pro.com/free) 🔁 Renews 5 free Chinese models, 10 free-model calls a day, 5 requests per minute `https://aiapi-pro.com/v1` No credit card, deposit or phone; resets 00:00 UTC+8; cogvideox-flash capped at 5 free videos/day ✅"
+        },
+        {
+          "name": "OpenAI API data-sharing program",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "platform.openai.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://platform.openai.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Daily complimentary tokens on API traffic shared with OpenAI (1M/day for Launch and Grow tiers) · Opt-in data sharing required; only eligible orgs; positive account balance needed; excludes tool use",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+          "searchTerms": "[**OpenAI API data-sharing program**](https://platform.openai.com) 🔁 Renews Daily complimentary tokens on API traffic shared with OpenAI (1M/day for Launch and Grow tiers) `https://api.openai.com/v1` Opt-in data sharing required; only eligible orgs; positive account balance needed; excludes tool use ❔"
+        },
+        {
+          "name": "OrcaRouter",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.orcarouter.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.orcarouter.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Models with -free suffix at $0; accounts that never topped up get 10 requests/min and 50 requests/day · Prompt-size cap on lowest tier (not published); free lineup rotates; higher limits after $20 lifetime spend",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.orcarouter.ai/routing/free-models",
+          "searchTerms": "[**OrcaRouter**](https://www.orcarouter.ai/) 🔁 Renews Models with -free suffix at $0; accounts that never topped up get 10 requests/min and 50 requests/day — Prompt-size cap on lowest tier (not published); free lineup rotates; higher limits after $20 lifetime spend ✅"
+        },
+        {
+          "name": "Sail Research",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.sailresearch.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.sailresearch.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · $5 per month in free credits on the Free plan · Payment method must be attached to get the credits",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.sailresearch.com/pricing",
+          "searchTerms": "[**Sail Research**](https://docs.sailresearch.com/pricing) 🔁 Renews $5 per month in free credits on the Free plan — Payment method must be attached to get the credits 💳"
+        },
+        {
+          "name": "Sakura AI Engine",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "ai.sakura.ad.jp",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://ai.sakura.ad.jp/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free foundation-model plan with a monthly free request allowance · gpt-oss-120b: up to 3,000 requests per month on the free plan; free allowance resets the next month",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://ai.sakura.ad.jp/sakura-ai/ai-engine/",
+          "searchTerms": "[**Sakura AI Engine**](https://ai.sakura.ad.jp/sakura-ai/ai-engine/) 🔁 Renews Free foundation-model plan with a monthly free request allowance `https://api.ai.sakura.ad.jp` gpt-oss-120b: up to 3,000 requests per month on the free plan; free allowance resets the next month ❔"
+        },
+        {
+          "name": "Synap",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "synap402.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://synap402.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · qwen3-coder-30b free: 100,000 tokens and 50 requests/day on day one, then 30,000 tokens and 25 requests/day · Google or email sign-in; 10/min per key; resets 00:00 UTC; other models need credits; no card to start",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://synap402.com/docs",
+          "searchTerms": "[**Synap**](https://synap402.com) 🔁 Renews qwen3-coder-30b free: 100,000 tokens and 50 requests/day on day one, then 30,000 tokens and 25 requests/day `https://synap402.com/v1` Google or email sign-in; 10/min per key; resets 00:00 UTC; other models need credits; no card to start ✅"
+        },
+        {
+          "name": "Tencent EdgeOne Makers Models",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "pages.edgeone.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://pages.edgeone.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free Edition includes a free quota for built-in models through the Models gateway · 500,000 tokens per month; 300 seconds max runtime per request",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://pages.edgeone.ai/document/limits-and-quotas",
+          "searchTerms": "[**Tencent EdgeOne Makers Models**](https://pages.edgeone.ai/document/limits-and-quotas) 🔁 Renews Free Edition includes a free quota for built-in models through the Models gateway — 500,000 tokens per month; 300 seconds max runtime per request ❔"
+        },
+        {
+          "name": "Token Harbor",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "tokenharbor.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://tokenharbor.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free $0 plan: free allowance on a rolling 7-day period (DeepSeek V4.1 Flash, MiMo V2.6 Flash) · Allowance size not published; no card; free routes need opt-in; free-route prompts may be kept or trained on",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://tokenharbor.ai/pricing",
+          "searchTerms": "[**Token Harbor**](https://tokenharbor.ai) 🔁 Renews Free $0 plan: free allowance on a rolling 7-day period (DeepSeek V4.1 Flash, MiMo V2.6 Flash) — Allowance size not published; no card; free routes need opt-in; free-route prompts may be kept or trained on ✅"
+        },
+        {
+          "name": "Vercel AI Gateway",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "vercel.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://vercel.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · $5 of free AI Gateway credits per month on free tier eligible models · Only a subset of models, with lower per-model rate limits; monthly free credit stops once you buy credits",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://vercel.com/docs/ai-gateway/pricing",
+          "searchTerms": "[**Vercel AI Gateway**](https://vercel.com/ai-gateway) 🔁 Renews $5 of free AI Gateway credits per month on free tier eligible models `https://ai-gateway.vercel.sh/v1` Only a subset of models, with lower per-model rate limits; monthly free credit stops once you buy credits ✅"
+        },
+        {
+          "name": "VLM Run Gateway",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.vlm.run",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.vlm.run/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Anonymous use without a key: 100 requests/day and $2.00 spend cap per client IP per day · 10/min and 30/hr anonymous limits; API key calls are billed to your organization",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.vlm.run/gateway/authentication",
+          "searchTerms": "[**VLM Run Gateway**](https://docs.vlm.run/gateway/rate-limits) 🔁 Renews Anonymous use without a key: 100 requests/day and $2.00 spend cap per client IP per day `https://gateway.vlm.run/v1/openai` 10/min and 30/hr anonymous limits; API key calls are billed to your organization ✅"
+        },
+        {
+          "name": "Zro (MoonMath)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "zro.moonmath.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://zro.moonmath.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🔁 Renews · Free daily usage on DeepSeek V4.1 Flash, resets every day · Daily amount not published; free-allowance requests may have content and logs retained",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://zro.moonmath.ai/pricing",
+          "searchTerms": "[**Zro (MoonMath)**](https://zro.moonmath.ai) 🔁 Renews Free daily usage on DeepSeek V4.1 Flash, resets every day `https://zro.moonmath.ai/v1` Daily amount not published; free-allowance requests may have content and logs retained ❔"
+        },
+        {
+          "name": "AI21 Studio",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "studio.ai21.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://studio.ai21.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Free trial: $10 credits for 7 days, no credit card needed · Trial expires after 7 days; then pay as you go",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.ai21.com/pricing/",
+          "searchTerms": "[**AI21 Studio**](https://studio.ai21.com) 🎁 One-time Free trial: $10 credits for 7 days, no credit card needed — Trial expires after 7 days; then pay as you go ✅"
+        },
+        {
+          "name": "AIHubMix (free models)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "aihubmix.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://aihubmix.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · 84 free ($0) models; every new account gets 10 trial calls total, no card · Daily quotas (100 requests, 1M tokens/day, 10/min) only after a one-time $1 top-up; trial calls never expire",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://aihubmix.com/models/free",
+          "searchTerms": "[**AIHubMix (free models)**](https://aihubmix.com) 🎁 One-time 84 free ($0) models; every new account gets 10 trial calls total, no card `https://aihubmix.com/v1` Daily quotas (100 requests, 1M tokens/day, 10/min) only after a one-time $1 top-up; trial calls never expire ✅"
+        },
+        {
+          "name": "Alibaba Cloud Model Studio (Qwen)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.alibabacloud.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.alibabacloud.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Free quota for new users, typically 1,000,000 tokens per model · Valid 90 days from activation; Singapore region only; covers real-time inference only; then pay as you go",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+          "searchTerms": "[**Alibaba Cloud Model Studio (Qwen)**](https://www.alibabacloud.com/en/product/modelstudio) 🎁 One-time Free quota for new users, typically 1,000,000 tokens per model `https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1` Valid 90 days from activation; Singapore region only; covers real-time inference only; then pay as you go ❔"
+        },
+        {
+          "name": "AMD Token Lab",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "developer.amd.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://developer.amd.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · 5 complimentary Token Lab points for AMD AI Developer Program members · Requires joining the free AMD AI Developer Program; points expire 30 days after activation",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://developer.amd.com/cloud-credit/",
+          "searchTerms": "[**AMD Token Lab**](https://developer.amd.com/member-perks/) 🎁 One-time 5 complimentary Token Lab points for AMD AI Developer Program members — Requires joining the free AMD AI Developer Program; points expire 30 days after activation ❔"
+        },
+        {
+          "name": "Baidu Qianfan",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cloud.baidu.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cloud.baidu.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · New users get 1 million free tokens each on 17 listed models (ERNIE, DeepSeek, Kimi-K2, Qwen3, bge) · Valid 3 months; only offsets online inference of preset models, not batch inference",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+          "searchTerms": "[**Baidu Qianfan**](https://cloud.baidu.com/product/qianfan.html) 🎁 One-time New users get 1 million free tokens each on 17 listed models (ERNIE, DeepSeek, Kimi-K2, Qwen3, bge) `not published` Valid 3 months; only offsets online inference of preset models, not batch inference ❔"
+        },
+        {
+          "name": "Berget AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "berget.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://berget.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Trial plan includes EUR 5 in free starting credits · After the starting credits, an active plan from EUR 25/month is needed; standard rate limits",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://berget.ai/en/pricing",
+          "searchTerms": "[**Berget AI**](https://berget.ai/) 🎁 One-time Trial plan includes EUR 5 in free starting credits `https://api.berget.ai` After the starting credits, an active plan from EUR 25/month is needed; standard rate limits ❔"
+        },
+        {
+          "name": "BF16",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "bf16.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://bf16.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · $0.20 free credit on sign-up · No card; free plan allows 3 concurrent requests and 180 requests/min",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://bf16.ai/",
+          "searchTerms": "[**BF16**](https://bf16.ai/) 🎁 One-time $0.20 free credit on sign-up `https://api.bf16.ai/v1` No card; free plan allows 3 concurrent requests and 180 requests/min ✅"
+        },
+        {
+          "name": "Cerebras",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cerebras.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cerebras.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · One-time $5 promotional credit · Valid payment method required; credit expires 30 days after activation",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.cerebras.ai/pricing",
+          "searchTerms": "[**Cerebras**](https://cerebras.ai/inference) 🎁 One-time One-time $5 promotional credit — Valid payment method required; credit expires 30 days after activation 💳"
+        },
+        {
+          "name": "Cerebras Inference",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cloud.cerebras.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cloud.cerebras.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · One-time $5 free trial credits usable across all shared inference models · Payment method required; credits expire 30 days after grant; no permanently free or renewing tier",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://inference-docs.cerebras.ai/support/rate-limits",
+          "searchTerms": "[**Cerebras Inference**](https://cloud.cerebras.ai) 🎁 One-time One-time $5 free trial credits usable across all shared inference models `https://api.cerebras.ai/v1` Payment method required; credits expire 30 days after grant; no permanently free or renewing tier 💳"
+        },
+        {
+          "name": "Claude for Open Source",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "claude.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://claude.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · 6 months of free Claude Ultra for qualifying open-source maintainers and library authors · Application-based; subscription ends after 6 months",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://claude.com/contact-sales/claude-for-oss",
+          "searchTerms": "[**Claude for Open Source**](https://claude.com/contact-sales/claude-for-oss) 🎁 One-time 6 months of free Claude Ultra for qualifying open-source maintainers and library authors — Application-based; subscription ends after 6 months ❔"
+        },
+        {
+          "name": "Dahl Inference",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "inference.dahl.global",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://inference.dahl.global/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · First 100 million tokens free (sign-up grant) · Free tokens expire after 7 consecutive days without a request",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://inference.dahl.global/",
+          "searchTerms": "[**Dahl Inference**](https://inference.dahl.global/) 🎁 One-time First 100 million tokens free (sign-up grant) `https://inference.dahl.global/v1` Free tokens expire after 7 consecutive days without a request ❔"
+        },
+        {
+          "name": "Fireworks AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "fireworks.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://fireworks.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · $1 starter credit · Without a payment method the account is suspended once the $1 credit is used",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "searchTerms": "[**Fireworks AI**](https://fireworks.ai/) 🎁 One-time $1 starter credit — Without a payment method the account is suspended once the $1 credit is used ❔"
+        },
+        {
+          "name": "Google Vertex AI express mode (Gemini Enterprise Agent Platform)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.cloud.google.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.cloud.google.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Express mode free tier for new Google Cloud users, up to 90 days within free-tier quotas · Only for @gmail.com accounts new to Google Cloud; no billing info needed; removed after enabling billing",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+          "searchTerms": "[**Google Vertex AI express mode (Gemini Enterprise Agent Platform)**](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview) 🎁 One-time Express mode free tier for new Google Cloud users, up to 90 days within free-tier quotas — Only for @gmail.com accounts new to Google Cloud; no billing info needed; removed after enabling billing ✅"
+        },
+        {
+          "name": "HPC-AI Model APIs",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.hpc-ai.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.hpc-ai.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · $2 in free credits for all new users; $4 with invite code HPCAI-MAPI · One-time credits; invite-code bonus is first come, first served; then pay per token",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.hpc-ai.com/model-apis",
+          "searchTerms": "[**HPC-AI Model APIs**](https://www.hpc-ai.com/model-apis) 🎁 One-time $2 in free credits for all new users; $4 with invite code HPCAI-MAPI — One-time credits; invite-code bonus is first come, first served; then pay per token ❔"
+        },
+        {
+          "name": "Inception Labs",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.inceptionlabs.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.inceptionlabs.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · One-time credit of 100 million free tokens for every new account · Shared across all models; Mercury API winds down after December 28, 2026",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.inceptionlabs.ai/resources/faq.md",
+          "searchTerms": "[**Inception Labs**](https://www.inceptionlabs.ai/) 🎁 One-time One-time credit of 100 million free tokens for every new account `https://api.inceptionlabs.ai/v1` Shared across all models; Mercury API winds down after December 28, 2026 ❔"
+        },
+        {
+          "name": "Infercom (SambaNova EU)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "cloud.infercom.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://cloud.infercom.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · EUR 5 in free API credits on signup, no credit card required · Initial credits expire in 90 days",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://cloud.infercom.ai/plans",
+          "searchTerms": "[**Infercom (SambaNova EU)**](https://cloud.infercom.ai/plans) 🎁 One-time EUR 5 in free API credits on signup, no credit card required `https://api.infercom.ai/v1` Initial credits expire in 90 days ✅"
+        },
+        {
+          "name": "Infomaniak AI Services",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.infomaniak.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.infomaniak.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Get 1M free credits, then pay as you go · not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.infomaniak.com/en/hosting/ai-services/prices",
+          "searchTerms": "[**Infomaniak AI Services**](https://www.infomaniak.com/en/hosting/ai-services) 🎁 One-time Get 1M free credits, then pay as you go `not published` not published 💳"
+        },
+        {
+          "name": "Liquid AI Console API",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.liquid.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.liquid.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Every new Liquid Console organization gets $2 in credit · not published",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.liquid.ai/api",
+          "searchTerms": "[**Liquid AI Console API**](https://www.liquid.ai/api) 🎁 One-time Every new Liquid Console organization gets $2 in credit `https://api.liquid.ai/openai/v1` not published ❔"
+        },
+        {
+          "name": "Novita AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "novita.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://novita.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Eligible trial credits for new accounts; amount not published · LLM API is usage-based; trial credits cover usage only if eligible, per offer terms",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://novita.ai/pricing",
+          "searchTerms": "[**Novita AI**](https://novita.ai) 🎁 One-time Eligible trial credits for new accounts; amount not published `https://api.novita.ai/openai` LLM API is usage-based; trial credits cover usage only if eligible, per offer terms ❔"
+        },
+        {
+          "name": "Nscale",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.nscale.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.nscale.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Every new account gets $5 free credit to experiment · One-time starter credit",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.nscale.com/changelog/changelog",
+          "searchTerms": "[**Nscale**](https://docs.nscale.com/changelog/changelog) 🎁 One-time Every new account gets $5 free credit to experiment `https://inference.api.nscale.com/v1` One-time starter credit ❔"
+        },
+        {
+          "name": "Public AI Inference Utility",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "publicai.co",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://publicai.co/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Every new user account receives $2 of free starter credit · Rate limits depend on plan tier (Free, Plus, Pro, Enterprise); exact free limits not published on this page",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://platform.publicai.co/docs",
+          "searchTerms": "[**Public AI Inference Utility**](https://publicai.co/) 🎁 One-time Every new user account receives $2 of free starter credit `https://api.publicai.co/v1` Rate limits depend on plan tier (Free, Plus, Pro, Enterprise); exact free limits not published on this page ❔"
+        },
+        {
+          "name": "Qwen (Alibaba)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "bailian.console.alibabacloud.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://bailian.console.alibabacloud.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · New user free quota per model, typically 1 million tokens, valid 90 days · Singapore region only for international site; complete account info; not reissued; then pay-as-you-go",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+          "searchTerms": "[**Qwen (Alibaba)**](https://bailian.console.alibabacloud.com/) 🎁 One-time New user free quota per model, typically 1 million tokens, valid 90 days `https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1` Singapore region only for international site; complete account info; not reissued; then pay-as-you-go ❔"
+        },
+        {
+          "name": "Regolo.ai",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "regolo.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://regolo.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · 30-day free trial with up to 1M tokens per day on all Core models · No credit card required; lighter rate limits; then pay-as-you-go or subscription",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://regolo.ai/pricing/",
+          "searchTerms": "[**Regolo.ai**](https://regolo.ai) 🎁 One-time 30-day free trial with up to 1M tokens per day on all Core models `https://api.regolo.ai/v1` No credit card required; lighter rate limits; then pay-as-you-go or subscription ✅"
+        },
+        {
+          "name": "Replicate",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "replicate.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://replicate.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Select models can be run for free, but after a bit you are asked to set up billing · Free allowance amount not published; most models are billed by hardware time or tokens",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://replicate.com/docs/topics/billing",
+          "searchTerms": "[**Replicate**](https://replicate.com) 🎁 One-time Select models can be run for free, but after a bit you are asked to set up billing — Free allowance amount not published; most models are billed by hardware time or tokens ❔"
+        },
+        {
+          "name": "Sarvam AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "dashboard.sarvam.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://dashboard.sarvam.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Rs 100 of free credits for every verified user on signup; credits never expire · Signup verification required; pay as you go after credits run out",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.sarvam.ai/api/getting-started/pricing",
+          "searchTerms": "[**Sarvam AI**](https://dashboard.sarvam.ai) 🎁 One-time Rs 100 of free credits for every verified user on signup; credits never expire — Signup verification required; pay as you go after credits run out ❔"
+        },
+        {
+          "name": "Sarvam AI",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.sarvam.ai",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.sarvam.ai/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Rs 100 worth of free credits on signup · One-time; credits do not expire; then buy credits",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.sarvam.ai/api-pricing",
+          "searchTerms": "[**Sarvam AI**](https://www.sarvam.ai/api-pricing) 🎁 One-time Rs 100 worth of free credits on signup — One-time; credits do not expire; then buy credits ❔"
+        },
+        {
+          "name": "SiliconFlow",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "siliconflow.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://siliconflow.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · $1 in free credits to start · One-time credit; the international pricing page lists no free models (some models are free on siliconflow.cn)",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.siliconflow.com/pricing",
+          "searchTerms": "[**SiliconFlow**](https://siliconflow.com) 🎁 One-time $1 in free credits to start `https://api.siliconflow.com/v1` One-time credit; the international pricing page lists no free models (some models are free on siliconflow.cn) ❔"
+        },
+        {
+          "name": "Tencent Cloud TokenHub",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.tencentcloud.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.tencentcloud.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · One-time free trial quota of 1 million tokens for all language models, valid 1 year · Campaign valid until December 31, 2026; claiming freezes USD 30 (Hunyuan) or USD 10 balance per model",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://www.tencentcloud.com/document/product/1300/80423",
+          "searchTerms": "[**Tencent Cloud TokenHub**](https://www.tencentcloud.com/act/pro/tokenhub) 🎁 One-time One-time free trial quota of 1 million tokens for all language models, valid 1 year `https://tokenhub-intl.tencentcloudmaas.com/v1` Campaign valid until December 31, 2026; claiming freezes USD 30 (Hunyuan) or USD 10 balance per model ❔"
+        },
+        {
+          "name": "Volcengine Ark (ByteDance Doubao)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "www.volcengine.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://www.volcengine.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · Free inference trial quota for new users after registering a Volcengine account · Amount per model not published; online inference only; China platform, real-name rules may apply",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.volcengine.com/docs/ark/free-inference-quota",
+          "searchTerms": "[**Volcengine Ark (ByteDance Doubao)**](https://www.volcengine.com/product/ark) 🎁 One-time Free inference trial quota for new users after registering a Volcengine account — Amount per model not published; online inference only; China platform, real-name rules may apply ❔"
+        },
+        {
+          "name": "Voyage AI (embeddings & rerankers)",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "docs.voyageai.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://docs.voyageai.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · First 200 million tokens free per account on current embedding and rerank models · One-time; 50M for voyage-finance-2 and voyage-law-2; older models get no free tokens; not for Batch API",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://docs.voyageai.com/docs/pricing",
+          "searchTerms": "[**Voyage AI (embeddings & rerankers)**](https://docs.voyageai.com/docs/pricing) 🎁 One-time First 200 million tokens free per account on current embedding and rerank models — One-time; 50M for voyage-finance-2 and voyage-law-2; older models get no free tokens; not for Batch API ❔"
+        },
+        {
+          "name": "Wallaby",
+          "region": "community",
+          "type": "community",
+          "tags": [
+            "Текст"
+          ],
+          "focus": "Каталог сообщества",
+          "limit": "Условия требуют подтверждения",
+          "example": "wallabytoken.com",
+          "summary": "Запись из открытого каталога сообщества.",
+          "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+          "docs": "https://github.com/KhairallahA/awesome-free-ai",
+          "start": "https://wallabytoken.com/",
+          "evidence": "Awesome Free AI · LLM",
+          "reviewed": null,
+          "source": "Awesome Free AI · LLM",
+          "reportedTerms": "🎁 One-time · $0.50 free trial credit on every new account · No credit card required; one-time",
+          "termsSource": "Awesome Free AI · LLM",
+          "termsSourceUrl": "https://wallabytoken.com/pricing",
+          "searchTerms": "[**Wallaby**](https://wallabytoken.com/pricing) 🎁 One-time $0.50 free trial credit on every new account — No credit card required; one-time ✅"
+        }
+      ]
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-19T22:54:51.868Z",
+      "added": [
+        {
+          "name": "BeatAPI",
+          "start": "https://beatapi.io/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Cohere",
+          "start": "https://cohere.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "FreeInference",
+          "start": "https://freeinference.org/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "iFlytek Spark Lite",
+          "start": "https://www.xfyun.cn/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Kado",
+          "start": "https://kado.so/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "KRAFTON Raon",
+          "start": "https://raon.krafton.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "LLM.kiwi",
+          "start": "https://llm.kiwi/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Logfare",
+          "start": "https://logfare.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Merkium",
+          "start": "https://www.merkium.nl/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Mixlayer",
+          "start": "https://docs.mixlayer.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "NLP Cloud",
+          "start": "https://nlpcloud.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Nous Portal",
+          "start": "https://portal.nousresearch.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "OpenTyphoon (Typhoon API)",
+          "start": "https://opentyphoon.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "OVHcloud AI Endpoints",
+          "start": "https://endpoints.ai.cloud.ovh.net/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "PLaMo API (Preferred Networks)",
+          "start": "https://docs.plamo.preferredai.jp/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Plugsky",
+          "start": "https://plugsky.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Requesty",
+          "start": "https://requesty.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Routeway",
+          "start": "https://routeway.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Tinker (Thinking Machines Lab)",
+          "start": "https://thinkingmachines.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Together AI",
+          "start": "https://www.together.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Z.ai (Zhipu GLM) Flash models",
+          "start": "https://z.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "AnyAPI",
+          "start": "https://anyapi.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "AxForge",
+          "start": "https://axforge.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "BazaarLink",
+          "start": "https://bazaarlink.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "CheapLLM",
+          "start": "https://cheapllm.shop/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "IBM watsonx.ai (Lite plan)",
+          "start": "https://www.ibm.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Inferbase",
+          "start": "https://inferbase.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Kiosapi.id",
+          "start": "https://kiosapi.id/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "LLMTR",
+          "start": "https://llmtr.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "MegaNova AI",
+          "start": "https://docs.meganova.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Moark (Gitee AI)",
+          "start": "https://moark.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Munito AI",
+          "start": "https://docs.munito.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "OpenAI API data-sharing program",
+          "start": "https://platform.openai.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "OrcaRouter",
+          "start": "https://www.orcarouter.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Sail Research",
+          "start": "https://docs.sailresearch.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Sakura AI Engine",
+          "start": "https://ai.sakura.ad.jp/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Synap",
+          "start": "https://synap402.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Tencent EdgeOne Makers Models",
+          "start": "https://pages.edgeone.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Token Harbor",
+          "start": "https://tokenharbor.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Vercel AI Gateway",
+          "start": "https://vercel.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "VLM Run Gateway",
+          "start": "https://docs.vlm.run/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Zro (MoonMath)",
+          "start": "https://zro.moonmath.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "AI21 Studio",
+          "start": "https://studio.ai21.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "AIHubMix (free models)",
+          "start": "https://aihubmix.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "AMD Token Lab",
+          "start": "https://developer.amd.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Berget AI",
+          "start": "https://berget.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "BF16",
+          "start": "https://bf16.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Cerebras",
+          "start": "https://cerebras.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Cerebras Inference",
+          "start": "https://cloud.cerebras.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Claude for Open Source",
+          "start": "https://claude.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Dahl Inference",
+          "start": "https://inference.dahl.global/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Fireworks AI",
+          "start": "https://fireworks.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "HPC-AI Model APIs",
+          "start": "https://www.hpc-ai.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Inception Labs",
+          "start": "https://www.inceptionlabs.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Infercom (SambaNova EU)",
+          "start": "https://cloud.infercom.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Novita AI",
+          "start": "https://novita.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Nscale",
+          "start": "https://docs.nscale.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Public AI Inference Utility",
+          "start": "https://publicai.co/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Qwen (Alibaba)",
+          "start": "https://bailian.console.alibabacloud.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Regolo.ai",
+          "start": "https://regolo.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Replicate",
+          "start": "https://replicate.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Sarvam AI",
+          "start": "https://dashboard.sarvam.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Sarvam AI",
+          "start": "https://www.sarvam.ai/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Tencent Cloud TokenHub",
+          "start": "https://www.tencentcloud.com/",
+          "source": "Awesome Free AI · LLM"
+        },
+        {
+          "name": "Wallaby",
+          "start": "https://wallabytoken.com/",
+          "source": "Awesome Free AI · LLM"
+        }
+      ],
+      "removed": []
+    },
     {
       "at": "2026-12-19T18:33:14.611Z",
       "added": [
@@ -4137,8 +6546,8 @@
     }
   ],
   "discovery": {
-    "lastSuccess": "2026-12-19T18:31:29.204Z",
-    "attemptedAt": "2026-12-19T18:31:29.204Z",
+    "lastSuccess": "2026-12-19T22:54:51.868Z",
+    "attemptedAt": "2026-12-19T22:54:51.868Z",
     "successful": 2,
     "queries": 2
   }
