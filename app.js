@@ -69,7 +69,7 @@ function renderSite(site) {
   if (site.source === "community") {
     const badge = document.createElement("span");
     badge.className = "source-tag";
-    badge.textContent = "НАЙДЕН";
+    badge.textContent = "КАТАЛОГ";
     nameLine.append(badge);
   }
   const domain = document.createElement("div");

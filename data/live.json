@@ -1,30 +1,30 @@
-{
-  "updatedAt": "2026-12-19T16:30:35.468Z",
+﻿{
+  "updatedAt": "2026-12-19T16:36:23.249Z",
   "sources": [
-    "примеры из запроса",
+    "╨┐╤А╨╕╨╝╨╡╤А╤Л ╨╕╨╖ ╨╖╨░╨┐╤А╨╛╤Б╨░",
     "https://github.com/wynx1123/ai-welfare-hub"
   ],
   "checks": {
-    "method": "GET /v1/models без API-ключа; затем GET главной страницы",
+    "method": "GET /v1/models ╨▒╨╡╨╖ API-╨║╨╗╤О╤З╨░; ╨╖╨░╤В╨╡╨╝ GET ╨│╨╗╨░╨▓╨╜╨╛╨╣ ╤Б╤В╤А╨░╨╜╨╕╤Ж╤Л",
     "timeoutSeconds": 9
   },
   "sites": [
     {
-      "name": "星驰 API / Xingchi API",
+      "name": "цШЯщй░ API / Xingchi API",
       "homepage": "https://xingchiapi.com/",
       "domain": "xingchiapi.com",
       "source": "example",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:01.999Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:16.123Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:02.284Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -35,14 +35,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.000Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:16.310Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:02.258Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -53,8 +53,8 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.000Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "models",
@@ -64,8 +64,8 @@
           "gemini-4-carbon",
           "gpt-6.3-astra"
         ],
-        "checkedAt": "2026-12-19T16:30:16.419Z",
-        "detail": "Список моделей доступен без API-ключа"
+        "checkedAt": "2026-12-19T16:36:02.342Z",
+        "detail": "╨б╨┐╨╕╤Б╨╛╨║ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨┤╨╛╤Б╤В╤Г╨┐╨╡╨╜ ╨▒╨╡╨╖ API-╨║╨╗╤О╤З╨░"
       }
     },
     {
@@ -76,14 +76,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.000Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:16.417Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:02.648Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -94,14 +94,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.000Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
-        "state": "reachable",
-        "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:17.195Z",
-        "detail": "API ответил, формат списка моделей не распознан"
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:36:02.702Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -112,32 +112,32 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.001Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:17.149Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:03.044Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "肖恩Ai",
+      "name": "шВЦцБйAi",
       "homepage": "https://free.supxh.xin/",
       "domain": "free.supxh.xin",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.001Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:16.710Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:02.737Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -148,14 +148,14 @@
       "home": {
         "state": "offline",
         "httpStatus": 526,
-        "checkedAt": "2026-12-19T16:30:15.974Z",
-        "detail": "Сайт вернул HTTP 526"
+        "checkedAt": "2026-12-19T16:36:02.001Z",
+        "detail": "╨б╨░╨╣╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 526"
       },
       "api": {
         "state": "offline",
         "httpStatus": 526,
-        "checkedAt": "2026-12-19T16:30:16.631Z",
-        "detail": "API вернул HTTP 526"
+        "checkedAt": "2026-12-19T16:36:02.626Z",
+        "detail": "API ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 526"
       }
     },
     {
@@ -166,32 +166,32 @@
       "home": {
         "state": "reachable",
         "httpStatus": 307,
-        "checkedAt": "2026-12-19T16:30:16.550Z",
-        "detail": "Главная страница: HTTP 307"
+        "checkedAt": "2026-12-19T16:36:02.479Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 307"
       },
       "api": {
         "state": "reachable",
         "httpStatus": 307,
-        "checkedAt": "2026-12-19T16:30:16.657Z",
-        "detail": "API ответил, формат списка моделей не распознан"
+        "checkedAt": "2026-12-19T16:36:02.850Z",
+        "detail": "API ╨╛╤В╨▓╨╡╤В╨╕╨╗, ╤Д╨╛╤А╨╝╨░╤В ╤Б╨┐╨╕╤Б╨║╨░ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨╜╨╡ ╤А╨░╤Б╨┐╨╛╨╖╨╜╨░╨╜"
       }
     },
     {
-      "name": "维云",
+      "name": "ч╗┤ф║С",
       "homepage": "https://vsllm.com/",
       "domain": "vsllm.com",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:16.663Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.534Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:17.068Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:02.970Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -202,14 +202,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:16.669Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:02.585Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.573Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:03.561Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -220,32 +220,31 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:16.726Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:03.053Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:17.110Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:03.441Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "幻城网安",
+      "name": "х╣╗хЯОч╜СхоЙ",
       "homepage": "https://api.hcnsec.cn/",
       "domain": "api.hcnsec.cn",
       "source": "community",
       "home": {
-        "state": "reachable",
-        "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:16.801Z",
-        "detail": "Главная страница: HTTP 200"
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:36:03.150Z",
+        "detail": "╨Ш╤Б╤В╨╡╨║╨╗╨╛ ╨▓╤А╨╡╨╝╤П ╨╛╨╢╨╕╨┤╨░╨╜╨╕╤П"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.977Z",
-        "detail": "API требует API-ключ"
+        "state": "offline",
+        "httpStatus": 522,
+        "checkedAt": "2026-12-19T16:36:12.279Z",
+        "detail": "API ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 522"
       }
     },
     {
@@ -255,13 +254,13 @@
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:16.820Z",
-        "detail": "Истекло время ожидания"
+        "checkedAt": "2026-12-19T16:36:03.259Z",
+        "detail": "╨Ш╤Б╤В╨╡╨║╨╗╨╛ ╨▓╤А╨╡╨╝╤П ╨╛╨╢╨╕╨┤╨░╨╜╨╕╤П"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:26.446Z",
-        "detail": "API не ответил за 9 секунд"
+        "checkedAt": "2026-12-19T16:36:12.340Z",
+        "detail": "API ╨╜╨╡ ╨╛╤В╨▓╨╡╤В╨╕╨╗ ╨╖╨░ 9 ╤Б╨╡╨║╤Г╨╜╨┤"
       }
     },
     {
@@ -272,32 +271,32 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:17.178Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:03.277Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:30:20.733Z",
-        "detail": "Эндпоинт /v1/models не подтверждён"
+        "checkedAt": "2026-12-19T16:36:05.443Z",
+        "detail": "╨н╨╜╨┤╨┐╨╛╨╕╨╜╤В /v1/models ╨╜╨╡ ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╤С╨╜"
       }
     },
     {
-      "name": "Long的AI",
+      "name": "LongчЪДAI",
       "homepage": "https://aaawinn.xyz/",
       "domain": "aaawinn.xyz",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:17.510Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:03.280Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:18.256Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:03.871Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -308,14 +307,14 @@
       "home": {
         "state": "offline",
         "httpStatus": 525,
-        "checkedAt": "2026-12-19T16:30:17.540Z",
-        "detail": "Сайт вернул HTTP 525"
+        "checkedAt": "2026-12-19T16:36:03.373Z",
+        "detail": "╨б╨░╨╣╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 525"
       },
       "api": {
         "state": "offline",
         "httpStatus": 525,
-        "checkedAt": "2026-12-19T16:30:18.682Z",
-        "detail": "API вернул HTTP 525"
+        "checkedAt": "2026-12-19T16:36:03.920Z",
+        "detail": "API ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 525"
       }
     },
     {
@@ -326,50 +325,50 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:18.222Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:03.644Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.787Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:05.896Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "星见雅 API",
+      "name": "цШЯшзБщЫЕ API",
       "homepage": "https://new.xinjianya.top/",
       "domain": "new.xinjianya.top",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:18.566Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:03.793Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
-        "state": "limited",
-        "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:30:19.842Z",
-        "detail": "Доступ ограничен; причина не подтверждена"
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:36:04.699Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "白嫖福利站",
+      "name": "чЩ╜хлЦчжПхИйчлЩ",
       "homepage": "https://ai.baipiao.co/",
       "domain": "ai.baipiao.co",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:18.833Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:04.239Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.111Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:04.899Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -380,14 +379,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:19.185Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:04.380Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.434Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:04.818Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -398,14 +397,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:19.345Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:05.240Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.585Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:05.816Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -416,32 +415,32 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:19.589Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:05.477Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:19.787Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:05.966Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "初叶 Furry API",
+      "name": "хИЭхП╢ Furry API",
       "homepage": "https://ai.chuyel.top/",
       "domain": "ai.chuyel.top",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:19.669Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:05.491Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:24.936Z",
-        "detail": "API ответил, формат списка моделей не распознан"
+        "checkedAt": "2026-12-19T16:36:06.936Z",
+        "detail": "API ╨╛╤В╨▓╨╡╤В╨╕╨╗, ╤Д╨╛╤А╨╝╨░╤В ╤Б╨┐╨╕╤Б╨║╨░ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨╜╨╡ ╤А╨░╤Б╨┐╨╛╨╖╨╜╨░╨╜"
       }
     },
     {
@@ -452,32 +451,32 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:20.001Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:05.531Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:20.770Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:06.146Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "君の公益",
+      "name": "хРЫуБохЕмчЫК",
       "homepage": "https://muyuan.do/",
       "domain": "muyuan.do",
       "source": "community",
       "home": {
         "state": "offline",
         "httpStatus": 466,
-        "checkedAt": "2026-12-19T16:30:20.051Z",
-        "detail": "Сайт вернул HTTP 466"
+        "checkedAt": "2026-12-19T16:36:06.004Z",
+        "detail": "╨б╨░╨╣╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 466"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 466,
-        "checkedAt": "2026-12-19T16:30:20.663Z",
-        "detail": "Эндпоинт вернул HTTP 466"
+        "checkedAt": "2026-12-19T16:36:06.236Z",
+        "detail": "╨н╨╜╨┤╨┐╨╛╨╕╨╜╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 466"
       }
     },
     {
@@ -488,50 +487,50 @@
       "home": {
         "state": "reachable",
         "httpStatus": 301,
-        "checkedAt": "2026-12-19T16:30:20.053Z",
-        "detail": "Главная страница: HTTP 301"
+        "checkedAt": "2026-12-19T16:36:06.347Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 301"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:21.164Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:10.579Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "免费 ChatGPT API",
+      "name": "хЕНш┤╣ ChatGPT API",
       "homepage": "https://free.v36.cm/",
       "domain": "free.v36.cm",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:20.078Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:06.386Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:20.571Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:06.957Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "bmapi 公益站",
+      "name": "bmapi хЕмчЫКчлЩ",
       "homepage": "https://bmapi.020212.xyz/",
       "domain": "bmapi.020212.xyz",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:20.793Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:06.412Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:21.026Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:10.676Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -542,66 +541,66 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.055Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:06.454Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:21.367Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:06.948Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "启源星",
+      "name": "хРпц║РцШЯ",
       "homepage": "https://chuan.sylu.cc/",
       "domain": "chuan.sylu.cc",
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:21.280Z",
-        "detail": "Не удалось установить соединение"
+        "checkedAt": "2026-12-19T16:36:07.146Z",
+        "detail": "╨Э╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М ╤Г╤Б╤В╨░╨╜╨╛╨▓╨╕╤В╤М ╤Б╨╛╨╡╨┤╨╕╨╜╨╡╨╜╨╕╨╡"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:21.356Z",
-        "detail": "Не удалось проверить API /v1/models"
+        "checkedAt": "2026-12-19T16:36:07.184Z",
+        "detail": "╨Э╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М ╨┐╤А╨╛╨▓╨╡╤А╨╕╤В╤М API /v1/models"
       }
     },
     {
-      "name": "黑与白公益站",
+      "name": "щ╗Сф╕ОчЩ╜хЕмчЫКчлЩ",
       "homepage": "https://ai.hybgzs.com/",
       "domain": "ai.hybgzs.com",
       "source": "community",
       "home": {
         "state": "offline",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:30:21.285Z",
-        "detail": "Сайт вернул HTTP 403"
+        "checkedAt": "2026-12-19T16:36:07.184Z",
+        "detail": "╨б╨░╨╣╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 403"
       },
       "api": {
         "state": "limited",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:30:21.458Z",
-        "detail": "Доступ ограничен; причина не подтверждена"
+        "checkedAt": "2026-12-19T16:36:10.378Z",
+        "detail": "╨Ф╨╛╤Б╤В╤Г╨┐ ╨╛╨│╤А╨░╨╜╨╕╤З╨╡╨╜; ╨┐╤А╨╕╤З╨╕╨╜╨░ ╨╜╨╡ ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╨╡╨╜╨░"
       }
     },
     {
-      "name": "小欢公益站",
+      "name": "х░ПцмвхЕмчЫКчлЩ",
       "homepage": "https://free-llm.cups.moe/",
       "domain": "free-llm.cups.moe",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.387Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:09.446Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.911Z",
-        "detail": "API ответил, формат списка моделей не распознан"
+        "checkedAt": "2026-12-19T16:36:09.619Z",
+        "detail": "API ╨╛╤В╨▓╨╡╤В╨╕╨╗, ╤Д╨╛╤А╨╝╨░╤В ╤Б╨┐╨╕╤Б╨║╨░ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨╜╨╡ ╤А╨░╤Б╨┐╨╛╨╖╨╜╨░╨╜"
       }
     },
     {
@@ -612,50 +611,50 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.584Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:09.602Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:22.037Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:10.390Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "橘子API",
+      "name": "цйШхнРAPI",
       "homepage": "https://api.juziai.cc/",
       "domain": "api.juziai.cc",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.628Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:09.692Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:22.219Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:10.440Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "薄荷公益站",
+      "name": "шЦДшН╖хЕмчЫКчлЩ",
       "homepage": "https://x666.me/",
       "domain": "x666.me",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:21.943Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:09.909Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:22.224Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:10.059Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -666,14 +665,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.081Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:10.250Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:30:22.817Z",
-        "detail": "Эндпоинт /v1/models не подтверждён"
+        "checkedAt": "2026-12-19T16:36:10.863Z",
+        "detail": "╨н╨╜╨┤╨┐╨╛╨╕╨╜╤В /v1/models ╨╜╨╡ ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╤С╨╜"
       }
     },
     {
@@ -684,14 +683,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.084Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:10.461Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:22.369Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:11.110Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -702,140 +701,140 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.247Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:10.907Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:22.471Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:11.461Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "熊猫API",
+      "name": "чЖКчМлAPI",
       "homepage": "https://api520.pro/",
       "domain": "api520.pro",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.584Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:11.154Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:23.339Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:12.389Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "DGB 公益站",
+      "name": "DGB хЕмчЫКчлЩ",
       "homepage": "https://freeapi.dgbmc.top/",
       "domain": "freeapi.dgbmc.top",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.640Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:11.257Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:23.638Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:12.559Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "V-API 公益站",
+      "name": "V-API хЕмчЫКчлЩ",
       "homepage": "https://v-api.de5.net/",
       "domain": "v-api.de5.net",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.798Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:11.447Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:23.036Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:12.180Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "聚合 API（aiyiwei）",
+      "name": "шБЪхРИ APIя╝Иaiyiweiя╝Й",
       "homepage": "https://aiyiwei.vip/",
       "domain": "aiyiwei.vip",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:22.811Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:11.567Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:23.335Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:12.172Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "api456 公益站",
+      "name": "api456 хЕмчЫКчлЩ",
       "homepage": "https://api456.me/",
       "domain": "api456.me",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.352Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:11.678Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:23.626Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:12.249Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "露娜",
+      "name": "щЬ▓хиЬ",
       "homepage": "https://freeapi.site/",
       "domain": "freeapi.site",
       "source": "community",
       "home": {
         "state": "offline",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:30:23.420Z",
-        "detail": "Сайт вернул HTTP 403"
+        "checkedAt": "2026-12-19T16:36:11.694Z",
+        "detail": "╨б╨░╨╣╤В ╨▓╨╡╤А╨╜╤Г╨╗ HTTP 403"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:30:23.662Z",
-        "detail": "Эндпоинт /v1/models не подтверждён"
+        "checkedAt": "2026-12-19T16:36:12.175Z",
+        "detail": "╨н╨╜╨┤╨┐╨╛╨╕╨╜╤В /v1/models ╨╜╨╡ ╨┐╨╛╨┤╤В╨▓╨╡╤А╨╢╨┤╤С╨╜"
       }
     },
     {
-      "name": "词元枢阁 Token Nexus",
+      "name": "шпНхЕГцЮвщШБ Token Nexus",
       "homepage": "https://api.aisz.mom/",
       "domain": "api.aisz.mom",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.542Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:12.604Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.246Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:13.339Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -846,14 +845,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.653Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:12.720Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.123Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:13.285Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -864,14 +863,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.754Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:12.744Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.108Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:13.563Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -882,50 +881,50 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.800Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:12.805Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.603Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:13.461Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "Moyuu AI 公益站",
+      "name": "Moyuu AI хЕмчЫКчлЩ",
       "homepage": "https://moyuu.cc/",
       "domain": "moyuu.cc",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:23.943Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:13.130Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.326Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:13.952Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
-      "name": "GGBOOM 公益站",
+      "name": "GGBOOM хЕмчЫКчлЩ",
       "homepage": "https://ai.qaq.al/",
       "domain": "ai.qaq.al",
       "source": "community",
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:24.237Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:13.778Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.488Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:14.245Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     },
     {
@@ -936,8 +935,8 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:24.299Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:13.820Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "models",
@@ -948,8 +947,8 @@
           "glm-4.7-flash",
           "glm-4.1v-thinking-flash"
         ],
-        "checkedAt": "2026-12-19T16:30:25.024Z",
-        "detail": "Список моделей доступен без API-ключа"
+        "checkedAt": "2026-12-19T16:36:14.747Z",
+        "detail": "╨б╨┐╨╕╤Б╨╛╨║ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨┤╨╛╤Б╤В╤Г╨┐╨╡╨╜ ╨▒╨╡╨╖ API-╨║╨╗╤О╤З╨░"
       }
     },
     {
@@ -960,8 +959,8 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:24.439Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:14.038Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "models",
@@ -972,24 +971,24 @@
           "gpt-6.3-astra",
           "gpt-6.2-astra"
         ],
-        "checkedAt": "2026-12-19T16:30:24.961Z",
-        "detail": "Список моделей доступен без API-ключа"
+        "checkedAt": "2026-12-19T16:36:14.165Z",
+        "detail": "╨б╨┐╨╕╤Б╨╛╨║ ╨╝╨╛╨┤╨╡╨╗╨╡╨╣ ╨┤╨╛╤Б╤В╤Г╨┐╨╡╨╜ ╨▒╨╡╨╖ API-╨║╨╗╤О╤З╨░"
       }
     },
     {
-      "name": "星河AI-key",
+      "name": "цШЯц▓│AI-key",
       "homepage": "https://key.x-dun.com/",
       "domain": "key.x-dun.com",
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:24.618Z",
-        "detail": "Не удалось установить соединение"
+        "checkedAt": "2026-12-19T16:36:14.069Z",
+        "detail": "╨Э╨╡ ╤Г╨┤╨░╨╗╨╛╤Б╤М ╤Г╤Б╤В╨░╨╜╨╛╨▓╨╕╤В╤М ╤Б╨╛╨╡╨┤╨╕╨╜╨╡╨╜╨╕╨╡"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:30:24.776Z",
-        "detail": "Не удалось проверить API /v1/models"
+        "checkedAt": "2026-12-19T16:36:14.642Z",
+        "detail": "API ╨╜╨╡ ╨╛╤В╨▓╨╡╤В╨╕╨╗ ╨╖╨░ 9 ╤Б╨╡╨║╤Г╨╜╨┤"
       }
     },
     {
@@ -1000,14 +999,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:30:24.692Z",
-        "detail": "Главная страница: HTTP 200"
+        "checkedAt": "2026-12-19T16:36:14.251Z",
+        "detail": "╨У╨╗╨░╨▓╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:30:24.985Z",
-        "detail": "API требует API-ключ"
+        "checkedAt": "2026-12-19T16:36:22.770Z",
+        "detail": "API ╤В╤А╨╡╨▒╤Г╨╡╤В API-╨║╨╗╤О╤З"
       }
     }
   ]
