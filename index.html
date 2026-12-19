@@ -6,7 +6,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <title>API Радар — справочник бесплатных AI API</title>
 <script src="theme.js"></script><link rel="stylesheet" href="styles.css">
-<script src="providers.js" defer></script><script src="brand-assets.js" defer></script><script src="offers.js" defer></script><script src="community.js" defer></script><script src="workspace.js" defer></script><script src="news-data.js" defer></script><script src="app.js" defer></script>
+<script src="providers.js" defer></script><script src="brand-assets.js" defer></script><script src="offers.js" defer></script><script src="community.js" defer></script><script src="workspace.js" defer></script><script src="news-data.js" defer></script><script src="search.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
 <header class="mast">
@@ -20,15 +20,15 @@
 <div class="workspace">
 <aside class="filters">
 <h2>Подбор</h2>
-<label>Поиск<input id="search" type="search" placeholder="Название, модель"></label>
+<label>Поиск<input id="search" type="search" placeholder="Название, модель, 中文"></label>
 <label>Регион<select id="region" autocomplete="off"><option value="all">Все регионы и сообщества</option><option value="china">Китайские площадки</option><option value="global">Другие площадки</option><option value="community">Каталог сообщества</option></select></label>
 <label>Доступ<select id="access" autocomplete="off"><option value="all">Все статусы</option><option value="documented">Есть сведения о моделях и условиях</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
 <fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
-<button id="reset">Сбросить фильтры</button><button id="show-all">Все площадки</button><p class="filter-note">При выборе возможностей записи без описания остаются в выдаче.</p>
+<div class="search-hints"><span>Популярные запросы</span><button type="button" data-query="DeepSeek">DeepSeek</button><button type="button" data-query="Qwen">Qwen</button><button type="button" data-query="Gemini">Gemini</button></div><button id="reset">Сбросить фильтры</button><button id="show-all">Все площадки</button><p class="filter-note">При выборе возможностей записи без описания остаются в выдаче.</p>
 <div class="web-search"><strong>Искать новые площадки</strong><p>Поиск в интернете по китайским источникам.</p><a id="web-search" href="https://www.bing.com/search?q=AI+API+%E5%85%8D%E8%B4%B9" target="_blank" rel="noopener noreferrer">Открыть поиск ↗</a></div>
 </aside>
-<div class="results"><div class="result-head"><span id="count" role="status"></span><label class="sort-label">Порядок<select id="sort"><option value="default">По умолчанию</option><option value="name">По названию</option></select></label></div>
-<div id="cards"></div><button id="more" hidden>Показать ещё</button><p id="empty" hidden>По этим условиям ничего не найдено.</p></div>
+<div class="results"><div class="result-head"><span id="count" role="status"></span><label class="sort-label">Порядок<select id="sort"><option value="default">По релевантности</option><option value="name">По названию</option></select></label></div>
+<div id="cards"></div><button id="more" hidden>Показать ещё</button><p id="empty" hidden>Ничего не найдено. Попробуйте короткое название или сбросьте фильтры.</p></div>
 </div>
 </section>
 <section id="page-saved" class="page" hidden><span id="saved"></span><div class="section-title"><div class="kicker">ЛИЧНЫЙ СПИСОК</div><h1>Избранное</h1><p>Сохранённые записи и личные заметки хранятся в браузере.</p></div><div id="saved-list"></div><p id="saved-empty" hidden>Сохраните записи из <a href="#catalog">каталога</a>.</p></section>

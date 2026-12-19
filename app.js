@@ -123,10 +123,11 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
-  const list=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
-    [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...(p.offer?.rows||[]).flat(),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
-  if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
-  else list.sort((a,b)=>Number(a.region==="community")-Number(b.region==="community"));
+  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t))))
+    .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
+  if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
+  else matches.sort((a,b)=>b.score-a.score||Number(a.p.region==="community")-Number(b.p.region==="community"));
+  const list=matches.map(x=>x.p);
   $("#count").textContent="Найдено "+list.length+" из "+providers.length;
   $("#cards").replaceChildren(...list.slice(0,visibleLimit).map(p=>entry(p)));
   $("#more").hidden=list.length<=visibleLimit;
@@ -207,3 +208,9 @@ for(const source of communityCatalog.sources)communityInfo.append(external(sourc
 $("#catalog-total").textContent=providers.length+" записей в каталоге · "+communityCatalog.sites.length+" из открытых списков";
 
 $("#snapshot-date").textContent=new Date(communityCatalog.updatedAt).toLocaleString("ru-RU",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"})+" UTC";
+
+document.querySelectorAll("[data-query]").forEach(b=>b.addEventListener("click",()=>{
+  $("#search").value=b.dataset.query;$("#region").value="all";$("#access").value="all";selectedTags.clear();
+  document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);
+  visibleLimit=pageSize;render();updateWebSearch();
+}));

@@ -39,3 +39,5 @@ dialog{width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;backgrou
 .model-controls{grid-template-columns:2fr repeat(4,minmax(100px,1fr))}.quota-value{font-size:22px;color:var(--blue)}
 @media(max-width:850px){.model-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.model-controls{grid-template-columns:1fr}}
+
+.search-hints{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.search-hints span{width:100%;font-size:12px;color:var(--muted)}.search-hints button{font-size:12px;padding:5px 9px;min-height:30px}
