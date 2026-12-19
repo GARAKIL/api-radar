@@ -61,3 +61,4 @@ assert.ok(score({name:"DeepSeek",tags:[]},"дипсик")>0);
 assert.ok(score({name:"SiliconFlow",tags:[]},"silconflow")>0);
 assert.ok(score({name:"Google Gemini",tags:[],models:["gemini-3.5-flash-lite"]},"gemini flash")>0);
 assert.equal(score({name:"DeepSeek",tags:[]},"unrelatedxyz"),-1);
+assert.ok(score({name:"Example",tags:[],termsSource:"Manifest Free LLM APIs"},"Manifest")>0);

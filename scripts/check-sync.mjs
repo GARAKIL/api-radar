@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import {mergeSources,sourceResult,catalogChanges} from "./catalog-state.mjs";
+import {parseManifest,parseFreeLLMCatalog} from "./sync-catalog.mjs";
+
+const source={name:"Example",url:"https://example.org/data.json",page:"https://example.org/"};
+const a={name:"A",start:"https://a.example/",source:"Example"};
+const b={name:"B",start:"https://b.example/",source:"Example"};
+const date="2026-01-01T00:00:00Z";
+const current=sourceResult(source,null,[a],date);
+assert.equal(current.state,"current");
+const stale=sourceResult(source,current,null,"later",new Error("unavailable"));
+assert.equal(stale.state,"stale");
+assert.equal(stale.checkedAt,date);
+assert.deepEqual(stale.sites,[a]);
+assert.equal(sourceResult(source,null,[],date).state,"unavailable");
+const large={...current,sites:Array.from({length:30},(_,i)=>({...a,start:"https://a"+i+".example/"}))};
+assert.equal(sourceResult(source,large,[a],date).state,"stale");
+assert.equal(mergeSources([{sites:[a]},{sites:[{...a,start:"https://www.a.example/",models:["m"]},b]}]).length,2);
+assert.deepEqual(catalogChanges([a],[a,b],date)[0].added.map(s=>s.name),["B"]);
+assert.deepEqual(catalogChanges([a,b],[a],date)[0].removed.map(s=>s.name),["B"]);
+assert.deepEqual(catalogChanges([],[a],date),[]);
+assert.equal(parseManifest(JSON.stringify({providers:[{name:"A",baseUrl:"https://a.example/v1",url:"https://a.example/keys",models:[{id:"m"}],description:"Trial"}]}),source)[0].models[0],"m");
+assert.equal(parseFreeLLMCatalog(JSON.stringify({providers:[{provider:"A",base_url:"https://a.example/v1",api_key_url:"https://a.example/keys"}]}),source)[0].start,"https://a.example/keys");
+assert.throws(()=>parseManifest("{}"));
+assert.throws(()=>parseFreeLLMCatalog("{}"));
+console.log("Catalog recovery, changes and source parsing checks passed.");

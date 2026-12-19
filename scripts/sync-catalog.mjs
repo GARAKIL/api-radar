@@ -1,12 +1,16 @@
 import {readFile,writeFile} from "node:fs/promises";
 import {fileURLToPath} from "node:url";
+import {mergeSources,sourceResult,catalogChanges} from "./catalog-state.mjs";
+import {discoverCatalogs} from "./discover-catalogs.mjs";
 const root=new URL("../",import.meta.url);
 const sources=[
   {name:"AI Welfare Hub",url:"https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/data/sites.json",page:"https://github.com/wynx1123/ai-welfare-hub"},
   {name:"Free NewAPI",url:"https://raw.githubusercontent.com/kirito8/free-newapi/main/README.md",page:"https://github.com/kirito8/free-newapi"},
   {name:"Awesome Free LLM API",url:"https://raw.githubusercontent.com/peter123023/awesome-free-llm-api/main/README.md",page:"https://github.com/peter123023/awesome-free-llm-api"},
   {name:"Awesome Free AI Providers",url:"https://raw.githubusercontent.com/ai-gateways/awesome-free-ai-providers/main/README.md",page:"https://github.com/ai-gateways/awesome-free-ai-providers"},
-  {name:"Free Models",url:"https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",page:"https://github.com/justjavac/free-models"}
+  {name:"Free Models",url:"https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",page:"https://github.com/justjavac/free-models"},
+  {name:"Manifest Free LLM APIs",url:"https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/data.json",page:"https://github.com/mnfst/awesome-free-llm-apis"},
+  {name:"FreeLLM Catalog",url:"https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",page:"https://github.com/open-free-llm-api/awesome-freellm-apis"}
 ];
 function homepage(value){
   try{
@@ -95,35 +99,100 @@ export function parseFreeModels(text){
     if(p){
       p.tags=["Текст"];
       p.searchTerms=(block.match(/^    providers: \[([^\]]*)\]/m)?.[1]||"").slice(0,600);
-      p.models=[...new Set([...block.matchAll(/\bm\("([^"]+)"/g)].map(m=>m[1]))].slice(0,100);p.modelsSource="Free Models";
+      p.models=[...new Set([...block.matchAll(/\bm\("([^"]+)"/g)].map(m=>m[1]))].slice(0,100);p.modelsSource="Free Models";p.modelsSourceUrl=sources[4].page;
       result.push(p);
     }
   }
   return result;
 }
+export function parseManifest(text,source=sources[5]){
+  const data=JSON.parse(text.replace(/^\uFEFF/,""));
+  if(!Array.isArray(data.providers))throw new Error("Invalid Manifest catalog");
+  return data.providers.flatMap(s=>{
+    const p=record(s.name,s.baseUrl,source);
+    if(!p)return [];
+    try{
+      const keyPage=new URL(s.url);
+      if(keyPage.protocol==="https:"&&!keyPage.username&&!keyPage.password)p.start=keyPage.href;
+    }catch{}
+    p.tags=["Текст"];
+    p.models=[...new Set((Array.isArray(s.models)?s.models:[]).map(m=>m.id).filter(id=>typeof id==="string"))].slice(0,100);
+    p.modelsSource=source.name;p.modelsSourceUrl=source.page;
+    p.reportedTerms=typeof s.description==="string"?s.description.slice(0,1200):null;
+    p.termsSource=source.name;p.termsSourceUrl=source.page;
+    p.searchTerms=[s.country,p.reportedTerms,...p.models].filter(Boolean).join(" ").slice(0,2400);
+    return [p];
+  });
+}
+export function parseFreeLLMCatalog(text,source=sources[6]){
+  const data=JSON.parse(text.replace(/^\uFEFF/,""));
+  if(!Array.isArray(data.providers))throw new Error("Invalid FreeLLM catalog");
+  return data.providers.flatMap(s=>{
+    const p=record(s.provider,s.base_url,source);
+    if(!p)return [];
+    try{
+      const keyPage=new URL(s.api_key_url);
+      if(keyPage.protocol==="https:"&&!keyPage.username&&!keyPage.password)p.start=keyPage.href;
+    }catch{}
+    p.tags=["Текст"];
+    p.reportedTerms=typeof s.tagline==="string"?s.tagline.slice(0,1200):null;
+    p.termsSource=source.name;p.termsSourceUrl=source.page;
+    p.searchTerms=[s.tagline,s.slug].filter(Boolean).join(" ").slice(0,1200);
+    return [p];
+  });
+}
 async function main(){
   const input=process.argv.slice(2);
-  const texts=await Promise.all(sources.map(async(s,i)=>{
-    if(input.length===sources.length)return readFile(input[i],"utf8");
-    const response=await fetch(s.url,{signal:AbortSignal.timeout(30000)});
-    if(!response.ok)throw new Error(s.name+" HTTP "+response.status);
-    return response.text();
-  }));
-  const all=[...parseHub(JSON.parse(texts[0].replace(/^\uFEFF/,""))),...parseNewAPI(texts[1]),...parseAwesome(texts[2]),...parseFreeModels(texts[4]),...parseProviderDirectory(texts[3])];
-  const unique=new Map();
-  for(const p of all){
-    const host=new URL(p.start).hostname.toLowerCase().replace(/^www\./,"");
-    if(!unique.has(host))unique.set(host,p);
-    else {
-      const existing=unique.get(host);
-      if(p.models?.length){existing.models=p.models;existing.modelsSource="Free Models";}
-      if(p.searchTerms)existing.searchTerms=[existing.searchTerms||"",p.searchTerms].join(" ").slice(0,2400);
-    }
+  const parsers=[t=>parseHub(JSON.parse(t.replace(/^\uFEFF/,""))),parseNewAPI,parseAwesome,parseProviderDirectory,parseFreeModels,parseManifest,parseFreeLLMCatalog];
+  let previous=null;
+  if(!input.length&&process.env.CATALOG_OFFLINE!=="1"){
+    try{
+      const response=await fetch("https://garakil.github.io/api-radar/catalog-snapshot.json",{signal:AbortSignal.timeout(10000),cache:"no-store"});
+      if(response.ok){const candidate=await response.json();if(candidate.version===1&&Array.isArray(candidate.sources))previous=candidate;}
+    }catch{ /* Use the committed snapshot below. */ }
   }
-  if(unique.size<10)throw new Error("Unexpectedly small upstream catalog");
-  const payload={updatedAt:new Date().toISOString(),sources:sources.map(s=>({name:s.name,url:s.page})),sites:[...unique.values()]};
-  await writeFile(new URL("community.js",root),"// Generated from MIT-licensed public catalogs. See assets/LICENSE-*.txt.\nconst communityCatalog = "+JSON.stringify(payload,null,2)+";\n");
-  console.log("Imported "+unique.size+" community listings.");
+  if(!previous){
+    try{previous=JSON.parse(await readFile(new URL("catalog-snapshot.json",root),"utf8"));}catch{}
+  }
+  const now=new Date().toISOString();
+  const priorDynamic=(previous?.sources||[]).filter(s=>["manifest","freellm"].includes(s.format)&&s.feedUrl)
+    .map(s=>({name:s.name,url:s.feedUrl,page:s.url,format:s.format}));
+  const parseDynamic=(format,t,s)=>format==="manifest"?parseManifest(t,s):parseFreeLLMCatalog(t,s);
+  let discovery=previous?.discovery||{lastSuccess:null,attemptedAt:null,successful:0,queries:0};
+  let dynamic=priorDynamic;
+  if(!input.length&&process.env.CATALOG_OFFLINE!=="1"){
+    const result=await discoverCatalogs([...sources,...dynamic],parseDynamic);
+    discovery={lastSuccess:result.successful?now:discovery.lastSuccess,attemptedAt:now,successful:result.successful,queries:result.queries};
+    dynamic=[...dynamic,...result.sources].slice(0,20);
+  }
+  const allSources=[...sources,...dynamic];
+  const states=await Promise.all(allSources.map(async(s,i)=>{
+    const old=previous?.sources?.find(p=>p.name===s.name);
+    try{
+      let text;
+      if(input.length===sources.length&&i<sources.length)text=await readFile(input[i],"utf8");
+      else{
+        const response=await fetch(s.url,{signal:AbortSignal.timeout(30000)});
+        if(!response.ok)throw new Error("HTTP "+response.status);
+        text=await response.text();
+      }
+      const result=sourceResult(s,old,s.format?parseDynamic(s.format,text,s):parsers[i](text),now);
+      if(result.state!=="current")console.warn(s.name+": unexpected catalog size, keeping previous data");
+      return result;
+    }catch(error){
+      console.warn(s.name+": "+error.message);
+      return sourceResult(s,old,null,now,error);
+    }
+  }));
+  const sites=mergeSources(states);
+  if(sites.length<10)throw new Error("No usable catalog snapshot available");
+  const priorSites=previous?.sources?mergeSources(previous.sources):[];
+  const changes=[...catalogChanges(priorSites,sites,now),...(previous?.changes||[])].slice(0,100);
+  const snapshot={version:1,updatedAt:now,sources:states,changes,discovery};
+  const payload={updatedAt:now,sources:states.map(({name,url,checkedAt,attemptedAt,state,sites})=>({name,url,checkedAt,attemptedAt,state,count:sites.length})),sites,changes,discovery};
+  await writeFile(new URL("catalog-snapshot.json",root),JSON.stringify(snapshot,null,2)+"\n");
+  await writeFile(new URL("community.js",root),"// Generated from public catalogs. See assets/LICENSE-*.txt.\nconst communityCatalog = "+JSON.stringify(payload,null,2)+";\n");
+  console.log("Imported "+sites.length+" community listings; "+states.filter(s=>s.state==="current").length+"/"+states.length+" sources updated.");
 }
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])await main();
 

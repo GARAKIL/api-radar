@@ -23,6 +23,8 @@ const rows=helpers.collectModelOffers([{name:"Example",type:"free",start:"https:
 assert.equal(rows.length,2);
 assert.equal(helpers.filterModelOffers(rows,"example model-a","free","Текст").length,1);
 assert.equal(helpers.filterModelOffers(rows,"","trial","all").length,0);
+const reports=vm.runInNewContext(modelScript+";collectModelReports");
+assert.equal(reports([{name:"Example",models:["model-a","model-c"],docs:"https://example.com/docs"}],rows).length,1);
 
 const quotaScript=await readFile(new URL("../quotas.js",import.meta.url),"utf8");
 const filter=vm.runInNewContext(quotaScript+";filterQuotas");

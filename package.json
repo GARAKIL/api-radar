@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "refresh": "node scripts/refresh.mjs",
-    "check": "node scripts/check.mjs && node scripts/check-api.mjs",
+    "check": "node scripts/check.mjs && node scripts/check-api.mjs && node scripts/check-sync.mjs",
     "build": "node scripts/build.mjs",
     "check:release": "npm run build && node scripts/check-release.mjs"
   }

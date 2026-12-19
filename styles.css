@@ -41,3 +41,11 @@ dialog{width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;backgrou
 @media(max-width:480px){.model-controls{grid-template-columns:1fr}}
 
 .search-hints{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.search-hints span{width:100%;font-size:12px;color:var(--muted)}.search-hints button{font-size:12px;padding:5px 9px;min-height:30px}
+
+.source-status{display:grid;gap:2px;padding:6px 0;border-bottom:1px solid var(--line)}
+.catalog-history{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
+.catalog-history>p{color:var(--muted)}
+.history-entry{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0;background:var(--white)}
+.history-entry summary{cursor:pointer;font-weight:650}
+.history-entry strong{display:block;margin-top:14px}
+.history-entry ul{padding-left:22px;overflow-wrap:anywhere}

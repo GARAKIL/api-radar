@@ -24,6 +24,8 @@ jobs:
         with:
           node-version: 22
       - name: Update public directory snapshots
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/sync-catalog.mjs
 
       - name: Refresh official documentation notices

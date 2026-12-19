@@ -1,26 +1,62 @@
-// Generated from MIT-licensed public catalogs. See assets/LICENSE-*.txt.
+// Generated from public catalogs. See assets/LICENSE-*.txt.
 const communityCatalog = {
-  "updatedAt": "2026-12-19T18:18:03.948Z",
+  "updatedAt": "2026-12-19T18:36:22.051Z",
   "sources": [
     {
       "name": "AI Welfare Hub",
-      "url": "https://github.com/wynx1123/ai-welfare-hub"
+      "url": "https://github.com/wynx1123/ai-welfare-hub",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 56
     },
     {
       "name": "Free NewAPI",
-      "url": "https://github.com/kirito8/free-newapi"
+      "url": "https://github.com/kirito8/free-newapi",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 20
     },
     {
       "name": "Awesome Free LLM API",
-      "url": "https://github.com/peter123023/awesome-free-llm-api"
+      "url": "https://github.com/peter123023/awesome-free-llm-api",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 19
     },
     {
       "name": "Awesome Free AI Providers",
-      "url": "https://github.com/ai-gateways/awesome-free-ai-providers"
+      "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 47
     },
     {
       "name": "Free Models",
-      "url": "https://github.com/justjavac/free-models"
+      "url": "https://github.com/justjavac/free-models",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 13
+    },
+    {
+      "name": "Manifest Free LLM APIs",
+      "url": "https://github.com/mnfst/awesome-free-llm-apis",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 19
+    },
+    {
+      "name": "FreeLLM Catalog",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "checkedAt": "2026-12-19T18:36:22.051Z",
+      "attemptedAt": "2026-12-19T18:36:22.051Z",
+      "state": "current",
+      "count": 21
     }
   ],
   "sites": [
@@ -57,7 +93,8 @@ const communityCatalog = {
         "anthropic/claude-opus-5",
         "openai/gpt-5.6-sol"
       ],
-      "modelsSource": "Free Models"
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
     },
     {
       "name": "Matrix",
@@ -1154,7 +1191,8 @@ const communityCatalog = {
         "meta/llama-3.1-70b",
         "mistral/mistral-large"
       ],
-      "modelsSource": "Free Models"
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
     },
     {
       "name": "CM-API-公益站",
@@ -1394,14 +1432,15 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "NVIDIA NIM\n\n- **官网**：https://build.nvidia.com\n- **免费形式**：永久免费层（**不限 token / 无积分额度**，40 RPM 全站共享，无每日上限）\n- **网页说明**：官网称「100+ 模型免费调用」——NVIDIA 托管的推理端点，注册即可用，无需信用卡。⚠️ **机制已变更：旧的「约 1,000 积分」额度制已作废**，官方账号验证弹窗现写明 *\"Unlimited API requests without daily limits\"*，即不再有 token 额度上限，**唯一上限是约 40 RPM / key**（免费档无官方提额通道）\n- **免费模型**：2026-12-10 实测 33 款，与聊天相关的有 `minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`moonshotai/kimi-k3.1-pro`、`google/gemma-3-12b-it` / `gemma-3-4b-it`、`nvidia/nemotron-3-ultra-550b-a55b` / `nemotron-3.5-lightning-30b-a3b` / `nemotron-3-nano-omni-30b-a3b-reasoning`、`poolside/laguna-xs-2.1`、`stepfun-ai/step-5-preview`、`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`mistralai/mistral-large-4-1t-a52b`；其余多为 embed / guard / 安全 / TTS 类。❌ **`deepseek-ai/*`、`kimi-k2.6`、`gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` 均已不在列**\n- **接入**：`https://integrate.api.nvidia.com/v1`（OpenAI 兼容）\n- **注册门槛**：**必须短信验证手机号**（API Key 页会弹「We'll need to verify your phone number」，未验证不发 key），⚠️ 部分国家/地区号段不在支持列表，无法注册；NVIDIA 明确虚拟号与借用 SIM 违反条款、可能封号\n- **状态**：Active — 核实于 2026-12-10（实测 `/v1/models` 仅返回 **33 个模型**，较 11-12 的 84 款**暴减 51 款**）。✅ 仍在：`minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`stepfun-ai/step-5-preview`、`poolside/laguna-xs-2.1`；❌ 退出：`deepseek-ai/deepseek-v4.1-flash`、`deepseek-coder-6.7b-instruct`、`moonshotai/kimi-k2.6`、`google/gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` / `mistral-large-2-instruct`、`nvidia/nemotron-3-super-120b-a12b`；✅ 新进：`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`moonshotai/kimi-k3.1-pro`。⚠️ 本期跌幅为历次复核之最，索引里所有 NIM 行都必须重新核对 ID\n\n \"zhipu\", \"minimax\", \"meta\", \"deepseek\"",
+      "searchTerms": "NVIDIA NIM\n\n- **官网**：https://build.nvidia.com\n- **免费形式**：永久免费层（**不限 token / 无积分额度**，40 RPM 全站共享，无每日上限）\n- **网页说明**：官网称「100+ 模型免费调用」——NVIDIA 托管的推理端点，注册即可用，无需信用卡。⚠️ **机制已变更：旧的「约 1,000 积分」额度制已作废**，官方账号验证弹窗现写明 *\"Unlimited API requests without daily limits\"*，即不再有 token 额度上限，**唯一上限是约 40 RPM / key**（免费档无官方提额通道）\n- **免费模型**：2026-12-10 实测 33 款，与聊天相关的有 `minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`moonshotai/kimi-k3.1-pro`、`google/gemma-3-12b-it` / `gemma-3-4b-it`、`nvidia/nemotron-3-ultra-550b-a55b` / `nemotron-3.5-lightning-30b-a3b` / `nemotron-3-nano-omni-30b-a3b-reasoning`、`poolside/laguna-xs-2.1`、`stepfun-ai/step-5-preview`、`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`mistralai/mistral-large-4-1t-a52b`；其余多为 embed / guard / 安全 / TTS 类。❌ **`deepseek-ai/*`、`kimi-k2.6`、`gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` 均已不在列**\n- **接入**：`https://integrate.api.nvidia.com/v1`（OpenAI 兼容）\n- **注册门槛**：**必须短信验证手机号**（API Key 页会弹「We'll need to verify your phone number」，未验证不发 key），⚠️ 部分国家/地区号段不在支持列表，无法注册；NVIDIA 明确虚拟号与借用 SIM 违反条款、可能封号\n- **状态**：Active — 核实于 2026-12-10（实测 `/v1/models` 仅返回 **33 个模型**，较 11-12 的 84 款**暴减 51 款**）。✅ 仍在：`minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`stepfun-ai/step-5-preview`、`poolside/laguna-xs-2.1`；❌ 退出：`deepseek-ai/deepseek-v4.1-flash`、`deepseek-coder-6.7b-instruct`、`moonshotai/kimi-k2.6`、`google/gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` / `mistral-large-2-instruct`、`nvidia/nemotron-3-super-120b-a12b`；✅ 新进：`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`moonshotai/kimi-k3.1-pro`。⚠️ 本期跌幅为历次复核之最，索引里所有 NIM 行都必须重新核对 ID\n\n \"zhipu\", \"minimax\", \"meta\", \"deepseek\" US Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model. nvidia/nemotron-3-ultra-550b-a55b 100+ open models from NVIDIA — no credit card, 40 RPM. nvidia-nim",
       "models": [
-        "zhipu/glm-4-plus",
-        "minimax/abab6.5",
-        "meta/llama-3.1-70b",
-        "deepseek/deepseek-chat"
+        "nvidia/nemotron-3-ultra-550b-a55b"
       ],
-      "modelsSource": "Free Models"
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "Google AI Studio",
@@ -1420,7 +1459,21 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "Google AI Studio\n\n- **官网**：https://aistudio.google.com\n- **免费形式**：永久免费层（按天重置）\n- **网页说明**：Google 官方 AI 开发平台，免费层提供 Gemini 系列模型 API 调用\n- **免费模型**：Gemini 2.5 Pro（免费档 **5 RPM / 50 RPD / 1M TPM**，仅够试用、trial-only）、2.5 Flash（15 RPM / 1,500 RPD）、Flash-Lite（30 RPM / 1,500 RPD）、Gemini 3.x Flash（预览，限流更严）；⚠️ **2.5 Pro 仍在免费层**（与旧文档「2026-04-01 移出」相反），只是免费档额度极低；⚠️ 2025-12 起免费配额已被大幅削减，高峰时段实际可用量远低于标称（社区实测 Flash 高峰仅约 20 次/日）\n- **接入**：`https://generativelanguage.googleapis.com/v1beta`（原生 SDK 亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n Google Gemini API"
+      "searchTerms": "Google AI Studio\n\n- **官网**：https://aistudio.google.com\n- **免费形式**：永久免费层（按天重置）\n- **网页说明**：Google 官方 AI 开发平台，免费层提供 Gemini 系列模型 API 调用\n- **免费模型**：Gemini 2.5 Pro（免费档 **5 RPM / 50 RPD / 1M TPM**，仅够试用、trial-only）、2.5 Flash（15 RPM / 1,500 RPD）、Flash-Lite（30 RPM / 1,500 RPD）、Gemini 3.x Flash（预览，限流更严）；⚠️ **2.5 Pro 仍在免费层**（与旧文档「2026-04-01 移出」相反），只是免费档额度极低；⚠️ 2025-12 起免费配额已被大幅削减，高峰时段实际可用量远低于标称（社区实测 Flash 高峰仅约 20 次/日）\n- **接入**：`https://generativelanguage.googleapis.com/v1beta`（原生 SDK 亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n Google Gemini API US Free tier, no credit card. Free-tier prompts may be used by Google to improve products. gemini-3.8-flash gemini-3.6-flash gemini-3.5-flash-lite gemini-3.1-flash-lite gemini-2.5-flash-lite gemma-4-31b-it gemma-4-26b-a4b-it Google AI Studio free tier — 1M context, native multimodal, no credit card. google-gemini",
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash-lite",
+        "gemma-4-31b-it",
+        "gemma-4-26b-a4b-it"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free tier, no credit card. Free-tier prompts may be used by Google to improve products.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "Groq",
@@ -1439,7 +1492,17 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "Groq\n\n- **官网**：https://console.groq.com\n- **免费形式**：永久免费层（按天重置，按模型独立计限）\n- **网页说明**：官网主打「极速推理」（LPU 硬件，700+ token/秒），开发者免费层无需绑卡\n- **免费模型**：GPT-OSS 120B / 20B、Qwen3.6-27B、Qwen3.8-27B、Groq Compound、Whisper 等（⚠️ Llama 3.x、Qwen3 32B、Kimi K2 已于 2026 年 6-8 月从免费层下线）\n- **接入**：`https://api.groq.com/openai/v1`\n- **状态**：Active — 核实于 2026-09-02\n\n Groq"
+      "searchTerms": "Groq\n\n- **官网**：https://console.groq.com\n- **免费形式**：永久免费层（按天重置，按模型独立计限）\n- **网页说明**：官网主打「极速推理」（LPU 硬件，700+ token/秒），开发者免费层无需绑卡\n- **免费模型**：GPT-OSS 120B / 20B、Qwen3.6-27B、Qwen3.8-27B、Groq Compound、Whisper 等（⚠️ Llama 3.x、Qwen3 32B、Kimi K2 已于 2026 年 6-8 月从免费层下线）\n- **接入**：`https://api.groq.com/openai/v1`\n- **状态**：Active — 核实于 2026-09-02\n\n Groq US Free tier, no credit card. Ultra-fast LPU inference. openai/gpt-oss-120b openai/gpt-oss-20b qwen/qwen3.8-27b World's fastest LLM inference — ultra-low latency, free tier. groq",
+      "models": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free tier, no credit card. Ultra-fast LPU inference.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "Cloudflare Workers AI",
@@ -1458,12 +1521,13 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "Cloudflare Workers AI\n\n- **官网**：https://developers.cloudflare.com/workers-ai\n- **免费形式**：永久免费层（每日 10000 Neurons）\n- **网页说明**：Cloudflare 边缘节点推理，官网称免费额度按日发放\n- **免费模型**：Llama 3.3 70B（蒸馏版）、Mistral Small、Embedding、DeepSeek R1 蒸馏版等\n- **接入**：REST 调用（`wrangler` 绑定亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n \"meta\", \"qwen\" Cloudflare Workers AI",
+      "searchTerms": "Cloudflare Workers AI\n\n- **官网**：https://developers.cloudflare.com/workers-ai\n- **免费形式**：永久免费层（每日 10000 Neurons）\n- **网页说明**：Cloudflare 边缘节点推理，官网称免费额度按日发放\n- **免费模型**：Llama 3.3 70B（蒸馏版）、Mistral Small、Embedding、DeepSeek R1 蒸馏版等\n- **接入**：REST 调用（`wrangler` 绑定亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n Cloudflare Workers AI \"meta\", \"qwen\"",
       "models": [
         "meta/llama-3.1-8b",
         "qwen/qwen2.5-72b-instruct"
       ],
-      "modelsSource": "Free Models"
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
     },
     {
       "name": "Hugging Face",
@@ -1520,7 +1584,15 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "硅基流动 SiliconFlow\n\n- **官网**：https://cloud.siliconflow.cn\n- **免费形式**：永久免费（指定模型 ¥0 列表，动态调整）\n- **网页说明**：官网模型列表中标 ¥0 的即永久免费，注册即用\n- **免费模型**：Qwen3-8B、GLM-4-9B 等 9B 及以下小模型（不含 DeepSeek R1/V3 等大模型）\n- **接入**：`https://api.siliconflow.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n"
+      "searchTerms": "硅基流动 SiliconFlow\n\n- **官网**：https://cloud.siliconflow.cn\n- **免费形式**：永久免费（指定模型 ¥0 列表，动态调整）\n- **网页说明**：官网模型列表中标 ¥0 的即永久免费，注册即用\n- **免费模型**：Qwen3-8B、GLM-4-9B 等 9B 及以下小模型（不含 DeepSeek R1/V3 等大模型）\n- **接入**：`https://api.siliconflow.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n CN Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid. tencent/Hunyuan-MT-7B Low-latency China & APAC free LLM API — Qwen, DeepSeek & BGE at up to 1,000 RPM. siliconflow",
+      "models": [
+        "tencent/Hunyuan-MT-7B"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "智谱 AI",
@@ -1539,7 +1611,17 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "智谱 AI\n\n- **官网**：https://open.bigmodel.cn\n- **免费形式**：永久免费模型（GLM-4.7-Flash 完全免费，仅速率限制）\n- **网页说明**：智谱官方开放平台，官网标注 GLM-4.7-Flash 永久免费\n- **免费模型**：GLM-4.7-Flash（200K 上下文，中文能力突出）\n- **接入**：`https://open.bigmodel.cn/api/paas/v4`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n"
+      "searchTerms": "智谱 AI\n\n- **官网**：https://open.bigmodel.cn\n- **免费形式**：永久免费模型（GLM-4.7-Flash 完全免费，仅速率限制）\n- **网页说明**：智谱官方开放平台，官网标注 GLM-4.7-Flash 永久免费\n- **免费模型**：GLM-4.7-Flash（200K 上下文，中文能力突出）\n- **接入**：`https://open.bigmodel.cn/api/paas/v4`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n CN Permanent free models, no credit card required. glm-4.7-flash glm-4.5-flash glm-4.6v-flash Zhipu GLM-4.7-Flash — 200K context, no credit card, 1 concurrent request. z-ai-zhipu-ai",
+      "models": [
+        "glm-4.7-flash",
+        "glm-4.5-flash",
+        "glm-4.6v-flash"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free models, no credit card required.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "火山引擎方舟（字节豆包）",
@@ -1615,15 +1697,16 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "魔搭 ModelScope（阿里）\n\n- **官网**：https://modelscope.cn\n- **免费形式**：永久免费（所有注册用户免费推理，每日总 2000 次，单模型 100~500 次/日不等）\n- **网页说明**：阿里达摩院开源模型社区，官网明确「所有注册用户均可免费推理」；DeepSeek-R1 约 200 次/日\n- **免费模型**：2026-12-10 实测 `api-inference` 目录 **42 款**：`deepseek-ai/DeepSeek-V4.1-Flash` / `DeepSeek-V4.1-Flash-1017` / `DeepSeek-V4-Flash-0731` / `DeepSeek-V4-Pro`、`stepfun-ai/Step-3.5-Flash` / `Step-3.7-Flash` / `Step-5-Preview`、`Qwen/Qwen4-35B-A3B` / `Qwen3.5-122B-A10B` / `Qwen3.5-397B-A17B` / `Qwen3.8-Flash-Next`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.1-Preview`、`MiniMax/MiniMax-M3`、`ZhipuAI/GLM-4.7-Flash` / `GLM-5.2`、`moonshotai/Kimi-K3.1-Pro` 等；❌ **Qwen3 Coder 480B、Qwen3 235B、Qwen2.5 72B、DeepSeek-R1 仍不在当前目录**\n- **接入**：`https://api-inference.modelscope.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-12-10（⚠️ **本条按 `api-inference` 的 `/v1/models` 实测为准，当日返回 42 款**，较 11-12 的 38 款净增 4 款）：✅ 新进 `Qwen/Qwen4-35B-A3B`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.0-29B-Intent` / `Xing4.1-Preview`、`stepfun-ai/Step-3.5-Flash`；❌ `Qwen3 Coder 480B`、`Qwen3 235B`、`Qwen2.5 72B`、`DeepSeek-R1` 仍不在目录。需阿里云账号 + 实名\n- **⚠️ 免费质量较低**：单模型仅 100~500 次/日，与全站共享每日 2000 次总量（高峰可能被挤占）；仅限个人学习与非商业用途；共享算力排队，无 SLA\n\n \"deepseek\", \"qwen\", \"meta\", \"zhipu\" ModelScope",
+      "searchTerms": "魔搭 ModelScope（阿里）\n\n- **官网**：https://modelscope.cn\n- **免费形式**：永久免费（所有注册用户免费推理，每日总 2000 次，单模型 100~500 次/日不等）\n- **网页说明**：阿里达摩院开源模型社区，官网明确「所有注册用户均可免费推理」；DeepSeek-R1 约 200 次/日\n- **免费模型**：2026-12-10 实测 `api-inference` 目录 **42 款**：`deepseek-ai/DeepSeek-V4.1-Flash` / `DeepSeek-V4.1-Flash-1017` / `DeepSeek-V4-Flash-0731` / `DeepSeek-V4-Pro`、`stepfun-ai/Step-3.5-Flash` / `Step-3.7-Flash` / `Step-5-Preview`、`Qwen/Qwen4-35B-A3B` / `Qwen3.5-122B-A10B` / `Qwen3.5-397B-A17B` / `Qwen3.8-Flash-Next`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.1-Preview`、`MiniMax/MiniMax-M3`、`ZhipuAI/GLM-4.7-Flash` / `GLM-5.2`、`moonshotai/Kimi-K3.1-Pro` 等；❌ **Qwen3 Coder 480B、Qwen3 235B、Qwen2.5 72B、DeepSeek-R1 仍不在当前目录**\n- **接入**：`https://api-inference.modelscope.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-12-10（⚠️ **本条按 `api-inference` 的 `/v1/models` 实测为准，当日返回 42 款**，较 11-12 的 38 款净增 4 款）：✅ 新进 `Qwen/Qwen4-35B-A3B`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.0-29B-Intent` / `Xing4.1-Preview`、`stepfun-ai/Step-3.5-Flash`；❌ `Qwen3 Coder 480B`、`Qwen3 235B`、`Qwen2.5 72B`、`DeepSeek-R1` 仍不在目录。需阿里云账号 + 实名\n- **⚠️ 免费质量较低**：单模型仅 100~500 次/日，与全站共享每日 2000 次总量（高峰可能被挤占）；仅限个人学习与非商业用途；共享算力排队，无 SLA\n\n ModelScope \"deepseek\", \"qwen\", \"meta\", \"zhipu\" CN Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification. Qwen/Qwen3.5-35B-A3B Qwen/Qwen3.5-27B Alibaba ModelScope — Qwen3.5, DeepSeek at 2,000 RPD free. modelscope",
       "models": [
-        "deepseek/deepseek-chat",
-        "qwen/qwen2.5-72b-instruct",
-        "qwen/qwen-max",
-        "meta/llama-3.1-70b",
-        "zhipu/glm-4-flash"
+        "Qwen/Qwen3.5-35B-A3B",
+        "Qwen/Qwen3.5-27B"
       ],
-      "modelsSource": "Free Models"
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "书生·端砚 墨点计划（Intern InkStone Token Plan）",
@@ -1661,7 +1744,20 @@ const communityCatalog = {
       "evidence": "Awesome Free LLM API",
       "reviewed": null,
       "source": "Awesome Free LLM API",
-      "searchTerms": "OpenRouter\n\n- **官网**：https://openrouter.ai\n- **免费形式**：永久免费（`:free` 模型 50 次/天，20 次/分钟；累计充值 $10 后升至 1000 次/天）\n- **网页说明**：多模型聚合路由，官网提供 `:free` 免费模型清单，`openrouter/free` 可自动路由（⚠️ 网传「200 次/天」为过时信息，官方限速页现行标准为 50/1000）\n- **免费模型**：2026-12-10 实测 **14 个定价为 0 的路由**（其中 2 个是 Google Lyria 音乐生成、`openrouter/free` 是自动路由，**实际可免费用文本 `:free` 模型 11 个**）：`meta/muse-ember-1.1:free`、`~recursive/flint-latest:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`、`liquid/lfm-3-1.7b:free`、`nvidia/nemotron-3-ultra-550b-a55b:free` / `nemotron-3.5-lightning:free` / `nemotron-3.5-super-vl:free` / `nemotron-3-nano-omni-30b-a3b-reasoning:free`、`google/gemma-4-26b-a4b-it:free` / `gemma-4-31b-it:free`（**名单随时轮换**；❌ 11-12 的 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free` 均已退出）\n- **接入**：`https://openrouter.ai/api/v1`（绝大多数模型名需带 `:free` 后缀；⚠️ 例外是 `stealth/space-bunny-alpha`，它没有后缀且定价已为 0，加了后缀反而 404，详见[匿名模型](#匿名模型stealth)）\n- **状态**：Active — 核实于 2026-12-10（目录 **474 个模型**、定价为 0 的 **14 个路由**，较 11-12 的 16 个再缩 2 个）：✅ 新进 `meta/muse-ember-1.1:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`；❌ 退出 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free`、`dots-studio/dots-3-note-preview:free`。每日额度 50 次，充值 $10 后 1000 次。⚠️ 免费池一个月内换掉 6 款，务必留 fallback\n\n OpenRouter"
+      "searchTerms": "OpenRouter\n\n- **官网**：https://openrouter.ai\n- **免费形式**：永久免费（`:free` 模型 50 次/天，20 次/分钟；累计充值 $10 后升至 1000 次/天）\n- **网页说明**：多模型聚合路由，官网提供 `:free` 免费模型清单，`openrouter/free` 可自动路由（⚠️ 网传「200 次/天」为过时信息，官方限速页现行标准为 50/1000）\n- **免费模型**：2026-12-10 实测 **14 个定价为 0 的路由**（其中 2 个是 Google Lyria 音乐生成、`openrouter/free` 是自动路由，**实际可免费用文本 `:free` 模型 11 个**）：`meta/muse-ember-1.1:free`、`~recursive/flint-latest:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`、`liquid/lfm-3-1.7b:free`、`nvidia/nemotron-3-ultra-550b-a55b:free` / `nemotron-3.5-lightning:free` / `nemotron-3.5-super-vl:free` / `nemotron-3-nano-omni-30b-a3b-reasoning:free`、`google/gemma-4-26b-a4b-it:free` / `gemma-4-31b-it:free`（**名单随时轮换**；❌ 11-12 的 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free` 均已退出）\n- **接入**：`https://openrouter.ai/api/v1`（绝大多数模型名需带 `:free` 后缀；⚠️ 例外是 `stealth/space-bunny-alpha`，它没有后缀且定价已为 0，加了后缀反而 404，详见[匿名模型](#匿名模型stealth)）\n- **状态**：Active — 核实于 2026-12-10（目录 **474 个模型**、定价为 0 的 **14 个路由**，较 11-12 的 16 个再缩 2 个）：✅ 新进 `meta/muse-ember-1.1:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`；❌ 退出 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free`、`dots-studio/dots-3-note-preview:free`。每日额度 50 次，充值 $10 后 1000 次。⚠️ 免费池一个月内换掉 6 款，务必留 fallback\n\n OpenRouter US 17 free models (marked with `:free` suffix). OpenAI SDK-compatible. google/gemma-4-26b-a4b-it:free google/gemma-4-31b-it:free nvidia/nemotron-3.5-lightning:free nvidia/nemotron-3-ultra-550b-a55b:free nvidia/nemotron-3.5-super-vl:free nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free Single API key for 300+ models from every major lab. openrouter",
+      "models": [
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-31b-it:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "17 free models (marked with `:free` suffix). OpenAI SDK-compatible.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "Kilo Gateway",
@@ -1759,226 +1855,6 @@ const communityCatalog = {
       "searchTerms": "AtomCode（CodingPlan）\n\n- **官网**：https://ai.atomgit.com/serverless-api\n- **免费形式**：CodingPlan Lite 体验版——限时免费、每日限量 500 人领取、7 天有效、约 200 次调用 / 5 小时\n- **网页说明**：AtomGit（智谱生态）终端 AI 编程工具的免费额度；**非标准 API 渠道**——额度仅限 AtomCode 客户端内使用，不支持第三方 endpoint 调用\n- **免费模型**：mimo-v2.5、qwen3.8-27b、deepseek-v4-flash（以客户端内列表为准）\n- **接入**：安装 AtomCode 客户端，AtomGit 账号登录后自动领取（无公开 endpoint）\n- **状态**：Active（限时）— 核实于 2026-09-05（严格说不符合本仓库\"API Key + endpoint\"收录标准，收录仅供了解）\n\n\n"
     },
     {
-      "name": "TraeWork AI",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "www.trae.cn",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://www.trae.cn/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
-      "models": [],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "WorkBuddy",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "www.workbuddy.cn",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://www.workbuddy.cn/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
-      "models": [],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "硅基流动 SiliconFlow",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "siliconflow.cn",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://siliconflow.cn/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"deepseek\", \"qwen\", \"zhipu\", \"meta\", \"moonshot\", \"minimax\" SiliconFlow China",
-      "models": [
-        "deepseek/deepseek-chat",
-        "deepseek/deepseek-reasoner",
-        "qwen/qwen2.5-72b-instruct",
-        "qwen/qwen-max",
-        "zhipu/glm-4-flash",
-        "meta/llama-3.1-70b",
-        "meta/llama-3.1-8b",
-        "moonshot/kimi-k2",
-        "minimax/abab6.5",
-        "deepseek/deepseek-v4-flash",
-        "deepseek/deepseek-v4-pro",
-        "zhipu/glm-5.2",
-        "moonshot/kimi-k2.5",
-        "moonshot/kimi-k2.6"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "PPIO 派欧云",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "ppio.com",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://ppio.com/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"deepseek\", \"qwen\", \"meta\", \"minimax\"",
-      "models": [
-        "deepseek/deepseek-chat",
-        "deepseek/deepseek-reasoner",
-        "qwen/qwen-max",
-        "meta/llama-3.1-70b",
-        "minimax/abab6.5"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "唯一AI",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "www.aiionly.com",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://www.aiionly.com/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"openai\", \"anthropic\", \"deepseek\", \"qwen\", \"google\"",
-      "models": [
-        "openai/gpt-4o",
-        "anthropic/claude-sonnet-4",
-        "deepseek/deepseek-chat",
-        "qwen/qwen-max",
-        "google/gemini-2.5-flash"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "小米 Mimo 开放平台",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "platform.xiaomimimo.com",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://platform.xiaomimimo.com/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"deepseek\", \"qwen\"",
-      "models": [
-        "deepseek/deepseek-chat",
-        "qwen/qwen-max"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "Groq",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "groq.com",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://groq.com/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"meta\", \"mistral\"",
-      "models": [
-        "meta/llama-3.1-70b",
-        "meta/llama-3.1-8b",
-        "mistral/mistral-large"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
-      "name": "OpenCode",
-      "region": "community",
-      "type": "community",
-      "tags": [
-        "Текст"
-      ],
-      "focus": "Каталог сообщества",
-      "limit": "Условия требуют подтверждения",
-      "example": "opencode.ai",
-      "summary": "Запись из открытого каталога сообщества.",
-      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
-      "docs": "https://github.com/justjavac/free-models",
-      "start": "https://opencode.ai/",
-      "evidence": "Free Models",
-      "reviewed": null,
-      "source": "Free Models",
-      "searchTerms": "\"openai\", \"anthropic\", \"deepseek\", \"google\", \"zhipu\", \"qwen\", \"moonshot\", \"minimax\", \"xai\" OpenCode Console",
-      "models": [
-        "openai/gpt-5.1",
-        "openai/gpt-5.2-codex",
-        "openai/gpt-5.6-sol",
-        "anthropic/claude-sonnet-4.6",
-        "anthropic/claude-opus-4.8",
-        "anthropic/claude-opus-5",
-        "deepseek/deepseek-v4-flash",
-        "deepseek/deepseek-v4-pro",
-        "google/gemini-3.1-pro-preview",
-        "zhipu/glm-4.7",
-        "zhipu/glm-5.2",
-        "qwen/qwen3.6-plus",
-        "moonshot/kimi-k2.5",
-        "moonshot/kimi-k2.6",
-        "minimax/MiniMax-M3",
-        "xai/grok-4.5",
-        "xai/grok-4.6"
-      ],
-      "modelsSource": "Free Models"
-    },
-    {
       "name": "AI Horde",
       "region": "community",
       "type": "community",
@@ -2027,7 +1903,18 @@ const communityCatalog = {
       "evidence": "Awesome Free AI Providers",
       "reviewed": null,
       "source": "Awesome Free AI Providers",
-      "searchTerms": "Aion Labs"
+      "searchTerms": "Aion Labs IL Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling. aion-labs/aion-2.0 aion-labs/aion-rp-llama-3.1-8b aion-labs/aion-3.0 aion-labs/aion-3.0-mini Aion 2.0 — daily token allowance, 131K context, no credit card. aion-labs",
+      "models": [
+        "aion-labs/aion-2.0",
+        "aion-labs/aion-rp-llama-3.1-8b",
+        "aion-labs/aion-3.0",
+        "aion-labs/aion-3.0-mini"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
     },
     {
       "name": "Alibaba Cloud Model Studio",
@@ -2353,6 +2240,47 @@ const communityCatalog = {
       "searchTerms": "NVIDIA API Catalog"
     },
     {
+      "name": "OpenCode Console",
+      "region": "community",
+      "type": "community",
+      "tags": [],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "opencode.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://opencode.ai/v2/docs/console/models/#free-models",
+      "start": "https://opencode.ai/",
+      "evidence": "Awesome Free AI Providers",
+      "reviewed": null,
+      "source": "Awesome Free AI Providers",
+      "searchTerms": "OpenCode Console \"openai\", \"anthropic\", \"deepseek\", \"google\", \"zhipu\", \"qwen\", \"moonshot\", \"minimax\", \"xai\" OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows. opencode",
+      "models": [
+        "openai/gpt-5.1",
+        "openai/gpt-5.2-codex",
+        "openai/gpt-5.6-sol",
+        "anthropic/claude-sonnet-4.6",
+        "anthropic/claude-opus-4.8",
+        "anthropic/claude-opus-5",
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro",
+        "google/gemini-3.1-pro-preview",
+        "zhipu/glm-4.7",
+        "zhipu/glm-5.2",
+        "qwen/qwen3.6-plus",
+        "moonshot/kimi-k2.5",
+        "moonshot/kimi-k2.6",
+        "minimax/MiniMax-M3",
+        "xai/grok-4.5",
+        "xai/grok-4.6"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models",
+      "reportedTerms": "OpenCode Zen provides no-card API access to coding and reasoning models for terminal-first AI workflows.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis"
+    },
+    {
       "name": "Oracle Cloud",
       "region": "community",
       "type": "community",
@@ -2557,6 +2485,41 @@ const communityCatalog = {
       "searchTerms": "SiliconFlow"
     },
     {
+      "name": "SiliconFlow China",
+      "region": "community",
+      "type": "community",
+      "tags": [],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.siliconflow.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://www.siliconflow.cn/pricing#:~:text=tencent/Hunyuan-MT-7B",
+      "start": "https://www.siliconflow.cn/",
+      "evidence": "Awesome Free AI Providers",
+      "reviewed": null,
+      "source": "Awesome Free AI Providers",
+      "searchTerms": "SiliconFlow China \"deepseek\", \"qwen\", \"zhipu\", \"meta\", \"moonshot\", \"minimax\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "qwen/qwen2.5-72b-instruct",
+        "qwen/qwen-max",
+        "zhipu/glm-4-flash",
+        "meta/llama-3.1-70b",
+        "meta/llama-3.1-8b",
+        "moonshot/kimi-k2",
+        "minimax/abab6.5",
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro",
+        "zhipu/glm-5.2",
+        "moonshot/kimi-k2.5",
+        "moonshot/kimi-k2.6"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
       "name": "Speechmatics",
       "region": "community",
       "type": "community",
@@ -2657,6 +2620,732 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Zhipu BigModel"
+    },
+    {
+      "name": "TraeWork AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.trae.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.trae.cn/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
+      "models": [],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "WorkBuddy",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.workbuddy.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.workbuddy.cn/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
+      "models": [],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "PPIO 派欧云",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "ppio.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://ppio.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"meta\", \"minimax\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "qwen/qwen-max",
+        "meta/llama-3.1-70b",
+        "minimax/abab6.5"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "唯一AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.aiionly.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.aiionly.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"openai\", \"anthropic\", \"deepseek\", \"qwen\", \"google\"",
+      "models": [
+        "openai/gpt-4o",
+        "anthropic/claude-sonnet-4",
+        "deepseek/deepseek-chat",
+        "qwen/qwen-max",
+        "google/gemini-2.5-flash"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "小米 Mimo 开放平台",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "platform.xiaomimimo.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://platform.xiaomimimo.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "qwen/qwen-max"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "Groq",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "groq.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://groq.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"meta\", \"mistral\"",
+      "models": [
+        "meta/llama-3.1-70b",
+        "meta/llama-3.1-8b",
+        "mistral/mistral-large"
+      ],
+      "modelsSource": "Free Models",
+      "modelsSourceUrl": "https://github.com/justjavac/free-models"
+    },
+    {
+      "name": "Cohere",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.cohere.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://dashboard.cohere.com/api-keys",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "command-a-plus-05-2026",
+        "command-a-03-2025",
+        "command-r-plus-08-2024",
+        "command-r-08-2024",
+        "command-r7b-12-2024",
+        "command-a-reasoning-08-2025",
+        "command-a-translate-08-2025",
+        "command-a-vision-07-2025",
+        "command-r7b-arabic-02-2025",
+        "c4ai-aya-expanse-32b",
+        "c4ai-aya-vision-32b"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "CA Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only. command-a-plus-05-2026 command-a-03-2025 command-r-plus-08-2024 command-r-08-2024 command-r7b-12-2024 command-a-reasoning-08-2025 command-a-translate-08-2025 command-a-vision-07-2025 command-r7b-arabic-02-2025 c4ai-aya-expanse-32b c4ai-aya-vision-32b Command A, Aya, and embed models — 1,000 API calls/month. cohere"
+    },
+    {
+      "name": "AxForge",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.axforge.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://console.axforge.ai/",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "qwen3.8-27b",
+        "qwen3.8-flash-next",
+        "glm-5.3-flash",
+        "mimo-v2.6-flash"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "IE Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. qwen3.8-27b qwen3.8-flash-next glm-5.3-flash mimo-v2.6-flash"
+    },
+    {
+      "name": "CLōD",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.clod.io",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://app.clod.io/",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "clod/gemma-4-31b-it",
+        "clod/qwen3p5-9b",
+        "clod/trinity-mini"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "CA Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. clod/gemma-4-31b-it clod/qwen3p5-9b clod/trinity-mini"
+    },
+    {
+      "name": "Cloudflare Workers AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.cloudflare.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://dash.cloudflare.com/profile/api-tokens",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+        "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "@cf/openai/gpt-oss-120b",
+        "@cf/google/gemma-4-26b-a4b-it",
+        "@cf/zai-org/glm-4.7-flash",
+        "@cf/mistralai/mistral-small-3.1-24b-instruct"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "10,000 Neurons/day free, no credit card required. 60+ models available on the free tier.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "US 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. @cf/meta/llama-3.3-70b-instruct-fp8-fast @cf/meta/llama-4-scout-17b-16e-instruct @cf/openai/gpt-oss-120b @cf/google/gemma-4-26b-a4b-it @cf/zai-org/glm-4.7-flash @cf/mistralai/mistral-small-3.1-24b-instruct Edge AI inference — 10,000 neurons/day, 50+ models. cloudflare-workers-ai"
+    },
+    {
+      "name": "Gonka Broker",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "proxy.gonkabroker.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://app.gonkabroker.com/signup",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "MiniMaxAI/MiniMax-M2.7",
+        "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "zai-org/GLM-5.3-Flash",
+        "BAAI/bge-m3"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "US Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models. MiniMaxAI/MiniMax-M2.7 deepseek-ai/DeepSeek-V4-Flash-0731 zai-org/GLM-5.3-Flash BAAI/bge-m3 gonka-broker"
+    },
+    {
+      "name": "Inpherio",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "inpherio.co.uk",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://inpherio.co.uk/register",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "gemma4:e4b",
+        "qwen3.5:2b",
+        "qwen3.5:0.8b",
+        "granite3.3:2b"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "GB Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. gemma4:e4b qwen3.5:2b qwen3.5:0.8b granite3.3:2b"
+    },
+    {
+      "name": "Kilo Code",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.kilo.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://app.kilo.ai/profile",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "openrouter/free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "kilo-auto/free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "stealth/glyph-cluster"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "US Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool. nvidia/nemotron-3-ultra-550b-a55b:free nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free openrouter/free nvidia/nemotron-3.5-lightning:free kilo-auto/free nvidia/nemotron-3.5-super-vl:free stealth/glyph-cluster Coding-optimized API gateway — routes to the best coding model. kilo-code"
+    },
+    {
+      "name": "LLM7.io",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.llm7.io",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://token.llm7.io/",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "gpt-oss:20b"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "API gateway whose `turbo` models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "GB API gateway whose `turbo` models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice. gpt-oss:20b Free OpenAI-compatible API hosting GPT-OSS, DeepSeek, Codestral & Mistral. llm7-io"
+    },
+    {
+      "name": "OVHcloud AI Endpoints",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "oai.endpoints.kepler.ai.cloud.ovh.net",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "Qwen3.5-397B-A17B",
+        "gpt-oss-120b",
+        "gpt-oss-20b",
+        "Meta-Llama-3_3-70B-Instruct",
+        "Qwen3.8-27B",
+        "Qwen3.6-27B",
+        "Qwen3.5-9B",
+        "Qwen2.5-VL-72B-Instruct",
+        "Mistral-Small-3.2-24B-Instruct-2506"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "FR Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. Qwen3.5-397B-A17B gpt-oss-120b gpt-oss-20b Meta-Llama-3_3-70B-Instruct Qwen3.8-27B Qwen3.6-27B Qwen3.5-9B Qwen2.5-VL-72B-Instruct Mistral-Small-3.2-24B-Instruct-2506 EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier. ovhcloud-ai-endpoints"
+    },
+    {
+      "name": "Runcrate",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.runcrate.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://www.runcrate.ai/dashboard/api-keys",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "deepseek-ai/DeepSeek-V4.1-Flash",
+        "zai-org/GLM-5.3-Flash",
+        "zai-org/GLM-5.3",
+        "Qwen/Qwen3.8-Flash",
+        "openai/gpt-oss-120b"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 days old, limited per week (resets every Monday).",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "US Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 days old, limited per week (resets every Monday). deepseek-ai/DeepSeek-V4.1-Flash zai-org/GLM-5.3-Flash zai-org/GLM-5.3 Qwen/Qwen3.8-Flash openai/gpt-oss-120b"
+    },
+    {
+      "name": "Vaaya",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "vaaya.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/mnfst/awesome-free-llm-apis",
+      "start": "https://vaaya.ai/free-llm-api/key",
+      "evidence": "Manifest Free LLM APIs",
+      "reviewed": null,
+      "source": "Manifest Free LLM APIs",
+      "models": [
+        "openai/gpt-oss-120b:free",
+        "deepseek/deepseek-v4-flash:free",
+        "google/gemma-4-26b-a4b-it:free",
+        "openai/gpt-oss-20b:free"
+      ],
+      "modelsSource": "Manifest Free LLM APIs",
+      "modelsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "reportedTerms": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.",
+      "termsSource": "Manifest Free LLM APIs",
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "searchTerms": "US Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old. openai/gpt-oss-120b:free deepseek/deepseek-v4-flash:free google/gemma-4-26b-a4b-it:free openai/gpt-oss-20b:free"
+    },
+    {
+      "name": "Mistral AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.mistral.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://console.mistral.ai/api-keys",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Monthly API credits — $10 observed on a Free account; metered pricing applies.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Monthly API credits — $10 observed on a Free account; metered pricing applies. mistral-ai"
+    },
+    {
+      "name": "Agnes AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "apihub.agnes-ai.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://platform.agnes-ai.com/settings/apiKeys",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Advanced multimodal models by Sapiens AI for agentic, visual, and creative applications.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Advanced multimodal models by Sapiens AI for agentic, visual, and creative applications. agnes-ai"
+    },
+    {
+      "name": "Chutes.ai",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "llm.chutes.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://chutes.ai/",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Community-powered AI — DeepSeek-R1 and Llama 3.1 70B, no card. chutes-ai"
+    },
+    {
+      "name": "Glhf.chat",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "glhf.chat",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://glhf.chat/",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Unlimited free inference — Llama 3.1 70B and Mixtral 8x7B. glhf-chat"
+    },
+    {
+      "name": "Grok (xAI)",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "api.x.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://console.x.ai/",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Grok-2 and Grok-2 Mini from xAI — $25/month free credits.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Grok-2 and Grok-2 Mini from xAI — $25/month free credits. grok-(xai)"
+    },
+    {
+      "name": "Ollama Cloud",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "ollama.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "start": "https://ollama.com/settings/keys",
+      "evidence": "FreeLLM Catalog",
+      "reviewed": null,
+      "source": "FreeLLM Catalog",
+      "reportedTerms": "Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud.",
+      "termsSource": "FreeLLM Catalog",
+      "termsSourceUrl": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "searchTerms": "Ollama Cloud — run Llama, Qwen, Gemma via Ollama API in the cloud. ollama-cloud"
     }
-  ]
+  ],
+  "changes": [
+    {
+      "at": "2026-12-19T18:33:14.611Z",
+      "added": [
+        {
+          "name": "Cohere",
+          "start": "https://dashboard.cohere.com/api-keys",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "AxForge",
+          "start": "https://console.axforge.ai/",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "CLōD",
+          "start": "https://app.clod.io/",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Cloudflare Workers AI",
+          "start": "https://dash.cloudflare.com/profile/api-tokens",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Gonka Broker",
+          "start": "https://app.gonkabroker.com/signup",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Inpherio",
+          "start": "https://inpherio.co.uk/register",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Kilo Code",
+          "start": "https://app.kilo.ai/profile",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "LLM7.io",
+          "start": "https://token.llm7.io/",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "OVHcloud AI Endpoints",
+          "start": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Runcrate",
+          "start": "https://www.runcrate.ai/dashboard/api-keys",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Vaaya",
+          "start": "https://vaaya.ai/free-llm-api/key",
+          "source": "Manifest Free LLM APIs"
+        },
+        {
+          "name": "Mistral AI",
+          "start": "https://console.mistral.ai/api-keys",
+          "source": "FreeLLM Catalog"
+        },
+        {
+          "name": "Agnes AI",
+          "start": "https://platform.agnes-ai.com/settings/apiKeys",
+          "source": "FreeLLM Catalog"
+        },
+        {
+          "name": "Chutes.ai",
+          "start": "https://chutes.ai/",
+          "source": "FreeLLM Catalog"
+        },
+        {
+          "name": "Glhf.chat",
+          "start": "https://glhf.chat/",
+          "source": "FreeLLM Catalog"
+        },
+        {
+          "name": "Grok (xAI)",
+          "start": "https://console.x.ai/",
+          "source": "FreeLLM Catalog"
+        },
+        {
+          "name": "Ollama Cloud",
+          "start": "https://ollama.com/settings/keys",
+          "source": "FreeLLM Catalog"
+        }
+      ],
+      "removed": []
+    }
+  ],
+  "discovery": {
+    "lastSuccess": "2026-12-19T18:31:29.204Z",
+    "attemptedAt": "2026-12-19T18:31:29.204Z",
+    "successful": 2,
+    "queries": 2
+  }
 };
