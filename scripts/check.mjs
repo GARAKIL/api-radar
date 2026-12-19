@@ -3,6 +3,9 @@ import {readFile} from "node:fs/promises";
 import vm from "node:vm";
 const read=name=>readFile(new URL("../"+name,import.meta.url),"utf8");
 const [data,workspace,app,html,css]=await Promise.all(["providers.js","workspace.js","app.js","index.html","styles.css"].map(read));
+const community=await read("community.js");
+const imported=vm.runInNewContext(community+";communityCatalog");
+assert.ok(imported.sites.length>=10);
 const providers=vm.runInNewContext(data+";providers");
 assert.equal(new Set(providers.map(p=>p.name)).size,providers.length);
 for(const p of providers){
@@ -14,7 +17,7 @@ for(const p of providers){
 assert.ok(html.includes("providers.js")&&html.includes("workspace.js"));
 assert.ok(css.includes("@media(max-width:680px)"));
 class Node{
-  constructor(){this.children=[];this.events={};this.attrs={};this.value="";}
+  constructor(){this.children=[];this.events={};this.attrs={};this.value="";this.classList={add(){}};}
   append(...n){this.children.push(...n);}
   replaceChildren(...n){this.children=n;}
   setAttribute(k,v){this.attrs[k]=v;}
@@ -28,8 +31,8 @@ get("#region").value="china";get("#access").value="all";get("#sort").value="defa
 const storage=new Map();
 const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
 const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
-vm.runInNewContext(data,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
-assert.equal(get("#cards").children.length,providers.filter(p=>p.region==="china").length);
+vm.runInNewContext(data,context);vm.runInNewContext(community,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
+assert.equal(get("#cards").children.length,24);
 get("#access").value="trial";get("#access").fire("change");
 assert.equal(get("#cards").children.length,1);
 get("#access").value="free";get("#access").fire("change");

@@ -6,7 +6,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <title>API Радар — справочник бесплатных AI API</title>
 <script src="theme.js"></script><link rel="stylesheet" href="styles.css">
-<script src="providers.js" defer></script><script src="workspace.js" defer></script><script src="app.js" defer></script>
+<script src="providers.js" defer></script><script src="community.js" defer></script><script src="workspace.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
 <header class="mast">
@@ -16,26 +16,26 @@
 </header>
 <main>
 <section id="page-catalog" class="page"><span id="catalog"></span>
-<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Китайские площадки, бесплатные модели и пробные пакеты. Условия доступа указаны в каждой карточке.</p></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Ручная сверка источников</small></div></div>
+<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Поиск по китайским площадкам и открытым каталогам. Условия сообщества требуют отдельного подтверждения.</p></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Официальные записи</small></div></div>
 <div class="workspace">
 <aside class="filters">
 <h2>Подбор</h2>
 <label>Поиск<input id="search" type="search" placeholder="Название, модель"></label>
-<label>Регион<select id="region"><option value="china">Китайские площадки</option><option value="global">Другие площадки</option><option value="all">Все регионы</option></select></label>
-<label>Доступ<select id="access"><option value="all">Все статусы</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option></select></label>
+<label>Регион<select id="region"><option value="china">Китайские и сообщества</option><option value="global">Другие площадки</option><option value="all">Все регионы</option></select></label>
+<label>Доступ<select id="access"><option value="all">Все статусы</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
 <fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
 <button id="reset">Сбросить фильтры</button>
 <div class="web-search"><strong>Искать новые площадки</strong><p>Поиск в интернете по китайским источникам.</p><a id="web-search" href="https://www.bing.com/search?q=AI+API+%E5%85%8D%E8%B4%B9" target="_blank" rel="noopener noreferrer">Открыть поиск ↗</a></div>
 </aside>
 <div class="results"><div class="result-head"><span id="count" role="status"></span><label class="sort-label">Порядок<select id="sort"><option value="default">По умолчанию</option><option value="name">По названию</option></select></label></div>
-<div id="cards"></div><p id="empty" hidden>По этим условиям ничего не найдено.</p></div>
+<div id="cards"></div><button id="more" hidden>Показать ещё</button><p id="empty" hidden>По этим условиям ничего не найдено.</p></div>
 </div>
 </section>
 <section id="page-saved" class="page" hidden><span id="saved"></span><div class="section-title"><div class="kicker">ЛИЧНЫЙ СПИСОК</div><h1>Избранное</h1><p>Сохранённые записи и личные заметки хранятся в браузере.</p></div><div id="saved-list"></div><p id="saved-empty" hidden>Сохраните записи из <a href="#catalog">каталога</a>.</p></section>
 <section id="page-compare" class="page" hidden><span id="compare"></span><div class="section-title"><div class="kicker">ПОДБОР</div><h1>Сравнение</h1><p>До трёх вариантов рядом.</p></div><div id="comparison"></div></section>
 <section id="page-method" class="page" hidden><span id="method"></span><div class="section-title"><div class="kicker">ПРОИСХОЖДЕНИЕ ДАННЫХ</div><h1>Источники и ограничения</h1><p>Сведения сверены с доступными страницами 19 декабря 2026 года. Статус без подтверждения отмечен отдельно.</p></div>
 <div class="notice">Сверка документации подтверждает опубликованные условия на дату просмотра. Она не подтверждает доступность генерации, региональную доступность или квоту вашего аккаунта.</div>
-<div id="source-list"></div>
+<div id="source-list"></div><div class="notice" id="community-info"></div>
 <div class="backup"><h2>Резервная копия</h2><p>Перенесите избранное, сравнение и заметки в другой браузер.</p><div class="actions"><button id="export">Экспорт JSON</button><button id="import">Импорт JSON</button></div><p id="backup-error" role="status"></p><input id="file" type="file" accept=".json,application/json" hidden></div>
 </section>
 </main>

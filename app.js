@@ -1,5 +1,7 @@
+providers.push(...communityCatalog.sites);
 const $=s=>document.querySelector(s);
-const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён"};
+const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
+let visibleLimit=24;
 const pages={catalog:"Каталог",saved:"Избранное",compare:"Сравнение",method:"Источники"};
 let saved=new Set(),compared=new Set(),notes={},plans={},selectedTags=new Set(),pending=null;
 const names=providers.map(p=>p.name);
@@ -35,6 +37,7 @@ function changed(){persist();render();}
 const marks={"SiliconFlow 硅基流动":"siliconflow","ModelScope 魔搭":"modelscope","Tencent TokenHub 腾讯云":"tencent","A6API":"a6api","Google Gemini":"gemini","Groq":"groq","OpenRouter":"openrouter","Cloudflare Workers AI":"cloudflare","SambaNova":"sambanova","Cohere":"cohere"};
 function logo(p){
   const box=el("span","provider-logo");
+  if(!marks[p.name]){box.classList.add("fallback-logo");box.textContent=p.name[0];return box;}
   const img=el("img");img.src="assets/"+marks[p.name]+".svg";img.alt="";img.width=24;img.height=24;
   box.append(img);return box;
 }
@@ -68,7 +71,7 @@ function detail(p){
   n.replaceChildren(logo(p),el("div","kicker",types[p.type]),el("h2","",p.name),el("p","",p.summary),
     el("strong","","Условия доступа"),el("p","",p.limit),el("strong","","Ограничения"),
     el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
-    el("p","source-date","Сверено 19.12.2026 · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
+    el("p","source-date",p.reviewed?"Сверено "+p.reviewed+" · "+p.evidence:"Источник сообщества · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
   const form=el("form","quota-form");
   form.append(el("strong","","Мой расчёт квоты"),el("p","source-date","Введите собственный дневной лимит запросов."));
   const inputs={};
@@ -103,11 +106,12 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
-  const list=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
+  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
     [p.name,p.example,p.focus,...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
   $("#count").textContent="Найдено "+list.length;
-  $("#cards").replaceChildren(...list.map(p=>entry(p)));
+  $("#cards").replaceChildren(...list.slice(0,visibleLimit).map(p=>entry(p)));
+  $("#more").hidden=list.length<=visibleLimit;
   $("#empty").hidden=!!list.length;
   $("#saved-count").textContent=saved.size;$("#compare-count").textContent=compared.size;
   const favorites=providers.filter(p=>saved.has(p.name));
@@ -126,14 +130,14 @@ for(const tag of ["Текст","Изображения","Аудио","Эмбед
   input.addEventListener("change",()=>{if(input.checked)selectedTags.add(tag);else selectedTags.delete(tag);render();});
   label.append(input,el("span","",tag));$("#tag-filters").append(label);
 }
-$("#search").addEventListener("input",render);
-for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",render);
+$("#search").addEventListener("input",()=>{visibleLimit=24;render();});
+for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",()=>{visibleLimit=24;render();});
 $("#reset").addEventListener("click",()=>{
   $("#search").value="";$("#region").value="china";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
 });
 $("#close-detail").addEventListener("click",()=>$("#detail").close());
-$("#source-list").replaceChildren(...providers.map(p=>{
+$("#source-list").replaceChildren(...providers.filter(p=>p.region!=="community").map(p=>{
   const n=el("article","source-row");n.append(el("strong","",p.name),el("span","",p.evidence),el("span","source-date",p.reviewed),external("Источник ↗",p.docs));return n;
 }));
 $("#export").addEventListener("click",()=>{
@@ -172,3 +176,10 @@ function updateWebSearch(){
 $("#search").addEventListener("input",updateWebSearch);
 $("#reset").addEventListener("click",updateWebSearch);
 updateWebSearch();
+
+
+$("#more").addEventListener("click",()=>{visibleLimit+=24;render();});
+const communityInfo=$("#community-info");
+communityInfo.append(el("strong","","Каталоги сообщества"),
+  el("p","","Обновлено "+new Date(communityCatalog.updatedAt).toLocaleString("ru-RU")+". Записи не подтверждают бесплатность или работоспособность."));
+for(const source of communityCatalog.sources)communityInfo.append(external(source.name+" ↗",source.url));

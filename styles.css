@@ -24,3 +24,5 @@ dialog{width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;backgrou
 
 .web-search{border-top:1px solid var(--line);padding-top:13px;font-size:13px;display:grid;gap:5px}.web-search p{color:var(--muted)}.web-search a{font-weight:650}
 @media(max-width:680px){.web-search{grid-column:1/-1}}
+
+.fallback-logo{background:var(--pale);color:var(--blue);font-weight:750;font-size:18px}#more{display:block;margin:16px auto}#community-info{margin-top:20px;display:grid;gap:8px}
