@@ -6,7 +6,7 @@ const [data,workspace,app,html,css]=await Promise.all(["providers.js","workspace
 const providers=vm.runInNewContext(data+";providers");
 assert.equal(new Set(providers.map(p=>p.name)).size,providers.length);
 for(const p of providers){
-  assert.ok(["free","trial"].includes(p.type));
+  assert.ok(["free","trial","unknown"].includes(p.type));
   assert.equal(new URL(p.docs).protocol,"https:");
   assert.equal(new URL(p.start).protocol,"https:");
   for(const field of ["limit","caution","evidence","reviewed"])assert.ok(p[field]);
@@ -24,12 +24,12 @@ class Node{
   showModal(){}close(){}click(){this.fire("click");}
 }
 const nodes=new Map(),get=s=>{if(!nodes.has(s))nodes.set(s,new Node());return nodes.get(s);};
-get("#access").value="free";get("#sort").value="default";
+get("#region").value="china";get("#access").value="all";get("#sort").value="default";
 const storage=new Map();
 const document={querySelector:get,querySelectorAll:()=>[],createElement:()=>new Node()};
 const context={document,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},location:{hash:"#catalog"},window:{addEventListener(){},radarTheme:{get:()=>"system",set(){}}},Intl};
 vm.runInNewContext(data,context);vm.runInNewContext(workspace,context);vm.runInNewContext(app,context);
-assert.equal(get("#cards").children.length,providers.filter(p=>p.type==="free").length);
+assert.equal(get("#cards").children.length,providers.filter(p=>p.region==="china").length);
 get("#access").value="trial";get("#access").fire("change");
 assert.equal(get("#cards").children.length,1);
 get("#access").value="free";get("#access").fire("change");

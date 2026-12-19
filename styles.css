@@ -21,3 +21,6 @@ dialog{width:min(520px,calc(100% - 28px));max-height:90vh;overflow:auto;backgrou
 :root[data-theme=dark] .entry{box-shadow:none}
 :root[data-theme=dark] .mark{background:#3156c9}
 @media(max-width:680px){.header-tools{order:1}.mast nav{order:2}.theme-picker{font-size:0}.theme-picker select{font-size:12px}}
+
+.web-search{border-top:1px solid var(--line);padding-top:13px;font-size:13px;display:grid;gap:5px}.web-search p{color:var(--muted)}.web-search a{font-weight:650}
+@media(max-width:680px){.web-search{grid-column:1/-1}}

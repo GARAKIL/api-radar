@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const types={free:"Бесплатный уровень",trial:"Пробный доступ"};
+const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён"};
 const pages={catalog:"Каталог",saved:"Избранное",compare:"Сравнение",method:"Источники"};
 let saved=new Set(),compared=new Set(),notes={},plans={},selectedTags=new Set(),pending=null;
 const names=providers.map(p=>p.name);
@@ -32,7 +32,7 @@ function external(text,url){
   const a=el("a","",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
 function changed(){persist();render();}
-const marks={"Google Gemini":"gemini","Groq":"groq","OpenRouter":"openrouter","Cloudflare Workers AI":"cloudflare","SambaNova":"sambanova","Cohere":"cohere"};
+const marks={"SiliconFlow 硅基流动":"siliconflow","ModelScope 魔搭":"modelscope","Tencent TokenHub 腾讯云":"tencent","A6API":"a6api","Google Gemini":"gemini","Groq":"groq","OpenRouter":"openrouter","Cloudflare Workers AI":"cloudflare","SambaNova":"sambanova","Cohere":"cohere"};
 function logo(p){
   const box=el("span","provider-logo");
   const img=el("img");img.src="assets/"+marks[p.name]+".svg";img.alt="";img.width=24;img.height=24;
@@ -66,7 +66,7 @@ function entry(p,withNote=false){
 function detail(p){
   const n=$("#detail-content");
   n.replaceChildren(logo(p),el("div","kicker",types[p.type]),el("h2","",p.name),el("p","",p.summary),
-    el("strong","","Опубликованный лимит"),el("p","",p.limit),el("strong","","Ограничения"),
+    el("strong","","Условия доступа"),el("p","",p.limit),el("strong","","Ограничения"),
     el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
     el("p","source-date","Сверено 19.12.2026 · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
   const form=el("form","quota-form");
@@ -102,7 +102,8 @@ function comparison(){
 }
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
-  const list=providers.filter(p=>(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
+  const region=$("#region").value;
+  const list=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
     [p.name,p.example,p.focus,...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
   $("#count").textContent="Найдено "+list.length;
@@ -126,9 +127,9 @@ for(const tag of ["Текст","Изображения","Аудио","Эмбед
   label.append(input,el("span","",tag));$("#tag-filters").append(label);
 }
 $("#search").addEventListener("input",render);
-for(const id of ["#access","#sort"])$(id).addEventListener("change",render);
+for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",render);
 $("#reset").addEventListener("click",()=>{
-  $("#search").value="";$("#access").value="free";$("#sort").value="default";selectedTags.clear();
+  $("#search").value="";$("#region").value="china";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
 });
 $("#close-detail").addEventListener("click",()=>$("#detail").close());
@@ -161,3 +162,13 @@ navigate();render();
 const themeSelect=$("#theme-select");
 themeSelect.value=window.radarTheme.get();
 themeSelect.addEventListener("change",()=>window.radarTheme.set(themeSelect.value));
+
+
+function updateWebSearch(){
+  const query=$("#search").value.trim();
+  const terms=(query?query+" ":"")+"大模型 API 免费 额度";
+  $("#web-search").href="https://www.bing.com/search?q="+encodeURIComponent(terms);
+}
+$("#search").addEventListener("input",updateWebSearch);
+$("#reset").addEventListener("click",updateWebSearch);
+updateWebSearch();
