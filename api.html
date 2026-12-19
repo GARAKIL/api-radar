@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API каталога · API Радар</title><script src="theme.js"></script><link rel="stylesheet" href="styles.css">
+<style>
+.api-doc{max-width:900px;margin:40px auto;padding:0 20px 60px}.api-doc pre{padding:18px;overflow:auto;border:1px solid var(--line,#87949c);border-radius:12px}.api-doc article{margin:24px 0;padding:18px;border:1px solid var(--line,#87949c);border-radius:12px}.api-doc code{overflow-wrap:anywhere}.api-doc a{overflow-wrap:anywhere}.api-doc h1{font-size:clamp(2rem,5vw,3.5rem)}.api-doc button{margin:8px 0}
+</style></head><body>
+<header class="mast"><a class="brand" href="./"><span class="mark">◉</span><span>API Радар<small>Документация API</small></span></a><nav><a href="./">Каталог</a><a href="api/v1/index.json">Описание JSON</a></nav></header>
+<main class="api-doc"><div class="kicker">PUBLIC API / V1</div><h1>API каталога</h1>
+<p>Читайте каталог через обычные ссылки на JSON. Ключ не требуется. Данные обновляются при публикации сайта каждые 6 часов с возможной задержкой.</p>
+<article><h2>GET · Каталог</h2><a href="api/v1/catalog.json">api/v1/catalog.json</a><p>Все записи, источники, даты сверки документации и сведения о моделях.</p></article>
+<article><h2>GET · Запись</h2><p><code>api/v1/providers/{id}.json</code></p><p>Возьмите <code>id</code> из каталога. Идентификатор зависит от имени и адреса записи.</p></article>
+<article><h2>GET · Условия моделей</h2><a href="api/v1/offers.json">api/v1/offers.json</a><p>Документированные предложения с датой и ссылкой на источник.</p></article>
+<p><a href="api/v1/openapi.json">Спецификация OpenAPI</a> · <a href="api/v1/index.json">Метаданные API</a></p>
+<h2>Пример JavaScript</h2><pre><code id="example"></code></pre><button id="copy">Копировать пример</button><p id="copy-status" role="status"></p>
+<div class="notice">Поле generationVerified равно false. Каталог не подтверждает текущую генерацию, доступность аккаунта или стоимость запроса.</div>
+</main>
+<script>
+const example='const response = await fetch('+JSON.stringify(new URL("api/v1/catalog.json",location.href).href)+');\nif (!response.ok) throw new Error("HTTP " + response.status);\nconst { providers } = await response.json();\nconsole.log(providers.filter(p => p.type === "free"));';
+document.querySelector("#example").textContent=example;
+document.querySelector("#copy").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(example);document.querySelector("#copy-status").textContent="Скопировано.";}
+  catch{document.querySelector("#copy-status").textContent="Выделите пример и скопируйте вручную.";}
+});
+</script></body></html>

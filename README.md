@@ -37,3 +37,15 @@ npm run build
 Логотипы сопоставляются по имени или домену. Если изображения нет, карточка показывает буквенный знак. Источники и сведения о лицензиях перечислены в assets/brands/README.txt. Права на товарные знаки сохраняются за владельцами.
 
 В offers.js хранятся датированные сведения из официальных документов SiliconFlow, Groq, OpenRouter, ModelScope и Tencent. Карточки показывают ссылку на источник и перечень моделей, где он документирован. Дата относится к чтению документации. Генерация и текущая доступность моделей не проверяются. Условия могут меняться, поэтому перед использованием проверьте тариф в кабинете провайдера.
+
+## Публичный API каталога
+
+Документация доступна на https://garakil.github.io/api-radar/api.html
+
+- GET https://garakil.github.io/api-radar/api/v1/index.json
+- GET https://garakil.github.io/api-radar/api/v1/catalog.json
+- GET https://garakil.github.io/api-radar/api/v1/providers/{id}.json
+- GET https://garakil.github.io/api-radar/api/v1/offers.json
+- GET https://garakil.github.io/api-radar/api/v1/openapi.json
+
+Это статические JSON-ресурсы GitHub Pages. Фильтрацию выполняет клиент. Данные обновляются при публикации, ключ не нужен. Проверка генерации не выполняется. ID зависит от имени и адреса записи и может измениться при их изменении.
