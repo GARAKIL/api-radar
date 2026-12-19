@@ -30,6 +30,8 @@ jobs:
 
       - name: Refresh official documentation notices
         run: node scripts/sync-news.mjs
+      - name: Refresh official offer feeds
+        run: node scripts/sync-offer-feeds.mjs
 
       - run: npm run check
       - run: npm run check:release

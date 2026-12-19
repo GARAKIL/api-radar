@@ -37,3 +37,22 @@ function renderCatalogChanges(){
  }
 }
 renderCatalogChanges();
+
+if(typeof offerFeedData!=="undefined"){
+  const list=byId("offer-feed-list"),sources=byId("offer-feed-sources");
+  for(const item of offerFeedData.entries){
+    const row=document.createElement("article"),link=document.createElement("a"),meta=document.createElement("p");
+    row.className="history-entry";link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";
+    link.textContent=item.title;meta.className="source-date";
+    meta.textContent=item.source+" · "+new Date(item.date).toLocaleDateString("ru-RU");
+    row.append(link,meta);list.append(row);
+  }
+  if(!offerFeedData.entries.length){
+    const empty=document.createElement("p");empty.textContent="В последних публикациях подходящих анонсов не найдено.";list.append(empty);
+  }
+  for(const source of offerFeedData.sources){
+    const row=document.createElement("div"),link=document.createElement("a");
+    row.className="source-status";link.href=source.url;link.textContent=source.source+" · RSS";
+    row.append(link,document.createTextNode(source.state==="current"?"Прочитано "+new Date(source.checkedAt).toLocaleString("ru-RU"):"Источник временно недоступен"));sources.append(row);
+  }
+}

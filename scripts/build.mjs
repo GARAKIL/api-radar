@@ -2,6 +2,7 @@ import {mkdir,copyFile,rm,readFile,writeFile,readdir} from "node:fs/promises";
 import {writeCatalog} from "./catalog-api.mjs";
 import {createHash} from "node:crypto";
 const files=["index.html","api.html","models.html","models.js","quotas.html","quotas.js","news.html","news.js","news-data.js","styles.css","ui.css","shell.js","theme.js","providers.js","brand-assets.js","offers.js","community.js","catalog-snapshot.json","workspace.js","merge-catalog.js","search.js","app.js",
+  "offers-feed.js",
   "assets/LICENSE-paco-free-llm.txt","assets/LICENSE-babu-free-llm.txt",
   "assets/fonts/public-sans.woff2","assets/fonts/OFL-public-sans.txt",
   "assets/LICENSE-ai-welfare-hub.txt","assets/LICENSE-free-newapi.txt","assets/LICENSE-awesome-free-llm-api.txt","assets/LICENSE-free-models.txt","assets/LICENSE-awesome-free-ai-providers.txt","assets/LICENSE-manifest.txt","assets/LICENSE-freellm-catalog.txt","assets/LICENSE-awesome-free-ai.txt",

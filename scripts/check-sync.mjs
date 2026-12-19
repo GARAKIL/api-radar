@@ -1,8 +1,13 @@
 import assert from "node:assert/strict";
 import {mergeSources,sourceResult,catalogChanges} from "./catalog-state.mjs";
 import {parseManifest,parseFreeLLMCatalog,parseProviderReference} from "./sync-catalog.mjs";
+import {parseOfferFeed} from "./sync-offer-feeds.mjs";
 
 const source={name:"Example",url:"https://example.org/data.json",page:"https://example.org/"};
+const feed={name:"Example",hosts:["example.org"]};
+const rss="<rss><item><title>AI free credits</title><link>https://example.org/offer</link><pubDate>Mon, 01 Dec 2025 12:00:00 GMT</pubDate></item></rss>";
+assert.equal(parseOfferFeed(rss,feed).length,1);
+assert.equal(parseOfferFeed(rss,{...feed,hosts:["other.example"]}).length,0);
 const tiers=parseProviderReference(JSON.stringify({providers:[
   {name:"Renewable",docs_url:"https://a.example/docs",free_type:"renewing-quota",category:"ongoing"},
   {name:"Trial",docs_url:"https://b.example/docs",free_type:"trial-credit",category:"trial"},
