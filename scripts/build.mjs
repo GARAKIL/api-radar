@@ -1,12 +1,14 @@
 import {mkdir,copyFile,rm,readFile,writeFile,readdir} from "node:fs/promises";
 import {writeCatalog} from "./catalog-api.mjs";
 import {createHash} from "node:crypto";
-const files=["index.html","api.html","models.html","models.js","quotas.html","quotas.js","news.html","news.js","news-data.js","styles.css","theme.js","providers.js","brand-assets.js","offers.js","community.js","catalog-snapshot.json","workspace.js","merge-catalog.js","search.js","app.js",
+const files=["index.html","api.html","models.html","models.js","quotas.html","quotas.js","news.html","news.js","news-data.js","styles.css","ui.css","shell.js","theme.js","providers.js","brand-assets.js","offers.js","community.js","catalog-snapshot.json","workspace.js","merge-catalog.js","search.js","app.js",
+  "assets/fonts/public-sans.woff2","assets/fonts/OFL-public-sans.txt",
   "assets/LICENSE-ai-welfare-hub.txt","assets/LICENSE-free-newapi.txt","assets/LICENSE-awesome-free-llm-api.txt","assets/LICENSE-free-models.txt","assets/LICENSE-awesome-free-ai-providers.txt","assets/LICENSE-manifest.txt","assets/LICENSE-freellm-catalog.txt",
   "assets/siliconflow.svg","assets/modelscope.svg","assets/tencent.svg","assets/a6api.svg","assets/favicon.svg","assets/gemini.svg","assets/groq.svg","assets/openrouter.svg","assets/cloudflare.svg","assets/sambanova.svg","assets/cohere.svg"];
 const root=new URL("../",import.meta.url);
 await rm(new URL("dist/",root),{recursive:true,force:true});
 await mkdir(new URL("dist/assets/brands/",root),{recursive:true});
+await mkdir(new URL("dist/assets/fonts/",root),{recursive:true});
 for(const entry of await readdir(new URL("assets/brands/",root),{withFileTypes:true}))if(entry.isFile())files.push("assets/brands/"+entry.name);
 for(const file of files)await copyFile(new URL(file,root),new URL("dist/"+file,root));
 let html=await readFile(new URL("index.html",root),"utf8");

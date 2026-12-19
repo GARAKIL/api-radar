@@ -53,16 +53,20 @@ function logo(p){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
   id.append(logo(p),el("span","type",p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
-  top.append(id,button(saved.has(p.name)?"★ Сохранено":"☆ Сохранить",()=>{
+  const save=button(saved.has(p.name)?"★":"☆",()=>{
     if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
-  },saved.has(p.name)));
+  },saved.has(p.name));
+  save.classList.add("save-button");
+  save.setAttribute("aria-label",saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное");
+  save.title=saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное";
+  top.append(id,save);
   n.append(top,el("h3","",p.name),el("p","summary",p.summary));
   const facts=el("div","facts");
   facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
   n.append(facts);
   n.append(el("p","source-date",p.reviewed?"Документация: "+p.reviewed:"Условия не сверены"));
   if(p.offer)n.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
-  if(p.reportedTerms)n.append(el("p","model-list","По стороннему каталогу · "+p.reportedTerms.slice(0,180)+(p.reportedTerms.length>180?"…":"")));
+  if(p.reportedTerms&&!p.reviewed)n.append(el("p","model-list","По стороннему каталогу · "+p.reportedTerms.slice(0,180)+(p.reportedTerms.length>180?"…":"")));
   if(p.models?.length)n.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
   const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(!p.tags.length)tags.append(el("span","","Возможности не указаны"));n.append(tags);
   if(withNote){
@@ -75,12 +79,13 @@ function logo(p){
     if(compared.has(p.name))compared.delete(p.name);else if(compared.size<3)compared.add(p.name);changed();
   },compared.has(p.name));
   cmp.disabled=compared.size>=3&&!compared.has(p.name);
-  actions.append(button("Условия и источник →",()=>detail(p)),cmp);n.append(actions);
+  actions.append(button("Подробнее →",()=>detail(p)),cmp);n.append(actions);
   return n;
 }
 function detail(p){
   const n=$("#detail-content");
-  n.replaceChildren(logo(p),el("div","kicker",types[p.type]),el("h2","",p.name),el("p","",p.summary),
+  const heading=el("h2","",p.name);heading.id="detail-title";
+  n.replaceChildren(logo(p),el("div","kicker",types[p.type]),heading,el("p","",p.summary),
     el("strong","","Условия доступа"),el("p","",p.limit),el("strong","","Ограничения"),
     el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
     el("p","source-date",p.reviewed?"Сверено "+p.reviewed+" · "+p.evidence:"Источник сообщества · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
@@ -126,7 +131,10 @@ function comparison(){
 }
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
+  document.querySelectorAll("[data-access]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.access===access)));
   const region=$("#region").value;
+  const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
+  $("#filter-active").textContent=activeFilters?String(activeFilters):"";
   const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t))))
     .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
   if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
@@ -156,6 +164,9 @@ for(const tag of ["Текст","Изображения","Аудио","Эмбед
 }
 $("#search").addEventListener("input",()=>{visibleLimit=pageSize;render();});
 for(const id of ["#region","#access","#sort"])$(id).addEventListener("change",()=>{visibleLimit=pageSize;render();});
+document.querySelectorAll("[data-access]").forEach(b=>b.addEventListener("click",()=>{
+  $("#access").value=b.dataset.access;visibleLimit=pageSize;render();
+}));
 $("#reset").addEventListener("click",()=>{
   $("#search").value="";$("#region").value="all";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
@@ -187,10 +198,6 @@ $("#restore-cancel").addEventListener("click",()=>{$("#restore").close();pending
 window.addEventListener("hashchange",navigate);
 navigate();render();
 
-const themeSelect=$("#theme-select");
-themeSelect.value=window.radarTheme.get();
-themeSelect.addEventListener("change",()=>window.radarTheme.set(themeSelect.value));
-
 
 function updateWebSearch(){
   const query=$("#search").value.trim();
@@ -220,7 +227,9 @@ if(communityCatalog.discovery){
 }
 
 
-$("#catalog-total").textContent=providers.length+" площадок в каталоге · дубли доменов объединены";
+$("#stat-total").textContent=providers.length;
+$("#stat-free").textContent=providers.filter(p=>p.type==="free").length;
+$("#stat-sources").textContent=communityCatalog.sources.length;
 
 $("#snapshot-date").textContent=new Date(communityCatalog.updatedAt).toLocaleString("ru-RU",{dateStyle:"medium",timeStyle:"short",timeZone:"UTC"})+" UTC";
 
