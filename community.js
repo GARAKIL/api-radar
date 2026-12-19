@@ -1,6 +1,6 @@
 // Generated from MIT-licensed public catalogs. See assets/LICENSE-*.txt.
 const communityCatalog = {
-  "updatedAt": "2026-12-19T17:19:20.982Z",
+  "updatedAt": "2026-12-19T17:26:07.301Z",
   "sources": [
     {
       "name": "AI Welfare Hub",
@@ -9,6 +9,14 @@ const communityCatalog = {
     {
       "name": "Free NewAPI",
       "url": "https://github.com/kirito8/free-newapi"
+    },
+    {
+      "name": "Awesome Free LLM API",
+      "url": "https://github.com/peter123023/awesome-free-llm-api"
+    },
+    {
+      "name": "Free Models",
+      "url": "https://github.com/justjavac/free-models"
     }
   ],
   "sites": [
@@ -16,7 +24,9 @@ const communityCatalog = {
       "name": "AgentRouter",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "agentrouter.org",
@@ -26,7 +36,24 @@ const communityCatalog = {
       "start": "https://agentrouter.org/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "AI Coding 公益站 · 注册即送额度，签到每日续命 公益站 免费额度 Claude Code Codex Anthropic 兼容 \"openai\", \"anthropic\", \"deepseek\", \"zhipu\", \"google\", \"qwen\"",
+      "models": [
+        "openai/gpt-4o",
+        "openai/gpt-4o-mini",
+        "anthropic/claude-sonnet-4",
+        "anthropic/claude-opus-4",
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "zhipu/glm-4-plus",
+        "qwen/qwen-max",
+        "google/gemini-2.5-flash",
+        "google/gemini-2.5-pro",
+        "anthropic/claude-opus-4.8",
+        "anthropic/claude-opus-5",
+        "openai/gpt-5.6-sol"
+      ],
+      "modelsSource": "Free Models"
     },
     {
       "name": "Matrix",
@@ -42,7 +69,8 @@ const communityCatalog = {
       "start": "https://matrix.mzsjai.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "统一 API 网关 + 开源应用商店 · 邀请注册送 600 积分，实名再送 2000 积分制 免费额度 OpenAI 兼容 开源应用商店 Cursor"
     },
     {
       "name": "肖恩Ai",
@@ -58,7 +86,8 @@ const communityCatalog = {
       "start": "https://free.supxh.xin/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "公益站 · 注册送 5000 点，签到 1000~3000 点/日（社区反馈存活率低） 公益站 免费额度 自研面板"
     },
     {
       "name": "SeekAI",
@@ -74,7 +103,8 @@ const communityCatalog = {
       "start": "https://seekai.cc/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "中转站 · Cloudflare 防护较严，需浏览器注册 中转站 免费额度"
     },
     {
       "name": "NOFX",
@@ -90,13 +120,16 @@ const communityCatalog = {
       "start": "https://nofx.one/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "任务型积分站 · 注册送 20 积分，签到 5/日，做 AI APP 体验任务领积分 积分制 任务奖励 Codex OpenAI 兼容"
     },
     {
       "name": "维云",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "vsllm.com",
@@ -106,13 +139,16 @@ const communityCatalog = {
       "start": "https://vsllm.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "维云模型开放平台 · GitHub/OIDC 登录，67+ 模型，签到暂未开放 公益站 免费额度 Claude Code 多模型"
     },
     {
       "name": "DoCode",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "docode.cc",
@@ -122,13 +158,16 @@ const communityCatalog = {
       "start": "https://docode.cc/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "公益站 · 注册到账 $300、邀请 $60（本页邀请码另有 $250 活动加赠） 公益站 免费额度 按次计费 Gemini Claude Code"
     },
     {
       "name": "TrueSOTA",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "true-sota.com",
@@ -138,13 +177,16 @@ const communityCatalog = {
       "start": "https://true-sota.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "AI API 网关 · 免费额度靠邀请：每邀请 1 人得 $20，每周上限 10 人 中转站 API 网关 邀请奖励 GPT"
     },
     {
       "name": "幻城网安",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.hcnsec.cn",
@@ -154,13 +196,16 @@ const communityCatalog = {
       "start": "https://api.hcnsec.cn/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "新疆幻城网安科技公益大模型安全网关 · 注册开放，每日签到，余额可兑 SVIP 公益站 免费额度 签到 多模型"
     },
     {
       "name": "Vyce AI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "vyceai.com",
@@ -170,13 +215,16 @@ const communityCatalog = {
       "start": "https://vyceai.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "AI API 代理 · 邀请注册双方各得 $10，Claude/GPT/Gemini/Grok 旗舰齐全 中转站 邀请奖励 Claude Code GPT Gemini Grok 多模型"
     },
     {
       "name": "ChatAnywhere",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "chatanywhere.tech",
@@ -186,13 +234,16 @@ const communityCatalog = {
       "start": "https://chatanywhere.tech/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "公益 API 中转站 · GitHub 用户个人免费额度，兼容 OpenAI 与 Anthropic 协议 公益站 免费额度 OpenAI 兼容 Anthropic 兼容 GitHub 登录"
     },
     {
       "name": "Long的AI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "aaawinn.xyz",
@@ -202,13 +253,16 @@ const communityCatalog = {
       "start": "https://aaawinn.xyz/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "New API 中转站 · 白嫖分组免额度调主流模型，支持邀请与公共池 New API 公益站 免费额度 白嫖分组 DeepSeek Gemini OpenAI 兼容 Anthropic 兼容"
     },
     {
       "name": "LiveLove AI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "livelove.dev",
@@ -218,13 +272,16 @@ const communityCatalog = {
       "start": "https://livelove.dev/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "Antigravity / Claude 系分组公益站 · 分组倍率低至 0.05，注册送 $1 公益站 注册送额度 Claude Antigravity Kiro 超低倍率"
     },
     {
       "name": "Tokeness",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "tokeness.ai",
@@ -234,13 +291,16 @@ const communityCatalog = {
       "start": "https://tokeness.ai/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "老牌中转新域迁移 · tokeness/free 分组有免费模型，每日签到 +$0.5 中转站 免费分组 每日签到 生图 视频生成 OpenAI 兼容"
     },
     {
       "name": "星见雅 API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "new.xinjianya.top",
@@ -250,7 +310,8 @@ const communityCatalog = {
       "start": "https://new.xinjianya.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "银狮计价公益站 · 注册送 200 银狮（约 $20），签到随机爆送 公益站 免费额度 每日签到 注册送额度"
     },
     {
       "name": "白嫖福利站",
@@ -266,13 +327,16 @@ const communityCatalog = {
       "start": "https://ai.baipiao.co/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注 公益站 每日签到 兑换码 DeepSeek MiniMax GLM Grok Step"
     },
     {
       "name": "DeadlySignal API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "myapi.creitingameplays.com",
@@ -282,13 +346,16 @@ const communityCatalog = {
       "start": "https://myapi.creitingameplays.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "每日签到补额度的公益 API 站 · New API 系面板 公益站 每日签到 免费额度"
     },
     {
       "name": "Future Hub",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.futureppo.top",
@@ -298,13 +365,16 @@ const communityCatalog = {
       "start": "https://api.futureppo.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "签到日发约 $20 的开源旗舰限免站 · GitHub / 教育邮箱 / LinuxDO 一键进门 公益站 开源模型 限免模型 每日签到 生图 教育邮箱"
     },
     {
       "name": "Liminality",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "beizhi.dedyn.io",
@@ -314,13 +384,16 @@ const communityCatalog = {
       "start": "https://beizhi.dedyn.io/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "橘子积分签到站 · 单次签到最高 100 橘子，面板型网关 公益站 每日签到 积分制"
     },
     {
       "name": "初叶 Furry API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "ai.chuyel.top",
@@ -330,13 +403,16 @@ const communityCatalog = {
       "start": "https://ai.chuyel.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "按「次」计费的公益站 · 每日签到发代币，约可换 50–200 次调用 公益站 按次计费 每日签到 生图"
     },
     {
       "name": "KiosAPI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "kiosapi.com",
@@ -346,13 +422,16 @@ const communityCatalog = {
       "start": "https://kiosapi.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "Free 分组倍率 0 直调 34+ 模型 · Telegram 机器人验证制 中转站 免费分组 无签到 国产模型 Kimi GLM Qwen"
     },
     {
       "name": "君の公益",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "muyuan.do",
@@ -362,13 +441,16 @@ const communityCatalog = {
       "start": "https://muyuan.do/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "LinuxDo 个人公益网关 · 只认 Codex CLI / Claude Code CLI，签到看资源 公益站 每日签到 Codex CLI Claude Code CLI LinuxDO LDC 充值"
     },
     {
       "name": "S3AI API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "ai.furry.vg",
@@ -378,13 +460,16 @@ const communityCatalog = {
       "start": "https://ai.furry.vg/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "NIM 分组倍率 0 免费不限速 · free 分组 0.001 近乎白送 公益站 免费分组 NIM 免费模型 NVIDIA NIM"
     },
     {
       "name": "免费 ChatGPT API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "free.v36.cm",
@@ -394,13 +479,16 @@ const communityCatalog = {
       "start": "https://free.v36.cm/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "free.v36.cm 公益站 · GitHub 开源项目同源，面板 FREE GPT API 公益站 开源项目 免费额度 API 站点"
     },
     {
       "name": "bmapi 公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "bmapi.020212.xyz",
@@ -410,13 +498,16 @@ const communityCatalog = {
       "start": "https://bmapi.020212.xyz/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "会员号池公益站 · Claude Max / ChatGPT Pro / Gemini 号池，签到日送 100 积分 公益站 号池 Claude Max ChatGPT Pro Gemini 每日签到"
     },
     {
       "name": "Grox",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "www.mcgrox.top",
@@ -426,13 +517,16 @@ const communityCatalog = {
       "start": "https://www.mcgrox.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "TG 群绑定发 $100 日卡 · OpenAI 兼容公益站 公益站 Telegram 注册送额度 日卡"
     },
     {
       "name": "启源星",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "chuan.sylu.cc",
@@ -442,13 +536,16 @@ const communityCatalog = {
       "start": "https://chuan.sylu.cc/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "签到最高送 $50 · 每日 1 万美元共享额度池，用完即止 公益站 每日签到 共享额度池 Liminality 系"
     },
     {
       "name": "黑与白公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "ai.hybgzs.com",
@@ -458,7 +555,8 @@ const communityCatalog = {
       "start": "https://ai.hybgzs.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "福利站大转盘 + 盲盒 + 农场攒额度 · 主站 API 网关 公益站 兑换码 签到玩法 RPM 提升"
     },
     {
       "name": "小欢公益站",
@@ -474,13 +572,16 @@ const communityCatalog = {
       "start": "https://free-llm.cups.moe/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "博主个人后院免费大模型 API · 登录即送 200 次，评论区留言补量 公益站 免费额度 LinuxDO GitHub"
     },
     {
       "name": "Lunora API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "www.uselunora.com",
@@ -490,13 +591,16 @@ const communityCatalog = {
       "start": "https://www.uselunora.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额 中转站 订阅制 每日签到 QQ 群"
     },
     {
       "name": "橘子API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.juziai.cc",
@@ -506,13 +610,16 @@ const communityCatalog = {
       "start": "https://api.juziai.cc/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 $50 + 每日签到的公益聚合站 公益站 注册送额度 每日签到 聚合"
     },
     {
       "name": "薄荷公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "x666.me",
@@ -522,13 +629,16 @@ const communityCatalog = {
       "start": "https://x666.me/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "LinuxDo 授权注册送 25 点 · 转盘签到续额度，附 Gemini Antigravity 渠道 公益站 LinuxDO 每日签到 转盘抽奖 Gemini Antigravity"
     },
     {
       "name": "88888 AI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "88888.qzz.io",
@@ -538,13 +648,16 @@ const communityCatalog = {
       "start": "https://88888.qzz.io/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 $100 支持临时邮箱 · 按次计费近免费，国产模型一条龙 公益站 注册送额度 按次计费 DeepSeek GLM Kimi MiniMax Qwen Step"
     },
     {
       "name": "ShareLLM",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "sharellm.net",
@@ -554,13 +667,16 @@ const communityCatalog = {
       "start": "https://sharellm.net/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 120/5小时 + 600/周双档额度 · 双域名公益站 公益站 注册送额度 周期重置 OpenAI 兼容"
     },
     {
       "name": "Ultra Router",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "ultrarouter.org",
@@ -570,13 +686,16 @@ const communityCatalog = {
       "start": "https://ultrarouter.org/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "艺の公益站 · 每日签到送 $28 额度 公益站 每日签到 注册送额度"
     },
     {
       "name": "熊猫API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api520.pro",
@@ -586,13 +705,16 @@ const communityCatalog = {
       "start": "https://api520.pro/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 200 额度（活动口径）的公益 API 站 公益站 注册送额度 邀请奖励"
     },
     {
       "name": "DGB 公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "freeapi.dgbmc.top",
@@ -602,13 +724,16 @@ const communityCatalog = {
       "start": "https://freeapi.dgbmc.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册随机送 $1–$50 · 支持临时邮箱，签到续额度 公益站 注册送额度 每日签到 随机额度"
     },
     {
       "name": "V-API 公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "v-api.de5.net",
@@ -618,13 +743,16 @@ const communityCatalog = {
       "start": "https://v-api.de5.net/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "每日随机签到额度 + LDC 积分兑换的公益站 公益站 每日签到 LDC 兑换 LinuxDO"
     },
     {
       "name": "聚合 API（aiyiwei）",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "aiyiwei.vip",
@@ -634,13 +762,16 @@ const communityCatalog = {
       "start": "https://aiyiwei.vip/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转 公益站 每日签到 超低倍率 聚合"
     },
     {
       "name": "api456 公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api456.me",
@@ -650,13 +781,16 @@ const communityCatalog = {
       "start": "https://api456.me/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "「硬币」计量的公益中转 · 注册送 20 硬币，签到日续 公益站 积分制 每日签到 模型杂 每日签到获取免费额度 Claude / GPT / Glm / Deepseek / Gemini / qwen 等42个模型 注册无限制"
     },
     {
       "name": "露娜",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "freeapi.site",
@@ -666,13 +800,16 @@ const communityCatalog = {
       "start": "https://freeapi.site/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "签到日随机 1–999 额度的聚合网关 · 邮箱白名单制 公益站 每日签到 随机额度 聚合"
     },
     {
       "name": "词元枢阁 Token Nexus",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.aisz.mom",
@@ -682,13 +819,16 @@ const communityCatalog = {
       "start": "https://api.aisz.mom/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "GPT / Gemini / Grok chat 模型长期免费 · 综合倍率 0.1 公益站 免费模型 超低倍率 GPT Gemini Grok"
     },
     {
       "name": "cheap",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.cheapcodex.online",
@@ -698,13 +838,16 @@ const communityCatalog = {
       "start": "https://api.cheapcodex.online/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 $20 + 签到再领 $20 的轻量公益线路 公益站 注册送额度 每日签到 Codex"
     },
     {
       "name": "HLOOL API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.hlool.top",
@@ -714,13 +857,16 @@ const communityCatalog = {
       "start": "https://api.hlool.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组公益站 公益站 LinuxDO LDC 兑换 Codex Claude"
     },
     {
       "name": "Huainova",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "ai.huaibao.top",
@@ -730,13 +876,16 @@ const communityCatalog = {
       "start": "https://ai.huaibao.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖的公益站 公益站 注册送额度 每日签到 游戏化 抽奖"
     },
     {
       "name": "Moyuu AI 公益站",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "moyuu.cc",
@@ -746,7 +895,8 @@ const communityCatalog = {
       "start": "https://moyuu.cc/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新 公益站 免费额度"
     },
     {
       "name": "GGBOOM 公益站",
@@ -762,13 +912,16 @@ const communityCatalog = {
       "start": "https://ai.qaq.al/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额 公益站 Codex GPT-5 PoW 签到 邮箱注册"
     },
     {
       "name": "NovAI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "aiapi-pro.com",
@@ -778,13 +931,16 @@ const communityCatalog = {
       "start": "https://aiapi-pro.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "国产模型聚合网关：109 个模型一个兼容端点；5 个免费模型转发智谱 Flash 额度 聚合网关 免费额度 国产模型 USDT 注册送 $2（无需信用卡） 119个模型（DeepSeek/&#8203;Qwen/&#8203;GLM/&#8203;Kimi/&#8203;Seedance/&#8203;MiniMax/&#8203;混元/&#8203;CogVideo） 5 个永久免费模型（从未充值的账号：免费模型每天 10 次、每分钟 5 次）"
     },
     {
       "name": "Impact Relay",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "impact-relay.com",
@@ -794,13 +950,16 @@ const communityCatalog = {
       "start": "https://impact-relay.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型 聚合网关 免费模型 无签到 OpenAI 兼容 Anthropic 兼容 7 个免费模型，无签到 GPT / Claude / Gemini / Grok / DeepSeek / Qwen 等40+个模型 注册无限制，付费中转站，仅带 -free 后缀的模型免费"
     },
     {
       "name": "星河AI-key",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "key.x-dun.com",
@@ -810,13 +969,16 @@ const communityCatalog = {
       "start": "https://key.x-dun.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "New API 中转站 · 注册送 ¥1 体验额度，一把钥匙接 8 家品牌 69 个模型 New API 中转站 注册送额度 Claude GPT Gemini DeepSeek OpenAI 兼容"
     },
     {
       "name": "YisamaAPI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.yisama.asia",
@@ -826,13 +988,16 @@ const communityCatalog = {
       "start": "https://api.yisama.asia/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "注册送 $1 站内额度，支持每日签到的按量计费中转 中转站 免费额度 每日签到 OpenAI 兼容 每日全站共享的免费 Token 额度  GPT、Claude、Gemini、DeepSeek、Qwen、Kimi、GLM、MiniMax 等模型 共享额度先到先得，当日用完即止，并非每位用户独享固定日额度，也不是全站所有模型永久免费"
     },
     {
       "name": "北洛API",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "beiluoxi.xyz",
@@ -842,13 +1007,16 @@ const communityCatalog = {
       "start": "https://beiluoxi.xyz/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "提供多模型 API 接入，注册用户可每日签到领取站内额度 每日签到 聚合网关 国产模型"
     },
     {
       "name": "OpenCSG",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "opencsg.com",
@@ -858,13 +1026,16 @@ const communityCatalog = {
       "start": "https://opencsg.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "大模型开源社区与企业 AI 平台 · 注册实名送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅 OpenAI 兼容 实名送券 DeepSeek 开源社区"
     },
     {
       "name": "LinkAGI",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "api.linktoagi.com",
@@ -874,7 +1045,8 @@ const communityCatalog = {
       "start": "https://api.linktoagi.com/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "按量付费 API 中转站 · 进群留言领 5 元体验额度 免费体验额度 按量付费 Codex OpenAI 兼容"
     },
     {
       "name": "Key智API",
@@ -890,13 +1062,16 @@ const communityCatalog = {
       "start": "https://aitokey.top/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "多模型 API 中转服务 · 新用户注册进群可申请 1 亿 DeepSeek V4.1 Flash Token 中转站 活动赠额 DeepSeek OpenAI 兼容"
     },
     {
       "name": "Redapi",
       "region": "community",
       "type": "community",
-      "tags": [],
+      "tags": [
+        "Текст"
+      ],
       "focus": "Каталог сообщества",
       "limit": "Условия требуют подтверждения",
       "example": "redapi.vip",
@@ -906,7 +1081,8 @@ const communityCatalog = {
       "start": "https://redapi.vip/",
       "evidence": "AI Welfare Hub",
       "reviewed": null,
-      "source": "AI Welfare Hub"
+      "source": "AI Welfare Hub",
+      "searchTerms": "统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额，Anthropic + OpenAI 双协议 中转站 注册送额度 Anthropic 兼容 OpenAI 兼容 Claude GPT Gemini"
     },
     {
       "name": "快跑API",
@@ -922,7 +1098,8 @@ const communityCatalog = {
       "start": "https://kuaipao.ai/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": " Claude / GPT / Glm / Deepseek 等130+个模型 注册无限制"
     },
     {
       "name": "COCO API",
@@ -938,7 +1115,8 @@ const communityCatalog = {
       "start": "https://api.cocoapi.top/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "注册送 ¥0.5，每日签到获取免费额度 370 个模型，Claude 全系 / GPT / Gemini / DeepSeek·Qwen·GLM 等国模 / Grok / Kimi，另有图像、视频、语音 注册无限制"
     },
     {
       "name": "Any Router",
@@ -954,7 +1132,25 @@ const communityCatalog = {
       "start": "https://anyrouter.top/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "完全免费，新用户注册赠 $100，签到送 $25 18个模型（主要为Claude） Linux Do信任等级需≥2方可注册 \"openai\", \"anthropic\", \"google\", \"qwen\", \"deepseek\", \"xai\", \"meta\", \"mistral\"",
+      "models": [
+        "openai/gpt-4o",
+        "openai/gpt-4o-mini",
+        "openai/gpt-4.1",
+        "anthropic/claude-sonnet-4",
+        "anthropic/claude-opus-4",
+        "anthropic/claude-3.5-haiku",
+        "google/gemini-2.5-flash",
+        "google/gemini-2.5-pro",
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "qwen/qwen-max",
+        "xai/grok-2",
+        "meta/llama-3.1-70b",
+        "mistral/mistral-large"
+      ],
+      "modelsSource": "Free Models"
     },
     {
       "name": "CM-API-公益站",
@@ -970,7 +1166,8 @@ const communityCatalog = {
       "start": "https://api.chengmo.cc.cd/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 Claude / GPT / Glm / Deepseek 等53个模型 注册无限制"
     },
     {
       "name": "BER分公益站",
@@ -986,7 +1183,8 @@ const communityCatalog = {
       "start": "https://ai.berf1.cn/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 GPT / Deepseek 等5个模型 注册无限制"
     },
     {
       "name": "PM-API",
@@ -1002,7 +1200,8 @@ const communityCatalog = {
       "start": "https://pmcat.top/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "完全免费，无签到 Claude / GPT / Glm / Deepseek 等75个模型 Linux Do信任等级需≥1方可注册"
     },
     {
       "name": "月城公益站",
@@ -1018,7 +1217,8 @@ const communityCatalog = {
       "start": "https://52ccl.net/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 xAI / GPT / Glm / Deepseek 等66个模型 Linux Do信任等级需≥1方可注册"
     },
     {
       "name": "Pomelo",
@@ -1034,7 +1234,8 @@ const communityCatalog = {
       "start": "https://api.67.si/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 xAI / GPT / qwen 等14个模型 Linux Do信任等级需≥1方可注册"
     },
     {
       "name": "hkai",
@@ -1050,7 +1251,8 @@ const communityCatalog = {
       "start": "https://share.hkai25.top/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 deepseek-v4.1-flash 2个模型 Linux Do信任等级需≥1方可注册"
     },
     {
       "name": "Huan API",
@@ -1066,7 +1268,8 @@ const communityCatalog = {
       "start": "https://ai.huan666.de/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 Claude / Glm / Deepseek 4个模型 Linux Do信任等级需≥2方可注册"
     },
     {
       "name": "42 API",
@@ -1082,7 +1285,8 @@ const communityCatalog = {
       "start": "https://api.42x.shop/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "每日签到获取免费额度 xAI / GPT / Glm / Deepseek 等157个模型 Linux Do信任等级需≥2方可注册"
     },
     {
       "name": "BlockRun",
@@ -1098,7 +1302,8 @@ const communityCatalog = {
       "start": "https://blockrun.ai/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "完全免费，无签到 英伟达 等9个免费模型 "
     },
     {
       "name": "TeapotRouter",
@@ -1114,7 +1319,8 @@ const communityCatalog = {
       "start": "https://teapotrouter.com/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "注册一次性送 40,000 站内积分 Claude 全系 / GPT 全系 付费中转站，无每日签到、无长期免费模型"
     },
     {
       "name": "熙数API",
@@ -1130,7 +1336,8 @@ const communityCatalog = {
       "start": "https://www.xishuapi.com/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "注册送￥5，每日签到获取￥1免费额度 GPT / Claude / Grok / DeepSeek / Kimi / GLM / MiniMax 等40+个模型 注册无限制，免费模型 gpt-6-luna、gpt-5.6-terra、gpt-5.6-luna"
     },
     {
       "name": "AI Callbox",
@@ -1146,7 +1353,8 @@ const communityCatalog = {
       "start": "https://aicallbox.top/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "注册送￥5，每日签到获取¥0.5–1免费额度 Claude 全系 / GPT / Gemini / Grok / DeepSeek / GLM / Kimi / Qwen / MiniMax 注册无限制"
     },
     {
       "name": "LightCanvas AI",
@@ -1162,7 +1370,609 @@ const communityCatalog = {
       "start": "https://lightcanvasai.com/",
       "evidence": "Free NewAPI",
       "reviewed": null,
-      "source": "Free NewAPI"
+      "source": "Free NewAPI",
+      "searchTerms": "免费生图 API Z-Image-Turbo 每个已验证邮箱或使用 Google 登录的账号每天 10 张标准图"
+    },
+    {
+      "name": "NVIDIA NIM",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "build.nvidia.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://build.nvidia.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "NVIDIA NIM\n\n- **官网**：https://build.nvidia.com\n- **免费形式**：永久免费层（**不限 token / 无积分额度**，40 RPM 全站共享，无每日上限）\n- **网页说明**：官网称「100+ 模型免费调用」——NVIDIA 托管的推理端点，注册即可用，无需信用卡。⚠️ **机制已变更：旧的「约 1,000 积分」额度制已作废**，官方账号验证弹窗现写明 *\"Unlimited API requests without daily limits\"*，即不再有 token 额度上限，**唯一上限是约 40 RPM / key**（免费档无官方提额通道）\n- **免费模型**：2026-12-10 实测 33 款，与聊天相关的有 `minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`moonshotai/kimi-k3.1-pro`、`google/gemma-3-12b-it` / `gemma-3-4b-it`、`nvidia/nemotron-3-ultra-550b-a55b` / `nemotron-3.5-lightning-30b-a3b` / `nemotron-3-nano-omni-30b-a3b-reasoning`、`poolside/laguna-xs-2.1`、`stepfun-ai/step-5-preview`、`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`mistralai/mistral-large-4-1t-a52b`；其余多为 embed / guard / 安全 / TTS 类。❌ **`deepseek-ai/*`、`kimi-k2.6`、`gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` 均已不在列**\n- **接入**：`https://integrate.api.nvidia.com/v1`（OpenAI 兼容）\n- **注册门槛**：**必须短信验证手机号**（API Key 页会弹「We'll need to verify your phone number」，未验证不发 key），⚠️ 部分国家/地区号段不在支持列表，无法注册；NVIDIA 明确虚拟号与借用 SIM 违反条款、可能封号\n- **状态**：Active — 核实于 2026-12-10（实测 `/v1/models` 仅返回 **33 个模型**，较 11-12 的 84 款**暴减 51 款**）。✅ 仍在：`minimaxai/minimax-m3.1-flash`、`z-ai/glm-5.3-flash`、`stepfun-ai/step-5-preview`、`poolside/laguna-xs-2.1`；❌ 退出：`deepseek-ai/deepseek-v4.1-flash`、`deepseek-coder-6.7b-instruct`、`moonshotai/kimi-k2.6`、`google/gemma-4-31b-it`、`openai/gpt-oss-20b`、`mistralai/mistral-large` / `mistral-large-2-instruct`、`nvidia/nemotron-3-super-120b-a12b`；✅ 新进：`thinkingmachines/inkling-2-mini` / `inkling-2-small`、`perplexity-ai/pplx-decider-v1.3`、`moonshotai/kimi-k3.1-pro`。⚠️ 本期跌幅为历次复核之最，索引里所有 NIM 行都必须重新核对 ID\n\n \"zhipu\", \"minimax\", \"meta\", \"deepseek\"",
+      "models": [
+        "zhipu/glm-4-plus",
+        "minimax/abab6.5",
+        "meta/llama-3.1-70b",
+        "deepseek/deepseek-chat"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "Google AI Studio",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "aistudio.google.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://aistudio.google.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Google AI Studio\n\n- **官网**：https://aistudio.google.com\n- **免费形式**：永久免费层（按天重置）\n- **网页说明**：Google 官方 AI 开发平台，免费层提供 Gemini 系列模型 API 调用\n- **免费模型**：Gemini 2.5 Pro（免费档 **5 RPM / 50 RPD / 1M TPM**，仅够试用、trial-only）、2.5 Flash（15 RPM / 1,500 RPD）、Flash-Lite（30 RPM / 1,500 RPD）、Gemini 3.x Flash（预览，限流更严）；⚠️ **2.5 Pro 仍在免费层**（与旧文档「2026-04-01 移出」相反），只是免费档额度极低；⚠️ 2025-12 起免费配额已被大幅削减，高峰时段实际可用量远低于标称（社区实测 Flash 高峰仅约 20 次/日）\n- **接入**：`https://generativelanguage.googleapis.com/v1beta`（原生 SDK 亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n"
+    },
+    {
+      "name": "Groq",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "console.groq.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://console.groq.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Groq\n\n- **官网**：https://console.groq.com\n- **免费形式**：永久免费层（按天重置，按模型独立计限）\n- **网页说明**：官网主打「极速推理」（LPU 硬件，700+ token/秒），开发者免费层无需绑卡\n- **免费模型**：GPT-OSS 120B / 20B、Qwen3.6-27B、Qwen3.8-27B、Groq Compound、Whisper 等（⚠️ Llama 3.x、Qwen3 32B、Kimi K2 已于 2026 年 6-8 月从免费层下线）\n- **接入**：`https://api.groq.com/openai/v1`\n- **状态**：Active — 核实于 2026-09-02\n\n"
+    },
+    {
+      "name": "Cloudflare Workers AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "developers.cloudflare.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://developers.cloudflare.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Cloudflare Workers AI\n\n- **官网**：https://developers.cloudflare.com/workers-ai\n- **免费形式**：永久免费层（每日 10000 Neurons）\n- **网页说明**：Cloudflare 边缘节点推理，官网称免费额度按日发放\n- **免费模型**：Llama 3.3 70B（蒸馏版）、Mistral Small、Embedding、DeepSeek R1 蒸馏版等\n- **接入**：REST 调用（`wrangler` 绑定亦可）\n- **状态**：Active — 核实于 2026-08-31\n\n \"meta\", \"qwen\"",
+      "models": [
+        "meta/llama-3.1-8b",
+        "qwen/qwen2.5-72b-instruct"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "Hugging Face",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "huggingface.co",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://huggingface.co/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Hugging Face\n\n- **官网**：https://huggingface.co\n- **免费形式**：每月 **$0.10** 免费推理额度（Inference Providers 路由计费，按上游原价零加价），超额后按量付费（免费用户到额度即停、hard stop，需购 credits 才继续）\n- **网页说明**：最大的开源模型库，提供 Inference Providers 路由推理；所有用户每月获 $0.10 免费额度用于试用，超出部分按量计费\n- **免费模型**：10 万+ 社区与官方模型（DeepSeek V4 Flash 等可按路由调用，但消耗的是免费额度，额度耗尽即停）\n- **接入**：`https://router.huggingface.co/hf-inference`（`InferenceClient` / REST，鉴权用 HF User Access Token）\n- **状态**：Active — 核实于 2026-09-14（⚠️ **免费额度已大幅缩水**：2026 年起免费用户仅 $0.10/月推理额度，不再是「永久免费共享端点」；PRO $9/月也仅 $2/月额度。免费档只够极小实验，生产请购 credits）\n\n"
+    },
+    {
+      "name": "AMD Token Factory（Radeon Cloud）",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "developer.amd.com.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://developer.amd.com.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "AMD Token Factory（Radeon Cloud）\n\n- **官网**：https://developer.amd.com.cn/radeon/tokenfactory\n- **免费形式**：每日约 $10 美元等值额度，每日重置（不过夜）\n- **网页说明**：AMD Radeon Cloud 官方推理平台，注册登录领取每日免费额度，OpenAI 兼容\n- **免费模型**：DeepSeek V4 Flash 0731（Free）、MiniCPM5-1B（Free）、GLM-5.3-Flash（限时，ZZ.ai）、Qwen3.8-Flash-Next（限时，AMD GPU Cloud）\n- **接入**：`https://developer.amd.com.cn/radeon/api/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-09-02（TTFT 偏高，首字延迟约 22 秒）\n\n"
+    },
+    {
+      "name": "硅基流动 SiliconFlow",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "cloud.siliconflow.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://cloud.siliconflow.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "硅基流动 SiliconFlow\n\n- **官网**：https://cloud.siliconflow.cn\n- **免费形式**：永久免费（指定模型 ¥0 列表，动态调整）\n- **网页说明**：官网模型列表中标 ¥0 的即永久免费，注册即用\n- **免费模型**：Qwen3-8B、GLM-4-9B 等 9B 及以下小模型（不含 DeepSeek R1/V3 等大模型）\n- **接入**：`https://api.siliconflow.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n"
+    },
+    {
+      "name": "智谱 AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "open.bigmodel.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://open.bigmodel.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "智谱 AI\n\n- **官网**：https://open.bigmodel.cn\n- **免费形式**：永久免费模型（GLM-4.7-Flash 完全免费，仅速率限制）\n- **网页说明**：智谱官方开放平台，官网标注 GLM-4.7-Flash 永久免费\n- **免费模型**：GLM-4.7-Flash（200K 上下文，中文能力突出）\n- **接入**：`https://open.bigmodel.cn/api/paas/v4`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n"
+    },
+    {
+      "name": "火山引擎方舟（字节豆包）",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "console.volcengine.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://console.volcengine.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "火山引擎方舟（字节豆包）\n\n- **官网**：https://console.volcengine.com/ark\n- **免费形式**：永久免费层（协作奖励计划，每日 200 万 token，零点刷新；Doubao-Pro 等中高档模型需付费）\n- **网页说明**：字节火山引擎的模型服务平台，免费额度按日发放\n- **免费模型**：Doubao-Lite（免费）、DeepSeek R2 / V3 等（免费额度内，以控制台为准）\n- **接入**：`https://ark.cn-beijing.volces.com/api/v3`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需手机号实名）\n\n"
+    },
+    {
+      "name": "百度千帆",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "cloud.baidu.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://cloud.baidu.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "百度千帆\n\n- **官网**：https://cloud.baidu.com/product/wenxinworkshop\n- **免费形式**：永久免费模型（ERNIE-Speed/Lite 完全免费，有速率限制）\n- **网页说明**：百度智能云千帆平台，官网标注 ERNIE-Speed / ERNIE-Lite 永久免费\n- **免费模型**：ERNIE-Speed-128K、ERNIE-Lite（DeepSeek V4 是否在免费额度内**未能确认**，不收录）\n- **接入**：`https://qianfan.baidubce.com/v2`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-08-31（需实名）\n\n"
+    },
+    {
+      "name": "讯飞星火",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "xinghuo.xfyun.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://xinghuo.xfyun.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "讯飞星火\n\n- **官网**：https://xinghuo.xfyun.cn/sparkapi\n- **免费形式**：永久免费模型（Spark Lite 无限 Token，仅限速 QPS 2）\n- **网页说明**：讯飞官方开放平台；Spark Lite 个人实名认证后永久免费、不限 Token\n- **免费模型**：Spark Lite（轻量基础版，无限 Token，QPS 2）\n- **接入**：`https://spark-api-open.xf-yun.com/v1`（OpenAI 兼容；APIKey/APISecret 鉴权，密钥在 [控制台](https://xinghuo.xfyun.cn/sparkapi) 申请）\n- **状态**：Active — 核实于 2026-09-05（需实名）\n\n"
+    },
+    {
+      "name": "魔搭 ModelScope（阿里）",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "modelscope.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://modelscope.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "魔搭 ModelScope（阿里）\n\n- **官网**：https://modelscope.cn\n- **免费形式**：永久免费（所有注册用户免费推理，每日总 2000 次，单模型 100~500 次/日不等）\n- **网页说明**：阿里达摩院开源模型社区，官网明确「所有注册用户均可免费推理」；DeepSeek-R1 约 200 次/日\n- **免费模型**：2026-12-10 实测 `api-inference` 目录 **42 款**：`deepseek-ai/DeepSeek-V4.1-Flash` / `DeepSeek-V4.1-Flash-1017` / `DeepSeek-V4-Flash-0731` / `DeepSeek-V4-Pro`、`stepfun-ai/Step-3.5-Flash` / `Step-3.7-Flash` / `Step-5-Preview`、`Qwen/Qwen4-35B-A3B` / `Qwen3.5-122B-A10B` / `Qwen3.5-397B-A17B` / `Qwen3.8-Flash-Next`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.1-Preview`、`MiniMax/MiniMax-M3`、`ZhipuAI/GLM-4.7-Flash` / `GLM-5.2`、`moonshotai/Kimi-K3.1-Pro` 等；❌ **Qwen3 Coder 480B、Qwen3 235B、Qwen2.5 72B、DeepSeek-R1 仍不在当前目录**\n- **接入**：`https://api-inference.modelscope.cn/v1`（OpenAI 兼容）\n- **状态**：Active — 核实于 2026-12-10（⚠️ **本条按 `api-inference` 的 `/v1/models` 实测为准，当日返回 42 款**，较 11-12 的 38 款净增 4 款）：✅ 新进 `Qwen/Qwen4-35B-A3B`、`XingChen-AGI/Xing4.0-29B-A4B` / `Xing4.0-29B-Intent` / `Xing4.1-Preview`、`stepfun-ai/Step-3.5-Flash`；❌ `Qwen3 Coder 480B`、`Qwen3 235B`、`Qwen2.5 72B`、`DeepSeek-R1` 仍不在目录。需阿里云账号 + 实名\n- **⚠️ 免费质量较低**：单模型仅 100~500 次/日，与全站共享每日 2000 次总量（高峰可能被挤占）；仅限个人学习与非商业用途；共享算力排队，无 SLA\n\n \"deepseek\", \"qwen\", \"meta\", \"zhipu\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "qwen/qwen2.5-72b-instruct",
+        "qwen/qwen-max",
+        "meta/llama-3.1-70b",
+        "zhipu/glm-4-flash"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "书生·端砚 墨点计划（Intern InkStone Token Plan）",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "discovery.intern-ai.org.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://discovery.intern-ai.org.cn/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "书生·端砚 墨点计划（Intern InkStone Token Plan）\n\n- **官网**：https://discovery.intern-ai.org.cn · Token Plan：https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=0\n- **免费形式**：测试期每月自动赠送「墨点」额度，按墨点折算 tokens（**1 墨点最多可抵 50,000,000 tokens，以 DeepSeek-V4-Flash 为例**——官网原文写作 `5000,0000`，有排版笔误，正确值为 5,000 万）\n- **网页说明**：上海人工智能实验室 2026 浦江创新论坛发布的科研模型计划，官方新闻称「测试期间，每位用户每月可获免费 Token」；⚠️ **官方从未公布每月赠送多少墨点**，实际余额需注册后在 Token Plan 页查看（未登录时全部渲染为 `--`）\n- **免费模型**：⚠️ 官方页面仅明示 DeepSeek-V4-Flash 一个换算基准；完整模型清单需登录后在「模型列表」页查看\n- **接入**：`https://discovery-api.intern-ai.org.cn/v1`（OpenAI 兼容）；同时支持 Anthropic 协议，Base URL 为 `https://discovery-api.intern-ai.org.cn`（不带 `/v1`）——**这一点在同类免费渠道里少见**\n- **状态**：Active（测试期免费，规则可能调整）— 核实于 2026-09-30（`discovery-api.intern-ai.org.cn/v1/models` 无 key 返 401 `invalid_api_key`，端点确认存在；需手机号注册，免绑卡）\n- **⚠️ 额度不可提现**：墨点仅站内消耗，不能兑换现金或转出；「1 墨点抵 50,000,000」是**上限**而非固定值，调用更贵的模型消耗更快\n- **限流**：RPM + TPM + 墨点余额**三重限制**，且**全部 API Key 共享账户额度**（非每个 Key 独立配额）；单账号最多 10 个 API Key，Key 默认 6 个月有效期\n- **⚠️ 定位差异**：科研向平台（生命科学、材料、半导体、核聚变、气象），非通用聊天 API 网关；提额联系 `tokenplan@pjlab.org.cn`\n\n### 聚合与网关\n\n"
+    },
+    {
+      "name": "OpenRouter",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "openrouter.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://openrouter.ai/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "OpenRouter\n\n- **官网**：https://openrouter.ai\n- **免费形式**：永久免费（`:free` 模型 50 次/天，20 次/分钟；累计充值 $10 后升至 1000 次/天）\n- **网页说明**：多模型聚合路由，官网提供 `:free` 免费模型清单，`openrouter/free` 可自动路由（⚠️ 网传「200 次/天」为过时信息，官方限速页现行标准为 50/1000）\n- **免费模型**：2026-12-10 实测 **14 个定价为 0 的路由**（其中 2 个是 Google Lyria 音乐生成、`openrouter/free` 是自动路由，**实际可免费用文本 `:free` 模型 11 个**）：`meta/muse-ember-1.1:free`、`~recursive/flint-latest:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`、`liquid/lfm-3-1.7b:free`、`nvidia/nemotron-3-ultra-550b-a55b:free` / `nemotron-3.5-lightning:free` / `nemotron-3.5-super-vl:free` / `nemotron-3-nano-omni-30b-a3b-reasoning:free`、`google/gemma-4-26b-a4b-it:free` / `gemma-4-31b-it:free`（**名单随时轮换**；❌ 11-12 的 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free` 均已退出）\n- **接入**：`https://openrouter.ai/api/v1`（绝大多数模型名需带 `:free` 后缀；⚠️ 例外是 `stealth/space-bunny-alpha`，它没有后缀且定价已为 0，加了后缀反而 404，详见[匿名模型](#匿名模型stealth)）\n- **状态**：Active — 核实于 2026-12-10（目录 **474 个模型**、定价为 0 的 **14 个路由**，较 11-12 的 16 个再缩 2 个）：✅ 新进 `meta/muse-ember-1.1:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`；❌ 退出 `baidu/ernie-5.5-flash-preview:free`、`thinkingmachines/inkling-2-small:free`、`recursive/flint-v1.0:free`、`cohere/north-mini-code:free`、`liquid/lfm-2.5-2.6b:free`、`dots-studio/dots-3-note-preview:free`。每日额度 50 次，充值 $10 后 1000 次。⚠️ 免费池一个月内换掉 6 款，务必留 fallback\n\n"
+    },
+    {
+      "name": "Kilo Gateway",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "kilo.ai(kilo",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://kilo.ai(kilo/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Kilo Gateway\n\n- **官网**：https://kilo.ai（Kilo Code 官方网关；[文档](https://kilo.ai/docs)）\n- **免费形式**：✅ **官方明确支持匿名调用**——文档原文「The gateway allows unauthenticated access for free models only. Anonymous requests are identified by IP address and are subject to rate limiting (**200 requests per hour per IP**)」，即**不注册、不拿 key 也能调所有 `:free` 模型**\n- **网页说明**：代理 OpenRouter / NVIDIA / Poolside / Recursive 等上游的免费池，一个端点覆盖多家；付费模型必须登录（实测返 401 `PAID_MODEL_AUTH_REQUIRED`），免费模型免鉴权\n- **免费模型**：2026-12-10 实测 `/v1/models` **475 个模型**、目录字段 `isFree: true` 的 **13 款**：`nvidia/nemotron-3-ultra-550b-a55b:free`、`nvidia/nemotron-3.5-lightning:free`、`nvidia/nemotron-3.5-super-vl:free`、`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`、`meta/muse-ember-1.1:free`、`recursive/flint-v1.1:free`、`scaledown/toolcall:free`、`liquid/lfm-3-1.7b:free`、`reflection/beam-contributor`、`stealth/glyph-cluster`（匿名模型，详见[匿名模型](#匿名模型stealth)）、`openrouter/free`、`kilo-auto/free`（另 `google/gemma-4-31b-it:free` 在列但平台布尔字段未标）\n- **接入**：`https://api.kilo.ai/api/gateway/v1`（OpenAI 兼容；`https://api.kilo.ai/api/gateway` 同样 200）\n- **状态**：Active — 核实于 2026-12-10（✅ **仍是本仓库唯一「免注册、免 key 实测 200」的渠道**：`stealth/glyph-cluster` 与 11-12 返 404 的 `reflection/beam-contributor` 免 key POST 均返 200 并返回真实内容；⚠️ 11-12 实测 200 的 `baidu/ernie-5.5-flash-preview:free` 已 404 模型不存在；付费款返 401 `PAID_MODEL_AUTH_REQUIRED`；官方 200 次/小时/IP 匿名限额不变）。⚠️ 免费池换血：`liquid/lfm-2.5-2.6b:free`、`dots-studio/*`、`cohere/north-mini-code:free` 等退出，`muse-ember-1.1` / `flint-v1.1` / `scaledown/toolcall` 新进。⚠️ **全部免费款 `mayTrainOnYourPrompts: true`**，别传敏感数据；限流按出口 IP 计\n\n"
+    },
+    {
+      "name": "Onomeo",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "onomeo.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://onomeo.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Onomeo\n\n- **官网**：https://onomeo.com/zh（[模型页](https://onomeo.com/zh/models)）\n- **免费形式**：⚠️ **机制已变、待核实（2026-11-12）**：原「签到领额度 + 问卷收入覆盖成本」的说法已无法在官网复现——`/zh/models` 与首页均无「签到 / 免费额度」文案，内嵌配置 `survey: false`、`invite.days: 0`、`invite.calls: 0`。本条目下方 2026-09-27 的额度与成本数据**全部按历史快照处理，不要据此估算可调次数**\n- **付费档**：2026-11-12 从 `/zh/models` 内嵌配置读出的现行规则：`premium.models` 扩到 **28 个 ID**（含别名，新增 `gpt-6.1-terra` / `gpt-6.1-sol`、`claude-fable-5.2`、`kimi-k3.1-pro`、`glm-5.3-flash`、`gemini-3.8-flash`、`mimo-v2.6-*`、`deepseek-v4.1-flash-1017`、`hy4-preview` 等），`premium.dailyCap: 10000`、`premium.buyersOnly: true`、`trialCalls: 0`；购买档 `$5 / 3,000,000 credits 每月`。⚠️ 与旧规则「未购买账号仍可每天消耗 5 万额度」相比是**收紧**：premium 款现在标为仅购买者可用\n- **网页说明**：中文聚合网关，OpenAI 兼容；2026-11-12 实测 `/zh/models` 已改版为「模型排行榜」（展示每百万输出 token 参考价与可用率），内嵌 `rows` 含 71 条记录（去重约 28 款模型），模型 ID 大幅换新\n- **模型成本（2026-11-12 内嵌 `rows` 实测，仅供相对比较）**：`deepseek-flash` 2,368、`hy4-preview` 705、`glm-5.3` 845、`kimi-k3` 1,560、`claude-haiku-5.5` 1,770、`gpt-6.1-sol` 3,348、`gemini-3.8-flash` 3,755、`deepseek-v4.1-flash-1017` 5,609、`gpt-6-luna` 7,168、`glm-5.3-flash` 7,701、`gpt-6.1-terra` 18,859、`claude-sonnet-5.5` 45,615、`claude-opus-5.5` 57,811、`grok-4.7` 140,810、`qwen3.8-max` 396,776（额度/次，`null` = 暂无采样）。⚠️ 旧表里的 `deepseek-v4.1-flash` 8,409、`z-ai/glm-5.3-flash-free` 3,149、`gpt-6-astra` 3,948 等 ID 已不存在于当前目录\n- **接入**：`https://onomeo.com/v1`（OpenAI 兼容；2026-09-22 实测无 key 调用返回 401 `bad_key`，国内直连可通；2026-11-12 复核端点未变）\n- **状态**：⚠️ **机制待核实（2026-11-12）** — 站点改版后签到/问卷文案下线、premium 改为 `buyersOnly`，**当前是否仍存在无需付费的调用额度，本仓库无法证实**；2026-11-12 抓到的其他配置：`perMinute: 60`、`perAccountWindowMax: 30`、`perIpWindowMax: 60`、`windowMinutes: 300`（均较 9-27 记录的 60 / 120 收紧）、`training` 大量标 `trains`。在官方重新明示免费方式前，**建议不要把 Onomeo 当作稳定免费渠道**，索引中引用它的行请一并留意\n\n"
+    },
+    {
+      "name": "B.AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "b.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://b.ai/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "B.AI\n\n- **官网**：https://b.ai · API 文档：https://b.ai/docs\n- **免费形式**：~~限时免费（0 Credits）~~ **已结束** — 2026-09-16 17:00（新加坡时间）起全部模型转为最低 10% 折扣，平台已无任何 0 Credits 模型\n- **网页说明**：AI Agent 基础设施平台；API 兼容 OpenAI / Anthropic 协议。免费档时间线（据官方公告页）：8/17 DeepSeek V4 Flash 免费 → 9/3 转阶梯折扣（高峰 5 折、空闲 2.5 折）；8/21 Hy3、8/24 MiMo-V2.5、8/29 GLM-5.3-Flash / Qwen3.8-Flash 免费 → 9/12 GLM-5.3-Flash 与 V4.1 Flash 转 10% 折扣 → **9/16 17:00 起 Qwen3.8-Flash / Hy3 / MiMo-V2.5 也转 10% 折扣，免费档彻底结束**\n- **免费模型**：~~GLM-5.3-Flash（Ox Alpha）、Qwen3.8 Flash、Hy3、MiMo-V2.5~~（均已结束免费，现最低 10% 折扣）\n- **接入**：`https://api.b.ai/v1`（国内访问不畅时用备用域名 `api.bankofai.io`，OpenAI 兼容）\n- **状态**：**已失效（免费档 2026-09-16 结束）** — 核实于 2026-09-20（⚠️ 本仓库不再将其列为免费渠道；如未来重新开放免费档再评估收录）\n\n"
+    },
+    {
+      "name": "Empero",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "free.empero.org",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://free.empero.org/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "Empero\n\n- **官网**：https://free.empero.org\n- **免费形式**：完全免费、无需注册（API Key 任意填写，一般填 `free`）\n- **网页说明**：德国独立 AI 实验室 EmperoAI 的社区免费端点；prompt 与响应会被记录（IP 哈希化）用于训练其开源模型，勿传隐私内容\n- **免费模型**：glm-5.3-flash、qwen3.8-flash（即 Flash-Next）、Qwen3.8-27B-FP8 等（模型轮换频繁，以官网为准）\n- **接入**：`https://free.empero.org/v1`（OpenAI 兼容，Key 任意）\n- **状态**：⚠️ **端点维护中（2026-11-12）** — 官网首页现挂 \"MAINTENANCE / We are preparing the free endpoint for Free API. Quick restart in progress\"，`/v1/models` 与 `/v1/chat/completions` 均返 503 `maintenance`（\"The endpoint is offline for now and will be back soon\"），**当前完全不可调用**；官方让关注 X 账号等重开，未给恢复时间。此前列的「经常 `upstream_down`」已升级为整站停机，暂按不可用对待\n\n"
+    },
+    {
+      "name": "AtomCode（CodingPlan）",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "ai.atomgit.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/peter123023/awesome-free-llm-api",
+      "start": "https://ai.atomgit.com/",
+      "evidence": "Awesome Free LLM API",
+      "reviewed": null,
+      "source": "Awesome Free LLM API",
+      "searchTerms": "AtomCode（CodingPlan）\n\n- **官网**：https://ai.atomgit.com/serverless-api\n- **免费形式**：CodingPlan Lite 体验版——限时免费、每日限量 500 人领取、7 天有效、约 200 次调用 / 5 小时\n- **网页说明**：AtomGit（智谱生态）终端 AI 编程工具的免费额度；**非标准 API 渠道**——额度仅限 AtomCode 客户端内使用，不支持第三方 endpoint 调用\n- **免费模型**：mimo-v2.5、qwen3.8-27b、deepseek-v4-flash（以客户端内列表为准）\n- **接入**：安装 AtomCode 客户端，AtomGit 账号登录后自动领取（无公开 endpoint）\n- **状态**：Active（限时）— 核实于 2026-09-05（严格说不符合本仓库\"API Key + endpoint\"收录标准，收录仅供了解）\n\n\n"
+    },
+    {
+      "name": "TraeWork AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.trae.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.trae.cn/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
+      "models": [],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "WorkBuddy",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.workbuddy.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.workbuddy.cn/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"openai\"",
+      "models": [],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "硅基流动 SiliconFlow",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "siliconflow.cn",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://siliconflow.cn/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"zhipu\", \"meta\", \"moonshot\", \"minimax\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "qwen/qwen2.5-72b-instruct",
+        "qwen/qwen-max",
+        "zhipu/glm-4-flash",
+        "meta/llama-3.1-70b",
+        "meta/llama-3.1-8b",
+        "moonshot/kimi-k2",
+        "minimax/abab6.5",
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro",
+        "zhipu/glm-5.2",
+        "moonshot/kimi-k2.5",
+        "moonshot/kimi-k2.6"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "PPIO 派欧云",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "ppio.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://ppio.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\", \"meta\", \"minimax\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "deepseek/deepseek-reasoner",
+        "qwen/qwen-max",
+        "meta/llama-3.1-70b",
+        "minimax/abab6.5"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "唯一AI",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "www.aiionly.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://www.aiionly.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"openai\", \"anthropic\", \"deepseek\", \"qwen\", \"google\"",
+      "models": [
+        "openai/gpt-4o",
+        "anthropic/claude-sonnet-4",
+        "deepseek/deepseek-chat",
+        "qwen/qwen-max",
+        "google/gemini-2.5-flash"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "小米 Mimo 开放平台",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "platform.xiaomimimo.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://platform.xiaomimimo.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"deepseek\", \"qwen\"",
+      "models": [
+        "deepseek/deepseek-chat",
+        "qwen/qwen-max"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "Groq",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "groq.com",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://groq.com/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"meta\", \"mistral\"",
+      "models": [
+        "meta/llama-3.1-70b",
+        "meta/llama-3.1-8b",
+        "mistral/mistral-large"
+      ],
+      "modelsSource": "Free Models"
+    },
+    {
+      "name": "OpenCode",
+      "region": "community",
+      "type": "community",
+      "tags": [
+        "Текст"
+      ],
+      "focus": "Каталог сообщества",
+      "limit": "Условия требуют подтверждения",
+      "example": "opencode.ai",
+      "summary": "Запись из открытого каталога сообщества.",
+      "caution": "Бесплатность, регистрация и работа генерации независимо не подтверждены. Условия могут меняться.",
+      "docs": "https://github.com/justjavac/free-models",
+      "start": "https://opencode.ai/",
+      "evidence": "Free Models",
+      "reviewed": null,
+      "source": "Free Models",
+      "searchTerms": "\"openai\", \"anthropic\", \"deepseek\", \"google\", \"zhipu\", \"qwen\", \"moonshot\", \"minimax\", \"xai\"",
+      "models": [
+        "openai/gpt-5.1",
+        "openai/gpt-5.2-codex",
+        "openai/gpt-5.6-sol",
+        "anthropic/claude-sonnet-4.6",
+        "anthropic/claude-opus-4.8",
+        "anthropic/claude-opus-5",
+        "deepseek/deepseek-v4-flash",
+        "deepseek/deepseek-v4-pro",
+        "google/gemini-3.1-pro-preview",
+        "zhipu/glm-4.7",
+        "zhipu/glm-5.2",
+        "qwen/qwen3.6-plus",
+        "moonshot/kimi-k2.5",
+        "moonshot/kimi-k2.6",
+        "minimax/MiniMax-M3",
+        "xai/grok-4.5",
+        "xai/grok-4.6"
+      ],
+      "modelsSource": "Free Models"
     }
   ]
 };

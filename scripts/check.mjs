@@ -46,3 +46,10 @@ const backup=parse(JSON.stringify({saved:[providers[0].name,"unknown"],compared:
 assert.equal(backup.saved.length,1);
 assert.throws(()=>parse("{",[]));
 console.log("Catalog, evidence fields, filters, saved, comparison and backup checks passed.");
+
+const allButton=get("#show-all");
+allButton.fire("click");
+assert.equal(get("#region").value,"all");
+assert.equal(get("#access").value,"all");
+get("#search").value="DeepSeek";get("#search").fire("input");
+assert.ok(get("#cards").children.length>0);

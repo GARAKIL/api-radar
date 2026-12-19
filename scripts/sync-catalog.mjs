@@ -3,7 +3,9 @@ import {fileURLToPath} from "node:url";
 const root=new URL("../",import.meta.url);
 const sources=[
   {name:"AI Welfare Hub",url:"https://raw.githubusercontent.com/wynx1123/ai-welfare-hub/main/data/sites.json",page:"https://github.com/wynx1123/ai-welfare-hub"},
-  {name:"Free NewAPI",url:"https://raw.githubusercontent.com/kirito8/free-newapi/main/README.md",page:"https://github.com/kirito8/free-newapi"}
+  {name:"Free NewAPI",url:"https://raw.githubusercontent.com/kirito8/free-newapi/main/README.md",page:"https://github.com/kirito8/free-newapi"},
+  {name:"Awesome Free LLM API",url:"https://raw.githubusercontent.com/peter123023/awesome-free-llm-api/main/README.md",page:"https://github.com/peter123023/awesome-free-llm-api"},
+  {name:"Free Models",url:"https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",page:"https://github.com/justjavac/free-models"}
 ];
 function homepage(value){
   try{
@@ -24,7 +26,14 @@ function record(name,url,source){
 }
 export function parseHub(json){
   if(!Array.isArray(json.sites))throw new Error("Invalid AI Welfare Hub catalog");
-  return json.sites.map(s=>record(s.name,s.homeUrl,sources[0])).filter(Boolean);
+  return json.sites.map(s=>{
+    const p=record(s.name,s.homeUrl,sources[0]);
+    if(p){
+      p.searchTerms=[s.subtitle,...(Array.isArray(s.tags)?s.tags:[])].filter(Boolean).join(" ").slice(0,600);
+      if(s.endpoints?.openai||s.endpoints?.anthropic)p.tags=["Текст"];
+    }
+    return p;
+  }).filter(Boolean);
 }
 export function parseNewAPI(markdown){
   const section=markdown.split("## 三、")[0];
@@ -34,24 +43,62 @@ export function parseNewAPI(markdown){
     if(cells.length<2)continue;
     const name=cells[0][1].replace(/<[^>]*>/g,"").trim();
     const link=cells[1][1].match(/href=["']([^"']+)["']/i)?.[1];
-    const item=record(name,link,sources[1]);if(item)result.push(item);
+    const item=record(name,link,sources[1]);
+    if(item){item.searchTerms=cells.slice(2).map(c=>c[1].replace(/<[^>]*>/g,"")).join(" ").slice(0,600);result.push(item);}
+  }
+  return result;
+}
+export function parseAwesome(markdown){
+  const section=markdown.split("## 免费渠道一览")[1]?.split("## 参与贡献")[0];
+  if(!section)throw new Error("Invalid Awesome Free LLM API catalog");
+  const result=[];
+  for(const block of section.split(/^#### /m).slice(1)){
+    const name=block.split(/\r?\n/)[0].trim();
+    const url=block.match(/^- \*\*官网\*\*[：:]\s*(https:\/\/[^\s)]+)/m)?.[1];
+    if(!url||name.includes("~~"))continue;
+    const p=record(name,url,sources[2]);
+    if(p){p.tags=["Текст"];p.searchTerms=block.slice(0,1800);result.push(p);}
+  }
+  return result;
+}
+export function parseFreeModels(text){
+  const result=[];
+  for(const block of text.split(/^  \{/m).slice(1)){
+    const name=block.match(/^    name: "([^"]+)"/m)?.[1];
+    const url=block.match(/^    url: "(https:\/\/[^"]+)"/m)?.[1];
+    const p=record(name,url,sources[3]);
+    if(p){
+      p.tags=["Текст"];
+      p.searchTerms=(block.match(/^    providers: \[([^\]]*)\]/m)?.[1]||"").slice(0,600);
+      p.models=[...new Set([...block.matchAll(/\bm\("([^"]+)"/g)].map(m=>m[1]))].slice(0,100);p.modelsSource="Free Models";
+      result.push(p);
+    }
   }
   return result;
 }
 async function main(){
   const input=process.argv.slice(2);
   const texts=await Promise.all(sources.map(async(s,i)=>{
-    if(input.length===2)return readFile(input[i],"utf8");
+    if(input.length===sources.length)return readFile(input[i],"utf8");
     const response=await fetch(s.url,{signal:AbortSignal.timeout(30000)});
     if(!response.ok)throw new Error(s.name+" HTTP "+response.status);
     return response.text();
   }));
-  const all=[...parseHub(JSON.parse(texts[0].replace(/^\uFEFF/,""))),...parseNewAPI(texts[1])];
+  const all=[...parseHub(JSON.parse(texts[0].replace(/^\uFEFF/,""))),...parseNewAPI(texts[1]),...parseAwesome(texts[2]),...parseFreeModels(texts[3])];
   const unique=new Map();
-  for(const p of all){const host=new URL(p.start).hostname.toLowerCase().replace(/^www\./,"");if(!unique.has(host))unique.set(host,p);}
+  for(const p of all){
+    const host=new URL(p.start).hostname.toLowerCase().replace(/^www\./,"");
+    if(!unique.has(host))unique.set(host,p);
+    else {
+      const existing=unique.get(host);
+      if(p.models?.length){existing.models=p.models;existing.modelsSource="Free Models";}
+      if(p.searchTerms)existing.searchTerms=[existing.searchTerms||"",p.searchTerms].join(" ").slice(0,2400);
+    }
+  }
   if(unique.size<10)throw new Error("Unexpectedly small upstream catalog");
   const payload={updatedAt:new Date().toISOString(),sources:sources.map(s=>({name:s.name,url:s.page})),sites:[...unique.values()]};
   await writeFile(new URL("community.js",root),"// Generated from MIT-licensed public catalogs. See assets/LICENSE-*.txt.\nconst communityCatalog = "+JSON.stringify(payload,null,2)+";\n");
   console.log("Imported "+unique.size+" community listings.");
 }
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])await main();
+

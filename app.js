@@ -52,7 +52,8 @@ function entry(p,withNote=false){
   const facts=el("div","facts");
   facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
   n.append(facts);
-  const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));n.append(tags);
+  if(p.models?.length)n.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
+  const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(!p.tags.length)tags.append(el("span","","Возможности не указаны"));n.append(tags);
   if(withNote){
     const label=el("label","","Личная заметка"),input=el("textarea");
     input.value=typeof notes[p.name]==="string"?notes[p.name]:"";input.maxLength=2000;
@@ -87,6 +88,7 @@ function detail(p){
     plans[p.name]={requests,quota,tokens:plans[p.name]?.tokens??1000};persist();
     result.textContent=new Intl.NumberFormat("ru-RU",{maximumFractionDigits:1}).format(requests/quota*100)+"% квоты · "+(requests>quota?"Лимит превышен":"Остаток "+(quota-requests));
   });
+  if(p.models?.length)n.append(el("strong","","Модели по каталогу "+p.modelsSource),el("p","model-list",p.models.join(" · ")));
   n.append(form);$("#detail").showModal();
 }
 function comparison(){
@@ -106,10 +108,11 @@ function comparison(){
 function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
-  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access)&&[...selectedTags].every(t=>p.tags.includes(t))&&
-    [p.name,p.example,p.focus,...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
+  const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access)&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
+    [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
-  $("#count").textContent="Найдено "+list.length;
+  else list.sort((a,b)=>Number(b.region==="community")-Number(a.region==="community"));
+  $("#count").textContent="Найдено "+list.length+" из "+providers.length;
   $("#cards").replaceChildren(...list.slice(0,visibleLimit).map(p=>entry(p)));
   $("#more").hidden=list.length<=visibleLimit;
   $("#empty").hidden=!!list.length;
@@ -178,8 +181,13 @@ $("#reset").addEventListener("click",updateWebSearch);
 updateWebSearch();
 
 
+$("#show-all").addEventListener("click",()=>{$("#region").value="all";$("#access").value="all";$("#search").value="";selectedTags.clear();document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);visibleLimit=24;render();updateWebSearch();});
 $("#more").addEventListener("click",()=>{visibleLimit+=24;render();});
 const communityInfo=$("#community-info");
 communityInfo.append(el("strong","","Каталоги сообщества"),
   el("p","","Обновлено "+new Date(communityCatalog.updatedAt).toLocaleString("ru-RU")+". Записи не подтверждают бесплатность или работоспособность."));
 for(const source of communityCatalog.sources)communityInfo.append(external(source.name+" ↗",source.url));
+
+
+$("#catalog-total").textContent=providers.length+" записей в каталоге · "+communityCatalog.sites.length+" из открытых списков";
+

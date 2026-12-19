@@ -16,7 +16,7 @@
 </header>
 <main>
 <section id="page-catalog" class="page"><span id="catalog"></span>
-<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Поиск по китайским площадкам и открытым каталогам. Условия сообщества требуют отдельного подтверждения.</p></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Официальные записи</small></div></div>
+<div class="hero"><div><div class="kicker">СПРАВОЧНИК / БЕСПЛАТНЫЙ ДОСТУП</div><h1>Каталог AI API</h1><p>Поиск по китайским площадкам и открытым каталогам. Условия сообщества требуют отдельного подтверждения.</p><div id="catalog-total" class="catalog-total"></div></div><div class="stamp"><span>СВЕРКА ДОКУМЕНТАЦИИ</span><strong>19 дек. 2026</strong><small>Официальные записи</small></div></div>
 <div class="workspace">
 <aside class="filters">
 <h2>Подбор</h2>
@@ -24,7 +24,7 @@
 <label>Регион<select id="region"><option value="china">Китайские и сообщества</option><option value="global">Другие площадки</option><option value="all">Все регионы</option></select></label>
 <label>Доступ<select id="access"><option value="all">Все статусы</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
 <fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
-<button id="reset">Сбросить фильтры</button>
+<button id="reset">Сбросить фильтры</button><button id="show-all">Все площадки</button><p class="filter-note">При выборе возможностей записи без описания остаются в выдаче.</p>
 <div class="web-search"><strong>Искать новые площадки</strong><p>Поиск в интернете по китайским источникам.</p><a id="web-search" href="https://www.bing.com/search?q=AI+API+%E5%85%8D%E8%B4%B9" target="_blank" rel="noopener noreferrer">Открыть поиск ↗</a></div>
 </aside>
 <div class="results"><div class="result-head"><span id="count" role="status"></span><label class="sort-label">Порядок<select id="sort"><option value="default">По умолчанию</option><option value="name">По названию</option></select></label></div>
