@@ -11,7 +11,9 @@ const sources=[
   {name:"Free Models",url:"https://raw.githubusercontent.com/justjavac/free-models/main/src/data/relays.ts",page:"https://github.com/justjavac/free-models"},
   {name:"Manifest Free LLM APIs",url:"https://raw.githubusercontent.com/mnfst/awesome-free-llm-apis/main/data.json",page:"https://github.com/mnfst/awesome-free-llm-apis"},
   {name:"FreeLLM Catalog",url:"https://raw.githubusercontent.com/open-free-llm-api/awesome-freellm-apis/main/status.json",page:"https://github.com/open-free-llm-api/awesome-freellm-apis"},
-  {name:"Awesome Free AI · LLM",url:"https://raw.githubusercontent.com/KhairallahA/awesome-free-ai/main/providers/llm.md",page:"https://github.com/KhairallahA/awesome-free-ai"}
+  {name:"Awesome Free AI · LLM",url:"https://raw.githubusercontent.com/KhairallahA/awesome-free-ai/main/providers/llm.md",page:"https://github.com/KhairallahA/awesome-free-ai"},
+  {name:"Free LLM API Hub",url:"https://raw.githubusercontent.com/pacocartones/free-llm-api-hub/main/data/providers.json",page:"https://github.com/pacocartones/free-llm-api-hub"},
+  {name:"Free LLM APIs Directory",url:"https://raw.githubusercontent.com/babu-sreedhar94/free-llm-apis/main/data/free-providers.json",page:"https://github.com/babu-sreedhar94/free-llm-apis"}
 ];
 function homepage(value){
   try{
@@ -160,9 +162,31 @@ export function parseFreeAIReference(text,source=sources[7]){
   }
   return result;
 }
+export function parseProviderReference(text,source){
+  const data=JSON.parse(text.replace(/^\uFEFF/,""));
+  const rows=Array.isArray(data)?data:data.providers;
+  if(!Array.isArray(rows))throw new Error("Invalid provider reference");
+  return rows.flatMap(row=>{
+    const docs=row.docs_url||row.officialDocsUrl;
+    const signup=row.keys_url||row.officialSignupUrl||docs;
+    const p=record(row.name,signup,source);
+    if(!p)return [];
+    try{
+      const url=new URL(docs);
+      if(url.protocol==="https:"&&!url.username&&!url.password)p.docs=url.href;
+    }catch{}
+    const models=row.models_free||row.models;
+    p.models=Array.isArray(models)?models.filter(v=>typeof v==="string").slice(0,100):[];
+    p.modelsSource=source.name;p.modelsSourceUrl=source.page;
+    p.reportedTerms=[row.free_tier||row.tier,row.rate_limits||row.rateLimits,row.notes].filter(v=>typeof v==="string").join(" · ").slice(0,1200);
+    p.termsSource=source.name;p.termsSourceUrl=source.page;
+    p.searchTerms=[row.best_for,row.description,...p.models].filter(Boolean).join(" ").slice(0,2000);
+    return [p];
+  });
+}
 async function main(){
   const input=process.argv.slice(2);
-  const parsers=[t=>parseHub(JSON.parse(t.replace(/^\uFEFF/,""))),parseNewAPI,parseAwesome,parseProviderDirectory,parseFreeModels,parseManifest,parseFreeLLMCatalog,parseFreeAIReference];
+  const parsers=[t=>parseHub(JSON.parse(t.replace(/^\uFEFF/,""))),parseNewAPI,parseAwesome,parseProviderDirectory,parseFreeModels,parseManifest,parseFreeLLMCatalog,parseFreeAIReference,parseProviderReference,parseProviderReference];
   let previous=null;
   if(!input.length&&process.env.CATALOG_OFFLINE!=="1"){
     try{
@@ -195,7 +219,7 @@ async function main(){
         if(!response.ok)throw new Error("HTTP "+response.status);
         text=await response.text();
       }
-      const result=sourceResult(s,old,s.format?parseDynamic(s.format,text,s):parsers[i](text),now);
+      const result=sourceResult(s,old,s.format?parseDynamic(s.format,text,s):parsers[i](text,s),now);
       if(result.state!=="current")console.warn(s.name+": unexpected catalog size, keeping previous data");
       return result;
     }catch(error){
