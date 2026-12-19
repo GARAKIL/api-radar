@@ -173,7 +173,7 @@ async function loadCatalog() {
     document.querySelector("#update-time").textContent = lastUpdated
       ? `Проверено ${formatDate(lastUpdated, true)}`
       : "Первая проверка скоро";
-    document.querySelector("#source-count").textContent = `Источники: ${catalog.sources?.join(" · ") || "каталог обновляется автоматически"} · демонстрационные проверки не заменяют реальный запрос с ключом`;
+    document.querySelector("#source-count").textContent = `Источники: ${catalog.sources?.join(" · ") || "каталог обновляется автоматически"} · статус проверен без API-ключа`;
     render();
   } catch {
     list.replaceChildren();
