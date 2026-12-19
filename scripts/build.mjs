@@ -11,11 +11,16 @@ await mkdir(new URL("dist/assets/brands/",root),{recursive:true});
 await mkdir(new URL("dist/assets/fonts/",root),{recursive:true});
 for(const entry of await readdir(new URL("assets/brands/",root),{withFileTypes:true}))if(entry.isFile())files.push("assets/brands/"+entry.name);
 for(const file of files)await copyFile(new URL(file,root),new URL("dist/"+file,root));
-let html=await readFile(new URL("index.html",root),"utf8");
+const revisions=new Map();
 for(const file of files.filter(f=>/\.(js|css)$/.test(f))){
-  const hash=createHash("sha256").update(await readFile(new URL(file,root))).digest("hex").slice(0,12);
-  html=html.replace('"'+file+'"','"'+file+'?v='+hash+'"');
+  revisions.set(file,createHash("sha256").update(await readFile(new URL(file,root))).digest("hex").slice(0,12));
 }
-await writeFile(new URL("dist/index.html",root),html);
+for(const page of files.filter(f=>f.endsWith(".html"))){
+  let html=await readFile(new URL(page,root),"utf8");
+  for(const [file,hash] of revisions){
+    html=html.replaceAll('"'+file+'"','"'+file+'?v='+hash+'"');
+  }
+  await writeFile(new URL("dist/"+page,root),html);
+}
 await writeCatalog(new URL("dist/",root));
 console.log("Static site built in dist/.");
