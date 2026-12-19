@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:24:52.453Z",
+  "updatedAt": "2026-12-19T16:27:21.638Z",
   "sources": [
     "примеры из запроса",
     "https://github.com/wynx1123/ai-welfare-hub"
@@ -17,13 +17,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.241Z",
+        "checkedAt": "2026-12-19T16:27:02.483Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.488Z",
+        "checkedAt": "2026-12-19T16:27:02.577Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -35,13 +35,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.478Z",
+        "checkedAt": "2026-12-19T16:27:02.694Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -53,7 +53,7 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
@@ -64,7 +64,7 @@
           "gemini-4-carbon",
           "gpt-6.3-astra"
         ],
-        "checkedAt": "2026-12-19T16:24:33.775Z",
+        "checkedAt": "2026-12-19T16:27:02.801Z",
         "detail": "Список моделей доступен без API-ключа"
       }
     },
@@ -76,13 +76,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.924Z",
+        "checkedAt": "2026-12-19T16:27:03.149Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -94,14 +94,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.878Z",
-        "detail": "API требует API-ключ"
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:27:03.744Z",
+        "detail": "API ответил, формат списка моделей не распознан"
       }
     },
     {
@@ -112,13 +112,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.905Z",
+        "checkedAt": "2026-12-19T16:27:03.763Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -130,13 +130,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:33.929Z",
+        "checkedAt": "2026-12-19T16:27:03.621Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -148,13 +148,13 @@
       "home": {
         "state": "offline",
         "httpStatus": 526,
-        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "checkedAt": "2026-12-19T16:27:02.484Z",
         "detail": "Сайт вернул HTTP 526"
       },
       "api": {
         "state": "offline",
         "httpStatus": 526,
-        "checkedAt": "2026-12-19T16:24:33.705Z",
+        "checkedAt": "2026-12-19T16:27:03.256Z",
         "detail": "API вернул HTTP 526"
       }
     },
@@ -166,13 +166,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 307,
-        "checkedAt": "2026-12-19T16:24:33.693Z",
+        "checkedAt": "2026-12-19T16:27:03.225Z",
         "detail": "Главная страница: HTTP 307"
       },
       "api": {
         "state": "reachable",
         "httpStatus": 307,
-        "checkedAt": "2026-12-19T16:24:33.795Z",
+        "checkedAt": "2026-12-19T16:27:03.322Z",
         "detail": "API ответил, формат списка моделей не распознан"
       }
     },
@@ -184,13 +184,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:33.716Z",
+        "checkedAt": "2026-12-19T16:27:03.318Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:34.143Z",
+        "checkedAt": "2026-12-19T16:27:03.476Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -202,13 +202,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.037Z",
+        "checkedAt": "2026-12-19T16:27:03.320Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:34.569Z",
+        "checkedAt": "2026-12-19T16:27:04.536Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -220,13 +220,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.099Z",
+        "checkedAt": "2026-12-19T16:27:03.353Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:34.499Z",
+        "checkedAt": "2026-12-19T16:27:03.576Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -237,14 +237,13 @@
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:34.218Z",
+        "checkedAt": "2026-12-19T16:27:03.483Z",
         "detail": "Истекло время ожидания"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:43.303Z",
-        "detail": "API требует API-ключ"
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:27:12.584Z",
+        "detail": "API не ответил за 9 секунд"
       }
     },
     {
@@ -254,12 +253,12 @@
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:34.364Z",
+        "checkedAt": "2026-12-19T16:27:03.516Z",
         "detail": "Истекло время ожидания"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:43.410Z",
+        "checkedAt": "2026-12-19T16:27:12.602Z",
         "detail": "API не ответил за 9 секунд"
       }
     },
@@ -271,13 +270,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.426Z",
+        "checkedAt": "2026-12-19T16:27:03.587Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:24:36.386Z",
+        "checkedAt": "2026-12-19T16:27:05.057Z",
         "detail": "Эндпоинт /v1/models не подтверждён"
       }
     },
@@ -289,13 +288,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.500Z",
+        "checkedAt": "2026-12-19T16:27:03.763Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:35.018Z",
+        "checkedAt": "2026-12-19T16:27:04.148Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -307,13 +306,13 @@
       "home": {
         "state": "offline",
         "httpStatus": 525,
-        "checkedAt": "2026-12-19T16:24:34.502Z",
+        "checkedAt": "2026-12-19T16:27:03.843Z",
         "detail": "Сайт вернул HTTP 525"
       },
       "api": {
         "state": "offline",
         "httpStatus": 525,
-        "checkedAt": "2026-12-19T16:24:36.008Z",
+        "checkedAt": "2026-12-19T16:27:05.496Z",
         "detail": "API вернул HTTP 525"
       }
     },
@@ -325,13 +324,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.529Z",
+        "checkedAt": "2026-12-19T16:27:04.218Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:36.500Z",
+        "checkedAt": "2026-12-19T16:27:05.192Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -343,14 +342,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:34.841Z",
+        "checkedAt": "2026-12-19T16:27:04.583Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:35.775Z",
-        "detail": "API требует API-ключ"
+        "state": "limited",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:27:05.168Z",
+        "detail": "Доступ ограничен; причина не подтверждена"
       }
     },
     {
@@ -361,13 +360,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:35.177Z",
+        "checkedAt": "2026-12-19T16:27:04.655Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:35.776Z",
+        "checkedAt": "2026-12-19T16:27:04.841Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -379,13 +378,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:35.532Z",
+        "checkedAt": "2026-12-19T16:27:04.707Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:35.936Z",
+        "checkedAt": "2026-12-19T16:27:05.122Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -395,16 +394,16 @@
       "domain": "api.futureppo.top",
       "source": "community",
       "home": {
-        "state": "reachable",
-        "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:36.312Z",
-        "detail": "Главная страница: HTTP 200"
+        "state": "offline",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:27:04.963Z",
+        "detail": "Сайт вернул HTTP 403"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:36.853Z",
-        "detail": "API требует API-ключ"
+        "state": "limited",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:27:05.089Z",
+        "detail": "Доступ ограничен; причина не подтверждена"
       }
     },
     {
@@ -415,13 +414,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:36.341Z",
+        "checkedAt": "2026-12-19T16:27:05.125Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:36.842Z",
+        "checkedAt": "2026-12-19T16:27:05.337Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -433,13 +432,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:36.370Z",
+        "checkedAt": "2026-12-19T16:27:05.206Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.248Z",
+        "checkedAt": "2026-12-19T16:27:08.803Z",
         "detail": "API ответил, формат списка моделей не распознан"
       }
     },
@@ -451,13 +450,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:36.958Z",
+        "checkedAt": "2026-12-19T16:27:05.342Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:37.537Z",
+        "checkedAt": "2026-12-19T16:27:05.917Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -469,13 +468,13 @@
       "home": {
         "state": "offline",
         "httpStatus": 466,
-        "checkedAt": "2026-12-19T16:24:37.033Z",
+        "checkedAt": "2026-12-19T16:27:05.424Z",
         "detail": "Сайт вернул HTTP 466"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 466,
-        "checkedAt": "2026-12-19T16:24:37.228Z",
+        "checkedAt": "2026-12-19T16:27:06.209Z",
         "detail": "Эндпоинт вернул HTTP 466"
       }
     },
@@ -487,13 +486,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 301,
-        "checkedAt": "2026-12-19T16:24:37.122Z",
+        "checkedAt": "2026-12-19T16:27:05.471Z",
         "detail": "Главная страница: HTTP 301"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:37.994Z",
+        "checkedAt": "2026-12-19T16:27:06.107Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -505,13 +504,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:37.333Z",
+        "checkedAt": "2026-12-19T16:27:05.568Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:37.850Z",
+        "checkedAt": "2026-12-19T16:27:05.951Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -523,13 +522,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:37.386Z",
+        "checkedAt": "2026-12-19T16:27:05.755Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:38.043Z",
+        "checkedAt": "2026-12-19T16:27:05.951Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -541,13 +540,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:37.779Z",
+        "checkedAt": "2026-12-19T16:27:06.058Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:37.973Z",
+        "checkedAt": "2026-12-19T16:27:06.276Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -558,12 +557,12 @@
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:38.361Z",
+        "checkedAt": "2026-12-19T16:27:06.106Z",
         "detail": "Не удалось установить соединение"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:38.396Z",
+        "checkedAt": "2026-12-19T16:27:06.140Z",
         "detail": "Не удалось проверить API /v1/models"
       }
     },
@@ -575,13 +574,13 @@
       "home": {
         "state": "offline",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:24:38.377Z",
+        "checkedAt": "2026-12-19T16:27:06.133Z",
         "detail": "Сайт вернул HTTP 403"
       },
       "api": {
         "state": "limited",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:24:38.504Z",
+        "checkedAt": "2026-12-19T16:27:06.302Z",
         "detail": "Доступ ограничен; причина не подтверждена"
       }
     },
@@ -593,14 +592,14 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.397Z",
+        "checkedAt": "2026-12-19T16:27:06.151Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
-        "state": "auth",
-        "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:38.501Z",
-        "detail": "API требует API-ключ"
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:27:06.555Z",
+        "detail": "API ответил, формат списка моделей не распознан"
       }
     },
     {
@@ -611,13 +610,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.588Z",
+        "checkedAt": "2026-12-19T16:27:06.373Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:39.339Z",
+        "checkedAt": "2026-12-19T16:27:09.218Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -629,13 +628,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.594Z",
+        "checkedAt": "2026-12-19T16:27:06.449Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:39.272Z",
+        "checkedAt": "2026-12-19T16:27:07.050Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -647,13 +646,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.624Z",
+        "checkedAt": "2026-12-19T16:27:06.591Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:38.745Z",
+        "checkedAt": "2026-12-19T16:27:06.843Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -665,13 +664,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.630Z",
+        "checkedAt": "2026-12-19T16:27:06.752Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:24:39.056Z",
+        "checkedAt": "2026-12-19T16:27:07.545Z",
         "detail": "Эндпоинт /v1/models не подтверждён"
       }
     },
@@ -683,13 +682,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.858Z",
+        "checkedAt": "2026-12-19T16:27:06.758Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:39.487Z",
+        "checkedAt": "2026-12-19T16:27:06.975Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -701,13 +700,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:38.921Z",
+        "checkedAt": "2026-12-19T16:27:07.114Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:39.427Z",
+        "checkedAt": "2026-12-19T16:27:07.277Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -719,13 +718,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:39.470Z",
+        "checkedAt": "2026-12-19T16:27:07.335Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:40.417Z",
+        "checkedAt": "2026-12-19T16:27:07.975Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -737,13 +736,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:39.564Z",
+        "checkedAt": "2026-12-19T16:27:07.488Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:40.820Z",
+        "checkedAt": "2026-12-19T16:27:08.477Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -755,13 +754,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:39.634Z",
+        "checkedAt": "2026-12-19T16:27:07.535Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:40.207Z",
+        "checkedAt": "2026-12-19T16:27:07.663Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -773,13 +772,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:39.840Z",
+        "checkedAt": "2026-12-19T16:27:07.731Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:40.540Z",
+        "checkedAt": "2026-12-19T16:27:08.013Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -791,13 +790,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:39.947Z",
+        "checkedAt": "2026-12-19T16:27:08.034Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:40.138Z",
+        "checkedAt": "2026-12-19T16:27:08.208Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -809,13 +808,13 @@
       "home": {
         "state": "offline",
         "httpStatus": 403,
-        "checkedAt": "2026-12-19T16:24:40.047Z",
+        "checkedAt": "2026-12-19T16:27:08.156Z",
         "detail": "Сайт вернул HTTP 403"
       },
       "api": {
         "state": "unsupported",
         "httpStatus": 404,
-        "checkedAt": "2026-12-19T16:24:40.462Z",
+        "checkedAt": "2026-12-19T16:27:08.300Z",
         "detail": "Эндпоинт /v1/models не подтверждён"
       }
     },
@@ -827,13 +826,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:40.676Z",
+        "checkedAt": "2026-12-19T16:27:08.330Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:41.396Z",
+        "checkedAt": "2026-12-19T16:27:08.831Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -845,13 +844,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:40.735Z",
+        "checkedAt": "2026-12-19T16:27:08.370Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:41.281Z",
+        "checkedAt": "2026-12-19T16:27:08.527Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -863,13 +862,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:40.874Z",
+        "checkedAt": "2026-12-19T16:27:08.396Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:41.107Z",
+        "checkedAt": "2026-12-19T16:27:08.642Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -881,13 +880,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:41.112Z",
+        "checkedAt": "2026-12-19T16:27:08.628Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:41.724Z",
+        "checkedAt": "2026-12-19T16:27:09.273Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -899,13 +898,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:41.152Z",
+        "checkedAt": "2026-12-19T16:27:08.720Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:41.926Z",
+        "checkedAt": "2026-12-19T16:27:08.899Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -917,13 +916,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:41.815Z",
+        "checkedAt": "2026-12-19T16:27:08.944Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:42.216Z",
+        "checkedAt": "2026-12-19T16:27:09.081Z",
         "detail": "API требует API-ключ"
       }
     },
@@ -935,7 +934,7 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:41.858Z",
+        "checkedAt": "2026-12-19T16:27:09.011Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
@@ -947,7 +946,7 @@
           "glm-4.7-flash",
           "glm-4.1v-thinking-flash"
         ],
-        "checkedAt": "2026-12-19T16:24:42.711Z",
+        "checkedAt": "2026-12-19T16:27:09.265Z",
         "detail": "Список моделей доступен без API-ключа"
       }
     },
@@ -959,7 +958,7 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:42.062Z",
+        "checkedAt": "2026-12-19T16:27:09.175Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
@@ -971,7 +970,7 @@
           "gpt-6.3-astra",
           "gpt-6.2-astra"
         ],
-        "checkedAt": "2026-12-19T16:24:42.145Z",
+        "checkedAt": "2026-12-19T16:27:09.824Z",
         "detail": "Список моделей доступен без API-ключа"
       }
     },
@@ -982,12 +981,12 @@
       "source": "community",
       "home": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:42.103Z",
+        "checkedAt": "2026-12-19T16:27:09.327Z",
         "detail": "Не удалось установить соединение"
       },
       "api": {
         "state": "offline",
-        "checkedAt": "2026-12-19T16:24:42.488Z",
+        "checkedAt": "2026-12-19T16:27:09.459Z",
         "detail": "Не удалось проверить API /v1/models"
       }
     },
@@ -999,13 +998,13 @@
       "home": {
         "state": "reachable",
         "httpStatus": 200,
-        "checkedAt": "2026-12-19T16:24:42.163Z",
+        "checkedAt": "2026-12-19T16:27:09.419Z",
         "detail": "Главная страница: HTTP 200"
       },
       "api": {
         "state": "auth",
         "httpStatus": 401,
-        "checkedAt": "2026-12-19T16:24:42.866Z",
+        "checkedAt": "2026-12-19T16:27:09.597Z",
         "detail": "API требует API-ключ"
       }
     }
