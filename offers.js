@@ -110,3 +110,10 @@ quotaOffers.push(
   {provider:"Voyage AI",kind:"trial",amount:200000000,unit:"tokens",period:"unknown",scope:"voyage-4 и ряд моделей",source:"https://docs.voyageai.com/docs/pricing",note:"Начальный объём на аккаунт. После исчерпания действует платный тариф."},
   {provider:"Jina AI",kind:"trial",amount:10000000,unit:"tokens",period:"unknown",scope:"Toy Experiment",source:"https://jina.ai/reader/",note:"Бесплатный пакет для некоммерческого использования."}
 );
+quotaOffers.push(
+  {provider:"Nebius Token Factory",kind:"trial",amount:25,unit:"usd",period:"unknown",scope:"AI Builder Program",source:"https://dev.nebius.com/builders",note:"Для обучения и экспериментов. Подтвердите почту и получите кредиты в программе."},
+  {provider:"OpenScale Startup Program",kind:"trial",amount:50,unit:"usd",period:"unknown",scope:"Стартовый кредит",source:"https://openscale.so/startups",note:"После одобрения стартапа. Дополнительные бонусы требуют пополнения."},
+  {provider:"bf16.ai Open-Source Grants",kind:"trial",amount:50,unit:"usd",period:"unknown",scope:"Грант open source",source:"https://bf16.ai/open-source",note:"Для активных открытых проектов после рассмотрения заявки и при указании атрибуции."},
+  {provider:"Together AI Startup Accelerator",kind:"trial",amount:15000,unit:"usd",period:"unknown",scope:"До $15 000, уровень Build",source:"https://www.together.ai/startup-accelerator",note:"Отбор стартапов. Сумма зависит от уровня и финансирования."},
+  {provider:"OpenRouter",kind:"trial",amount:5000,unit:"usd",period:"unknown",scope:"До $5 000, Startup Program",source:"https://openrouter.ai/startup-program",note:"Для подходящих стартапов с рекомендацией партнёра. Требуется одобрение."}
+);

@@ -9,7 +9,7 @@ export function makeCatalog(providers,offers,updatedAt){
   const items=providers.map(p=>{
     const id=createHash("sha256").update(p.start+"\n"+p.name).digest("hex").slice(0,16);
     return {id,name:p.name,region:p.region,type:p.type,tags:p.tags,summary:p.summary,
-      limits:p.limit,website:p.start,documentation:p.docs,
+      limits:p.limit,website:p.start,documentation:p.docs,scope:p.scope||"api",creditProgram:p.creditProgram||null,creditUsd:p.creditUsd||null,creditMax:!!p.creditMax,creditLabel:p.creditLabel||null,
       evidence:{description:p.evidence,reviewedAt:p.reviewed||null},
       offer:offers[p.name]||null,reportedModels:p.models||[],
       reportedModelsSource:p.modelsSource||null,reportedModelsSourceUrl:p.modelsSourceUrl||null,reportedTerms:p.reportedTerms||null,

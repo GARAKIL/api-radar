@@ -3,6 +3,7 @@ providers.splice(0,providers.length,...merged);
 const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
 function isFreeListing(p){return p.type==="free";}
+function creditAmount(p){return p.creditUsd||p.creditProgram?.usd||0;}
 const pageSize=100;
 let visibleLimit=pageSize;
 let urlUpdateTimer;
@@ -54,7 +55,7 @@ function logo(p){
 }function entry(p,withNote=false){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
-  id.append(logo(p),el("span","type",p.type==="community"&&p.accessClaim==="free"?"Бесплатная квота по каталогу сообщества":p.type==="community"&&p.accessClaim==="trial"?"Пробный доступ по каталогу сообщества":p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
+  id.append(logo(p),el("span","type",p.type==="community"&&p.accessClaim==="free"?"Бесплатная квота по каталогу сообщества":p.type==="community"&&p.accessClaim==="trial"?"Пробный доступ по каталогу сообщества":p.source||p.region==="community"?"Сообщество · без сверки":p.scope==="coding-tool"?"Кодинг · по заявлению сайта":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
   const save=button(saved.has(p.name)?"★":"☆",()=>{
     if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
   },saved.has(p.name));
@@ -66,6 +67,7 @@ function logo(p){
   const facts=el("div","facts");
   facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
   n.append(facts);
+  if(p.creditLabel||p.creditProgram)n.append(el("p","model-list",p.creditLabel||p.creditProgram.label));
   n.append(el("p","source-date",p.reviewed?"Документация: "+p.reviewed:"Условия не сверены"));
   if(p.offer)n.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
   if(p.reportedTerms&&!p.reviewed)n.append(el("p","model-list","По стороннему каталогу · "+p.reportedTerms.slice(0,180)+(p.reportedTerms.length>180?"…":"")));
@@ -92,6 +94,7 @@ function detail(p){
     el("strong","","Условия доступа"),el("p","",p.limit),el("strong","","Ограничения"),
     el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
     el("p","source-date",p.reviewed?"Сверено "+p.reviewed+" · "+p.evidence:"Источник сообщества · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
+  if(p.creditProgram)n.append(el("strong","","Программа для стартапов"),el("p","",p.creditProgram.note),external("Условия программы ↗",p.creditProgram.source));
   if(p.offer){
     n.append(el("strong","","Сведения из документации"),el("p","",p.offer.note));
     for(const [model,kind,price] of p.offer.rows)n.append(el("p","offer-row",model+" · "+kind+" · "+price));
@@ -146,7 +149,7 @@ function render(){
     :"Бесплатные квоты по документации. Условия зависят от модели и аккаунта.";
   const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
   $("#filter-active").textContent=activeFilters?String(activeFilters):"";
-  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||(access==="free"?isFreeListing(p):access==="reported-free"?p.type==="community"&&p.accessClaim==="free":access==="trial"?p.type==="trial"||(p.type==="community"&&p.accessClaim==="trial"):p.type===access)||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
+  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||(access==="free"?isFreeListing(p):access==="credits20"?creditAmount(p)>=20:access==="coding"?p.tags.includes("Код"):access==="reported-free"?p.type==="community"&&p.accessClaim==="free":access==="trial"?p.type==="trial"||(p.type==="community"&&p.accessClaim==="trial"):p.type===access)||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
     .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
   if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
   else matches.sort((a,b)=>b.score-a.score||Number(a.p.region==="community")-Number(b.p.region==="community")||
@@ -162,7 +165,7 @@ function render(){
   $("#saved-empty").hidden=!!favorites.length;comparison();
   if(typeof window.history?.replaceState==="function"){
     const params=new URLSearchParams();
-    for(const [key,value,defaultValue] of [["q",q,""],["region",region,"all"],["access",access,"free"],["sort",$("#sort").value,"default"]]){
+    for(const [key,value,defaultValue] of [["q",q,""],["region",region,"all"],["access",access,"all"],["sort",$("#sort").value,"default"]]){
       if(value!==defaultValue)params.set(key,value);
     }
     if(selectedTags.size)params.set("tags",[...selectedTags].join(","));
@@ -178,7 +181,7 @@ function navigate(){
     if(n.dataset.page===page)n.setAttribute("aria-current","page");else n.removeAttribute("aria-current");
   });
 }
-for(const tag of ["Текст","Изображения","Аудио","Эмбеддинги"]){
+for(const tag of ["Текст","Код","Изображения","Аудио","Эмбеддинги"]){
   const label=el("label","check"),input=el("input");input.type="checkbox";input.value=tag;
   input.addEventListener("change",()=>{if(input.checked)selectedTags.add(tag);else selectedTags.delete(tag);render();});
   label.append(input,el("span","",tag));$("#tag-filters").append(label);
@@ -196,7 +199,7 @@ document.querySelectorAll("[data-access]").forEach(b=>b.addEventListener("click"
   $("#access").value=b.dataset.access;visibleLimit=pageSize;render();
 }));
 $("#reset").addEventListener("click",()=>{
-  $("#search").value="";$("#region").value="all";$("#access").value="free";$("#sort").value="default";selectedTags.clear();
+  $("#search").value="";$("#region").value="all";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
 });
 $("#close-detail").addEventListener("click",()=>$("#detail").close());
@@ -227,7 +230,7 @@ window.addEventListener("hashchange",navigate);
 if(typeof window.location?.search==="string"){
   const params=new URLSearchParams(window.location.search);
   $("#search").value=(params.get("q")||"").slice(0,200);
-  for(const [id,allowed] of [["region",["all","china","global","community"]],["access",["all","documented","free","reported-free","trial","unknown","community"]],["sort",["default","name"]]]){
+  for(const [id,allowed] of [["region",["all","china","global","community"]],["access",["all","documented","free","credits20","coding","reported-free","trial","unknown","community"]],["sort",["default","name"]]]){
     if(allowed.includes(params.get(id)))$("#"+id).value=params.get(id);
   }
   const tags=new Set((params.get("tags")||"").split(","));
@@ -244,7 +247,7 @@ navigate();render();
 
 function updateWebSearch(){
   const query=$("#search").value.trim();
-  const terms=(query?query+" ":"")+"大模型 API 免费 额度";
+  const terms=(query?query+" ":"")+"free LLM API credits coding";
   $("#web-search").href="https://www.bing.com/search?q="+encodeURIComponent(terms);
 }
 $("#search").addEventListener("input",updateWebSearch);

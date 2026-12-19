@@ -41,27 +41,24 @@ providers.push(...[
     "name": "OpenMinds 公益站",
     "start": "https://openminds.one/",
     "region": "china",
-    "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "type": "free",
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
-    "limit": "Бесплатная квота не подтверждена",
-    "example": "Модели зависят от площадки",
-    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
-    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
-    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
-    "evidence": "Каталог стороннего проекта",
-    "reviewed": null
+    "limit": "Ежедневная квота Codex, сумма не опубликована",
+    "example": "Codex (GPT)",
+    "summary": "На главной странице OpenMinds заявлена ежедневная бесплатная квота Codex.",
+    "caution": "Размер квоты и бесплатный доступ через API на главной не указаны. Проверьте условия в кабинете.",
+    "docs": "https://openminds.one/",
+    "evidence": "Главная страница OpenMinds",
+    "reviewed": "2026-12-19",
+    "scope": "coding-tool"
   },
   {
     "name": "Xingchi 星驰",
     "start": "https://xingchiapi.com/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -76,9 +73,7 @@ providers.push(...[
     "start": "https://ai.chatflowsai.com/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -93,9 +88,7 @@ providers.push(...[
     "start": "https://sub.omniai.cc/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -110,9 +103,7 @@ providers.push(...[
     "start": "https://apifuli.com/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -127,9 +118,7 @@ providers.push(...[
     "start": "https://apikey.casa/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -144,9 +133,7 @@ providers.push(...[
     "start": "https://gogo.aiqingxiang.xyz/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -161,9 +148,7 @@ providers.push(...[
     "start": "https://api.duduplus.cv/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -178,9 +163,7 @@ providers.push(...[
     "start": "https://api.keyruo.com/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -195,9 +178,7 @@ providers.push(...[
     "start": "https://jarvisai.to/",
     "region": "china",
     "type": "unknown",
-    "tags": [
-      "Текст"
-    ],
+    "tags": ["Текст","Код"],
     "focus": "Сторонний шлюз AI",
     "limit": "Бесплатная квота не подтверждена",
     "example": "Модели зависят от площадки",
@@ -208,3 +189,13 @@ providers.push(...[
     "reviewed": null
   }
 ]);
+providers.push(
+  {name:"Nebius Token Factory",region:"global",type:"trial",tags:["Текст","Код"],focus:"Инференс открытых моделей",limit:"$25 кредитов Token Factory по AI Builder Program",example:"Открытые текстовые модели",summary:"В программе для разработчиков заявлены $25 на инференс после регистрации и подтверждения почты.",caution:"Программа предназначена для обучения и экспериментов. Для промышленной нагрузки действуют отдельные условия.",docs:"https://dev.nebius.com/builders",start:"https://dev.nebius.com/builders",evidence:"AI Builder Program",reviewed:"2026-12-19",creditUsd:25,creditLabel:"$25 · программа разработчиков"},
+  {name:"OpenScale Startup Program",region:"global",type:"trial",tags:["Текст","Код"],focus:"API моделей для кодинга",limit:"$50 стартовых кредитов после одобрения",example:"DeepSeek · GLM",summary:"Одобренным стартапам OpenScale предлагает $50 на старте. Дополнительные бонусы зависят от пополнений.",caution:"Нужно подать заявку. Максимальные суммы включают бонусы за платные пополнения.",docs:"https://openscale.so/startups",start:"https://openscale.so/startups",evidence:"Условия Startup Program",reviewed:"2026-12-19",creditUsd:50,creditLabel:"$50 · одобренные стартапы"},
+  {name:"Together AI Startup Accelerator",region:"global",type:"trial",tags:["Текст","Код"],focus:"Инференс и обучение моделей",limit:"До $15 000 для уровня Build",example:"Открытые модели",summary:"Together предлагает отбор в акселератор с кредитами на платформу. Размер зависит от уровня и финансирования.",caution:"Кредиты выдаются после отбора. Уровни Build, Scale и Grow имеют разные пределы.",docs:"https://www.together.ai/startup-accelerator",start:"https://www.together.ai/startup-accelerator",evidence:"Program tiers & benefits",reviewed:"2026-12-19",creditUsd:15000,creditLabel:"До $15 000 · отбор, уровень Build",creditMax:true},
+  {name:"bf16.ai Open-Source Grants",region:"global",type:"trial",tags:["Текст","Код"],focus:"Гранты сопровождающим open source",limit:"$50 API-кредитов после рассмотрения",example:"DeepSeek",summary:"bf16.ai предлагает грант авторам активных открытых проектов, включая инструменты для кодинга.",caution:"Нужны публичный OSI-проект и атрибуция. Кредиты предназначены для разработки, CI и демонстраций.",docs:"https://bf16.ai/open-source",start:"https://bf16.ai/open-source",evidence:"Open-Source Inference Grants",reviewed:"2026-12-19",creditUsd:50,creditLabel:"$50 · грант open source"}
+);
+providers.find(p=>p.name==="OpenRouter").creditProgram={usd:5000,max:true,label:"До $5 000 · отбор стартапов",source:"https://openrouter.ai/startup-program",note:"Нужны подходящий стартап, рекомендация партнёра и корпоративная почта. Одобрение не гарантировано."};
+for(const p of providers){
+  if(["Google Gemini","Groq","OpenRouter","SiliconFlow 硅基流动","OpenCode Console","Alibaba Cloud Model Studio"].includes(p.name)&&!p.tags.includes("Код"))p.tags.push("Код");
+}

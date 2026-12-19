@@ -13,6 +13,10 @@ for(const p of catalog.providers){
   assert.equal(new URL(p.website).protocol,"https:");
 }
 assert.ok(catalog.providers.some(p=>p.offer?.rows?.length));
+assert.equal(catalog.providers.find(p=>p.name==="OpenMinds 公益站")?.scope,"coding-tool");
+const creditListings=catalog.providers.filter(p=>(p.creditUsd||p.creditProgram?.usd||0)>=20);
+assert.ok(creditListings.length>=5);
+assert.ok(creditListings.every(p=>p.documentation&&p.evidence.reviewedAt));
 console.log("Public catalog API checks passed.");
 
 const modelScript=await readFile(new URL("../models.js",import.meta.url),"utf8");
