@@ -34,14 +34,17 @@ function external(text,url){
   const a=el("a","",text);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a;
 }
 function changed(){persist();render();}
-const marks={"SiliconFlow 硅基流动":"siliconflow","ModelScope 魔搭":"modelscope","Tencent TokenHub 腾讯云":"tencent","A6API":"a6api","Google Gemini":"gemini","Groq":"groq","OpenRouter":"openrouter","Cloudflare Workers AI":"cloudflare","SambaNova":"sambanova","Cohere":"cohere"};
-function logo(p){
-  const box=el("span","provider-logo");
-  if(!marks[p.name]){box.classList.add("fallback-logo");box.textContent=p.name[0];return box;}
-  const img=el("img");img.src="assets/"+marks[p.name]+".svg";img.alt="";img.width=24;img.height=24;
-  box.append(img);return box;
+for(const p of providers){
+  const offer=documentedOffers[p.name];
+  if(offer)p.offer=offer;
 }
-function entry(p,withNote=false){
+function logo(p){
+  const box=el("span","provider-logo"),file=brandImageFor(p);
+  if(!file){box.classList.add("fallback-logo");box.textContent=p.name[0];return box;}
+  const img=el("img");img.src="assets/brands/"+file;img.alt="";img.width=24;img.height=24;
+  img.addEventListener("error",()=>{box.replaceChildren();box.classList.add("fallback-logo");box.textContent=p.name[0];});
+  box.append(img);return box;
+}function entry(p,withNote=false){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
   id.append(logo(p),el("span","type",types[p.type]));
@@ -52,6 +55,7 @@ function entry(p,withNote=false){
   const facts=el("div","facts");
   facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
   n.append(facts);
+  if(p.offer)n.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
   if(p.models?.length)n.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
   const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(!p.tags.length)tags.append(el("span","","Возможности не указаны"));n.append(tags);
   if(withNote){
@@ -73,6 +77,12 @@ function detail(p){
     el("strong","","Условия доступа"),el("p","",p.limit),el("strong","","Ограничения"),
     el("p","",p.caution),el("strong","","Пример"),el("p","",p.example),
     el("p","source-date",p.reviewed?"Сверено "+p.reviewed+" · "+p.evidence:"Источник сообщества · "+p.evidence),external("Читать источник ↗",p.docs),external("Страница начала работы ↗",p.start));
+  if(p.offer){
+    n.append(el("strong","","Сведения из документации"),el("p","",p.offer.note));
+    for(const [model,kind,price] of p.offer.rows)n.append(el("p","offer-row",model+" · "+kind+" · "+price));
+    n.append(external("Источник условий ↗",p.offer.source));
+  }
+  n.append(el("p","source-date","Генерация не проверялась."));
   const form=el("form","quota-form");
   form.append(el("strong","","Мой расчёт квоты"),el("p","source-date","Введите собственный дневной лимит запросов."));
   const inputs={};
@@ -109,7 +119,7 @@ function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   const region=$("#region").value;
   const list=providers.filter(p=>(region==="all"||p.region===region||(region==="china"&&p.region==="community"))&&(access==="all"||p.type===access)&&(p.region==="community"&&p.tags.length===0||[...selectedTags].every(t=>p.tags.includes(t)))&&
-    [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
+    [p.name,p.example,p.focus,p.searchTerms||"",...(p.models||[]),...(p.offer?.rows||[]).flat(),...p.tags].join(" ").toLocaleLowerCase("ru").includes(q));
   if($("#sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name));
   else list.sort((a,b)=>Number(b.region==="community")-Number(a.region==="community"));
   $("#count").textContent="Найдено "+list.length+" из "+providers.length;
@@ -190,4 +200,3 @@ for(const source of communityCatalog.sources)communityInfo.append(external(sourc
 
 
 $("#catalog-total").textContent=providers.length+" записей в каталоге · "+communityCatalog.sites.length+" из открытых списков";
-
