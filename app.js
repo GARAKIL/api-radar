@@ -52,7 +52,7 @@ function logo(p){
 }function entry(p,withNote=false){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
-  id.append(logo(p),el("span","type",p.region==="community"?"Сообщество · без сверки":types[p.type]+" · по документации"));
+  id.append(logo(p),el("span","type",p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
   top.append(id,button(saved.has(p.name)?"★ Сохранено":"☆ Сохранить",()=>{
     if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
   },saved.has(p.name)));

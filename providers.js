@@ -33,3 +33,176 @@ providers.push(
  {name:"AI Horde",region:"global",type:"free",tags:["Текст","Изображения"],focus:"Добровольная сеть генерации",limit:"Очередь зависит от доступных исполнителей",example:"Текстовые и графические модели",summary:"Добровольная сеть предлагает бесплатную генерацию текста и изображений.",caution:"Анонимный доступ имеет низкий приоритет. Исполнители могут видеть запросы.",docs:"https://oai.aihorde.net/docs",start:"https://aihorde.net/",evidence:"Документация AI Horde",reviewed:"2026-12-19"},
  {name:"Cerebras Inference",region:"global",type:"trial",tags:["Текст"],focus:"Пробные кредиты",limit:"$5 на 30 дней после добавления платёжного метода",example:"gpt-oss-120b · qwen-3.8-27b",summary:"Cerebras описывает временные пробные кредиты для новых аккаунтов.",caution:"Требуется проверенный платёжный метод. После окончания кредитов нужен платный баланс.",docs:"https://inference-docs.cerebras.ai/support/rate-limits",start:"https://cloud.cerebras.ai/",evidence:"Правила Free Trial",reviewed:"2026-12-19"}
 );
+
+providers.push(...[
+  {
+    "name": "OpenMinds 公益站",
+    "start": "https://openminds.one/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "Xingchi 星驰",
+    "start": "https://xingchiapi.com/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "ChatflowsAI",
+    "start": "https://ai.chatflowsai.com/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "OmniAI",
+    "start": "https://sub.omniai.cc/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "Apifuli AI福利站",
+    "start": "https://apifuli.com/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "Apikey Casa",
+    "start": "https://apikey.casa/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "Qingxiang AI 轻享AI",
+    "start": "https://gogo.aiqingxiang.xyz/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "AGI Duduplus",
+    "start": "https://api.duduplus.cv/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "KEY RUO",
+    "start": "https://api.keyruo.com/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  },
+  {
+    "name": "JarvisAI",
+    "start": "https://jarvisai.to/",
+    "region": "china",
+    "type": "unknown",
+    "tags": [
+      "Текст"
+    ],
+    "focus": "Сторонний шлюз AI",
+    "limit": "Бесплатная квота не подтверждена",
+    "example": "Модели зависят от площадки",
+    "summary": "Площадка упомянута в публичном списке сторонних шлюзов.",
+    "caution": "Независимый источник не подтверждает бесплатность или доступность. Проверьте правила обработки данных и условия в кабинете.",
+    "docs": "https://www.opendock.net/plugins/magpie-plugin-xingchi",
+    "evidence": "Каталог стороннего проекта",
+    "reviewed": null
+  }
+]);

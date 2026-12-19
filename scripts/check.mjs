@@ -13,7 +13,8 @@ for(const p of providers){
   assert.ok(["free","trial","unknown"].includes(p.type));
   assert.equal(new URL(p.docs).protocol,"https:");
   assert.equal(new URL(p.start).protocol,"https:");
-  for(const field of ["limit","caution","evidence","reviewed"])assert.ok(p[field]);
+  for(const field of ["limit","caution","evidence"])assert.ok(p[field]);
+  if(p.type!=="unknown")assert.ok(p.reviewed);
 }
 assert.ok(html.includes("providers.js")&&html.includes("workspace.js"));
 assert.ok(css.includes("@media(max-width:680px)"));
