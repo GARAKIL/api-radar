@@ -9,6 +9,9 @@ export function mergeSources(states){
     if(!unique.has(host))unique.set(host,{...site});
     else{
       const existing=unique.get(host);
+      if(site.accessClaim&&!existing.accessClaim){
+        existing.accessClaim=site.accessClaim;existing.accessClaimSource=site.accessClaimSource;
+      }
       if(site.models?.length){existing.models=site.models;existing.modelsSource=site.modelsSource;existing.modelsSourceUrl=site.modelsSourceUrl;}
       if(site.reportedTerms&&!existing.reportedTerms){
         existing.reportedTerms=site.reportedTerms;existing.termsSource=site.termsSource||site.source;existing.termsSourceUrl=site.termsSourceUrl;

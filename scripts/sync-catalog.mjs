@@ -180,6 +180,12 @@ export function parseProviderReference(text,source){
     p.modelsSource=source.name;p.modelsSourceUrl=source.page;
     p.reportedTerms=[row.free_tier||row.tier,row.rate_limits||row.rateLimits,row.notes].filter(v=>typeof v==="string").join(" · ").slice(0,1200);
     p.termsSource=source.name;p.termsSourceUrl=source.page;
+    const tier=row.free_type;
+    if(["renewing-quota","recurring-credit","perpetual"].includes(tier)&&row.category==="ongoing"){
+      p.accessClaim="free";p.accessClaimSource=source.name;
+    }else if(tier==="trial-credit"||row.category==="trial"){
+      p.accessClaim="trial";p.accessClaimSource=source.name;
+    }
     p.searchTerms=[row.best_for,row.description,...p.models].filter(Boolean).join(" ").slice(0,2000);
     return [p];
   });

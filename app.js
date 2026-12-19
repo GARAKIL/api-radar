@@ -2,6 +2,7 @@ const merged=mergeCatalogProviders(providers,communityCatalog.sites);
 providers.splice(0,providers.length,...merged);
 const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
+function isFreeListing(p){return p.type==="free"||(p.type==="community"&&p.accessClaim==="free");}
 const pageSize=100;
 let visibleLimit=pageSize;
 let urlUpdateTimer;
@@ -53,7 +54,7 @@ function logo(p){
 }function entry(p,withNote=false){
   const n=el("article","entry");
   const top=el("div","entry-top"),id=el("div","provider-id");
-  id.append(logo(p),el("span","type",p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
+  id.append(logo(p),el("span","type",p.type==="community"&&p.accessClaim==="free"?"Бесплатная квота по каталогу сообщества":p.type==="community"&&p.accessClaim==="trial"?"Пробный доступ по каталогу сообщества":p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
   const save=button(saved.has(p.name)?"★":"☆",()=>{
     if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
   },saved.has(p.name));
@@ -134,9 +135,10 @@ function render(){
   const q=$("#search").value.trim().toLocaleLowerCase("ru"),access=$("#access").value;
   document.querySelectorAll("[data-access]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.access===access)));
   const region=$("#region").value;
+  $("#free-explanation").hidden=access!=="free";
   const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
   $("#filter-active").textContent=activeFilters?String(activeFilters):"";
-  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||p.type===access||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
+  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||(access==="free"?isFreeListing(p):access==="trial"?p.type==="trial"||(p.type==="community"&&p.accessClaim==="trial"):p.type===access)||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
     .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
   if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
   else matches.sort((a,b)=>b.score-a.score||Number(a.p.region==="community")-Number(b.p.region==="community")||
@@ -152,7 +154,7 @@ function render(){
   $("#saved-empty").hidden=!!favorites.length;comparison();
   if(typeof window.history?.replaceState==="function"){
     const params=new URLSearchParams();
-    for(const [key,value,defaultValue] of [["q",q,""],["region",region,"all"],["access",access,"all"],["sort",$("#sort").value,"default"]]){
+    for(const [key,value,defaultValue] of [["q",q,""],["region",region,"all"],["access",access,"free"],["sort",$("#sort").value,"default"]]){
       if(value!==defaultValue)params.set(key,value);
     }
     if(selectedTags.size)params.set("tags",[...selectedTags].join(","));
@@ -179,7 +181,7 @@ document.querySelectorAll("[data-access]").forEach(b=>b.addEventListener("click"
   $("#access").value=b.dataset.access;visibleLimit=pageSize;render();
 }));
 $("#reset").addEventListener("click",()=>{
-  $("#search").value="";$("#region").value="all";$("#access").value="all";$("#sort").value="default";selectedTags.clear();
+  $("#search").value="";$("#region").value="all";$("#access").value="free";$("#sort").value="default";selectedTags.clear();
   document.querySelectorAll("#tag-filters input").forEach(n=>n.checked=false);render();
 });
 $("#close-detail").addEventListener("click",()=>$("#detail").close());

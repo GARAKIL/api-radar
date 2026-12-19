@@ -1,8 +1,14 @@
 import assert from "node:assert/strict";
 import {mergeSources,sourceResult,catalogChanges} from "./catalog-state.mjs";
-import {parseManifest,parseFreeLLMCatalog} from "./sync-catalog.mjs";
+import {parseManifest,parseFreeLLMCatalog,parseProviderReference} from "./sync-catalog.mjs";
 
 const source={name:"Example",url:"https://example.org/data.json",page:"https://example.org/"};
+const tiers=parseProviderReference(JSON.stringify({providers:[
+  {name:"Renewable",docs_url:"https://a.example/docs",free_type:"renewing-quota",category:"ongoing"},
+  {name:"Trial",docs_url:"https://b.example/docs",free_type:"trial-credit",category:"trial"},
+  {name:"Paid",docs_url:"https://c.example/docs",category:"paid"}
+]}),source);
+assert.deepEqual(tiers.map(p=>p.accessClaim),["free","trial",undefined]);
 const a={name:"A",start:"https://a.example/",source:"Example"};
 const b={name:"B",start:"https://b.example/",source:"Example"};
 const date="2026-01-01T00:00:00Z";

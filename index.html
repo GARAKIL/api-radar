@@ -25,15 +25,15 @@
 <label class="search-field">Поиск<input id="search" type="search" placeholder="Название, модель или 中文"></label>
 <div class="filter-options" id="filter-options">
 <label>Регион<select id="region" autocomplete="off"><option value="all">Все регионы и сообщества</option><option value="china">Китайские площадки</option><option value="global">Другие площадки</option><option value="community">Каталог сообщества</option></select></label>
-<label>Доступ<select id="access" autocomplete="off"><option value="all">Все статусы</option><option value="documented">Есть сведения о моделях и условиях</option><option value="free">Бесплатный уровень</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
+<label>Доступ<select id="access" autocomplete="off"><option value="all">Все статусы</option><option value="documented">Есть сведения о моделях и условиях</option><option value="free" selected>Бесплатные квоты</option><option value="trial">Пробный доступ</option><option value="unknown">Не подтверждён</option><option value="community">Из сообщества</option></select></label>
 <fieldset><legend>Возможности</legend><div id="tag-filters"></div></fieldset>
 <div class="search-hints"><span>Быстрый поиск</span><button type="button" data-query="DeepSeek">DeepSeek</button><button type="button" data-query="Qwen">Qwen</button><button type="button" data-query="Gemini">Gemini</button></div><div class="filter-actions"><button id="reset">Сбросить</button><button id="show-all">Все площадки</button></div><p class="filter-note">Записи без описания возможностей остаются в выдаче.</p>
 <details class="web-search"><summary>Искать за пределами каталога</summary><p>Поиск по китайским источникам с учётом введённого запроса.</p><a id="web-search" href="https://www.bing.com/search?q=AI+API+%E5%85%8D%E8%B4%B9" target="_blank" rel="noopener noreferrer">Открыть поиск ↗</a></details>
 </div>
 </aside>
 <div class="results"><div class="results-title"><div><h2>Площадки</h2><span id="count" role="status"></span></div></div>
-<div class="result-head"><div class="access-tabs" aria-label="Быстрый выбор доступа">
-<button type="button" data-access="all" aria-pressed="true">Все</button><button type="button" data-access="free" aria-pressed="false">Бесплатные</button><button type="button" data-access="trial" aria-pressed="false">Пробные</button><button type="button" data-access="community" aria-pressed="false">Сообщество</button>
+<p id="free-explanation" class="filter-note">В выдаче бесплатные квоты по документации или данным сообщества. Условия сообщества требуют сверки.</p><div class="result-head"><div class="access-tabs" aria-label="Быстрый выбор доступа">
+<button type="button" data-access="all" aria-pressed="false">Все</button><button type="button" data-access="free" aria-pressed="true">Бесплатные</button><button type="button" data-access="trial" aria-pressed="false">Пробные</button><button type="button" data-access="community" aria-pressed="false">Сообщество</button>
 </div><label class="sort-label">Порядок<select id="sort"><option value="default">По релевантности</option><option value="name">По названию</option></select></label></div>
 <div id="cards"></div><button id="more" hidden>Показать ещё</button><p id="empty" hidden>Ничего не найдено. Попробуйте короткое название или сбросьте фильтры.</p></div>
 </div>

@@ -1,84 +1,84 @@
 // Generated from public catalogs. See assets/LICENSE-*.txt.
 const communityCatalog = {
-  "updatedAt": "2026-12-19T22:59:02.996Z",
+  "updatedAt": "2026-12-19T23:01:01.860Z",
   "sources": [
     {
       "name": "AI Welfare Hub",
       "url": "https://github.com/wynx1123/ai-welfare-hub",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 56
     },
     {
       "name": "Free NewAPI",
       "url": "https://github.com/kirito8/free-newapi",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 20
     },
     {
       "name": "Awesome Free LLM API",
       "url": "https://github.com/peter123023/awesome-free-llm-api",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 19
     },
     {
       "name": "Awesome Free AI Providers",
       "url": "https://github.com/ai-gateways/awesome-free-ai-providers",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 47
     },
     {
       "name": "Free Models",
       "url": "https://github.com/justjavac/free-models",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 13
     },
     {
       "name": "Manifest Free LLM APIs",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 19
     },
     {
       "name": "FreeLLM Catalog",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 21
     },
     {
       "name": "Awesome Free AI · LLM",
       "url": "https://github.com/KhairallahA/awesome-free-ai",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 94
     },
     {
       "name": "Free LLM API Hub",
       "url": "https://github.com/pacocartones/free-llm-api-hub",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 95
     },
     {
       "name": "Free LLM APIs Directory",
       "url": "https://github.com/babu-sreedhar94/free-llm-apis",
-      "checkedAt": "2026-12-19T22:59:02.996Z",
-      "attemptedAt": "2026-12-19T22:59:02.996Z",
+      "checkedAt": "2026-12-19T23:01:01.860Z",
+      "attemptedAt": "2026-12-19T23:01:01.860Z",
       "state": "current",
       "count": 14
     }
@@ -1472,7 +1472,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/babu-sreedhar94/free-llm-apis",
       "reportedTerms": "Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Google AI Studio",
@@ -1501,7 +1503,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/babu-sreedhar94/free-llm-apis",
       "reportedTerms": "Free tier, no credit card. Free-tier prompts may be used by Google to improve products.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Groq",
@@ -1533,7 +1537,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/babu-sreedhar94/free-llm-apis",
       "reportedTerms": "Free tier, no credit card. Ultra-fast LPU inference.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Cloudflare Workers AI",
@@ -1581,6 +1587,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free LLM API",
       "searchTerms": "Hugging Face\n\n- **官网**：https://huggingface.co\n- **免费形式**：每月 **$0.10** 免费推理额度（Inference Providers 路由计费，按上游原价零加价），超额后按量付费（免费用户到额度即停、hard stop，需购 credits 才继续）\n- **网页说明**：最大的开源模型库，提供 Inference Providers 路由推理；所有用户每月获 $0.10 免费额度用于试用，超出部分按量计费\n- **免费模型**：10 万+ 社区与官方模型（DeepSeek V4 Flash 等可按路由调用，但消耗的是免费额度，额度耗尽即停）\n- **接入**：`https://router.huggingface.co/hf-inference`（`InferenceClient` / REST，鉴权用 HF User Access Token）\n- **状态**：Active — 核实于 2026-09-14（⚠️ **免费额度已大幅缩水**：2026 年起免费用户仅 $0.10/月推理额度，不再是「永久免费共享端点」；PRO $9/月也仅 $2/月额度。免费档只够极小实验，生产请购 credits）\n\n Router access to many open-weight providers under one key Open-source model hub with serverless Inference API. 1,000 requests/day free on serverless endpoints. meta-llama/Meta-Llama-3.1-8B-Instruct meta-llama/Meta-Llama-3.3-70B-Instruct mistralai/Mistral-7B-Instruct-v0.3",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "Free CPU Basic + ZeroGPU for Spaces; Inference Providers has no included credit on the Free plan (credits must be purchased) — $2.00/mo is included only on PRO, and $2.00 per seat on Team/Enterprise · No RPM/TPM published, only credit amounts · Team or Enterprise credits apply only when a request names the organization to be billed.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
@@ -1642,7 +1650,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
       "reportedTerms": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "智谱 AI",
@@ -1760,7 +1770,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/babu-sreedhar94/free-llm-apis",
       "reportedTerms": "Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "书生·端砚 墨点计划（Intern InkStone Token Plan）",
@@ -1811,7 +1823,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
       "reportedTerms": "17 free models (marked with `:free` suffix). OpenAI SDK-compatible.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Kilo Gateway",
@@ -1927,6 +1941,8 @@ const communityCatalog = {
       "reportedTerms": "🟢 Always free · Free community-run image and text generation, usable anonymously with no account · Queue-based; anonymous users get lower queue priority than registered free API keys; volunteer workers, no SLA",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://github.com/Haidra-Org/AI-Horde",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "Qwen/Qwen3.8-Flash-Next",
         "koboldcpp/L3-8B-Stheno-v3.2",
@@ -1952,6 +1968,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "AI21 Labs Jamba long-context models on a $10 trial jamba-large jamba-mini",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "jamba-large",
         "jamba-mini"
@@ -1989,7 +2007,9 @@ const communityCatalog = {
       "modelsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
       "reportedTerms": "Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.",
       "termsSource": "Manifest Free LLM APIs",
-      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis"
+      "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Alibaba Cloud Model Studio",
@@ -2044,6 +2064,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "AssemblyAI Free speech-to-text and speech understanding",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "$50 free signup credit for pre-recorded and real-time speech-to-text and Speech Understanding (the pricing FAQ: up to 185 hours of pre-recorded or 333 hours of streaming transcription); LLM Gateway is excluded · Free tier: 5 parallel transcriptions; 5 new streaming sessions/min (no auto-scaling); 20,000 HTTP requests per 5 minutes; transcript polling: 60 requests/min per API key and transcript ID · One-time credit, not renewing; the credits do not expire. The OpenAI-compatible LLM Gateway at https://llm-gateway.assemblyai.com/v1 is paid from the first request and excluded from the $50 credit; no OpenAI-compatible endpoint is confirmed for this free offer. Free users cannot opt out of the model improvement program. The default speech model differs between free and paid accounts; set speech_models explicitly before upgrading. Billing docs (read 2026-11-27): \"Credits do not expire, and any unused credits are retained on your account when you upgrade by adding a credit card. LLM Gateway is not included in the free tier.\" Limits from the pre-recorded rate-limits page and the pricing FAQ (\"On the free plan, you can open up to 5 new streaming connections per minute\").",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -2101,6 +2123,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Cerebras Wafer-scale inference hardware, with a per-model speed on its models page gpt-oss-120b qwen-3.8-27b",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "gpt-oss-120b",
         "qwen-3.8-27b"
@@ -2144,6 +2168,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Deepgram Biggest free credit here, for speech (STT/TTS)",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "$200 free credit on signup (no card, no expiration) — Nova speech-to-text and Aura text-to-speech at pay-as-you-go rates · STT pre-recorded up to 50 concurrent; STT streaming up to 150; TTS REST up to 15; TTS streaming up to 45 · No card and no expiration on the credit. Data catch: the Model Improvement Program is opt-OUT — send mip_opt_out=true per request to keep your data out of training. Native REST/WebSocket API, not OpenAI-compatible. The pricing page (read 2026-11-27) says \"Pay as you go allows 150 concurrent streaming speech-to-text connections\"; the other concurrency figures were confirmed on https://developers.deepgram.com/reference/api-rate-limits on 2026-11-20 (not re-read: that host could not be reached from the review environment).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -2164,6 +2190,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "ElevenLabs Best-known TTS voices (free tier is non-commercial)",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "10,000 credits/month shared across Text-to-Speech, Speech-to-Text and more (~10 min TTS/month) · Free plan concurrency: 2 requests (Multilingual v2), 4 (Flash), 8 (Speech to Text), 6 (Realtime Speech to Text) · The free tier is NON-COMMERCIAL only per the Terms of Use (commercial license starts on paid Starter, $6/mo); non-commercial use requires a personal email address. Free-plan credits do not roll over. API access is available on the free plan. The models page lists API concurrency limits for the Free plan.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -2187,6 +2215,8 @@ const communityCatalog = {
       "reportedTerms": "🔁 Renews · At least 1M tokens per month on any model, renewed every calendar month · No credit card; sign-up mentions adding a card for paid use; free tokens spent first if you top up",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://gonkabroker.com",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "MiniMaxAI/MiniMax-M2.7"
       ],
@@ -2249,6 +2279,8 @@ const communityCatalog = {
       "reportedTerms": "🎁 One-time · Get 1M free credits, then pay as you go · not published",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://www.infomaniak.com/en/hosting/ai-services/prices",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "Qwen/Qwen3.8-27B-FP8",
         "mistralai/Mistral-Small-4-119B-2603",
@@ -2275,6 +2307,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Jina AI Free embeddings & rerank behind an OpenAI-compatible endpoint",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "10M free tokens per new API key, usable across all models — embeddings, rerankers, classifier; plus a keyless Reader (r.jina.ai) for basic use · Free key: 100 RPM / 100k TPM for embeddings & reranker; Reader 20 RPM keyless, 500 RPM with a free key · The 10M-token balance is a one-time grant that does not replenish; the keyless Reader is genuinely ongoing. Data is not used for training. The embeddings FAQ (read 2026-11-27): \"New users get an auto-generated API key with free tokens usable across any of our models.\" Commercial use: the hosted API is covered by the service terms, but for jina-embeddings-v4 the license self-check says \"There is no commercial option for this one, self-hosted or through the API.\"",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -2298,6 +2332,8 @@ const communityCatalog = {
       "reportedTerms": "🟢 Always free · Free models via Kilo Gateway, including Auto Free (kilo-auto/free) router · Free models may be rate limited upstream; Auto Free may route to providers that log and train on prompts",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "deepseek-r1",
         "mistral-nemo-12b",
@@ -2327,6 +2363,8 @@ const communityCatalog = {
       "reportedTerms": "🎁 One-time · Every new Liquid Console organization gets $2 in credit · not published",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://www.liquid.ai/api",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "lfm3-1.7b",
         "d1.2"
@@ -2350,6 +2388,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Microsoft Azure A permanent monthly allowance of OCR and document parsing from a major cloud",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "Free (F0) tier: 500 pages free every month, across all models (Read OCR, Layout, prebuilt invoice/receipt/ID models, custom models) · F0: 1 analyze transaction per second (not adjustable); only the first two pages of each request are analyzed on the free tier · The pricing table lists \"0 - 500 pages free per month\" for the Free instance, and Microsoft Learn says the free tier \"limits analyze response to only the first two pages in a request\". F0 quotas cannot be raised. Requires an Azure account: Azure asks for a phone number and a non-prepaid credit or debit card to verify identity. Not OpenAI-compatible (Document Intelligence REST API and SDKs). Pricing page, service-limits page and the Azure account FAQ read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -2445,6 +2485,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Oracle Cloud A month of Grok, Gemini, Llama and Cohere models behind one OpenAI-compatible endpoint on trial credit xai.grok-4.6 google.gemini-2.5-pro google.gemini-2.5-flash meta.llama-4-maverick-17b-128e-instruct-fp8 cohere.command-a-03-2025 openai.gpt-oss-120b",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "xai.grok-4.6",
         "google.gemini-2.5-pro",
@@ -2492,6 +2534,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Pollinations OpenAI-compatible multi-modal API funded by Quest balance (no card) black-forest-labs/flux.1-kontext-pro deepseek/deepseek-v4-flash meta/llama-3.3-70b-instruct microsoft/mai-image-2.6 minimax/minimax-m3 moonshotai/kimi-k2.6 openai/gpt-5-nano x-ai/grok-4.20",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "black-forest-labs/flux.1-kontext-pro",
         "deepseek/deepseek-v4-flash",
@@ -2524,6 +2568,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Public AI Trying public and sovereign open models (Apertus, SEA-LION, Olmo) through one OpenAI-compatible endpoint swiss-ai/apertus-v1.5-8b swiss-ai/apertus-v1.5-70b aisingapore/Gemma-SEA-LION-v4-27B-IT allenai/Olmo-3-7B-Instruct",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "swiss-ai/apertus-v1.5-8b",
         "swiss-ai/apertus-v1.5-70b",
@@ -2620,6 +2666,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Scaleway EU-hosted open models with 1M free tokens llama-3.3-70b-instruct qwen3-235b-a22b-instruct-2507 mistral-small-3.2-24b-instruct-2506 gpt-oss-120b gemma-4-26b-a4b-it qwen3-coder-30b-a3b-instruct",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "llama-3.3-70b-instruct",
         "qwen3-235b-a22b-instruct-2507",
@@ -2653,6 +2701,8 @@ const communityCatalog = {
       "reportedTerms": "🟢 Always free · Free SEA-LION API for proof-of-concept development (Trial API Key) · 10 requests per minute per user; no limit increases on free POC tier; not for production",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://docs.sea-lion.ai/overview/readme/faq.md",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
         "aisingapore/Llama-SEA-LION-v3.5-70B-R",
@@ -2790,6 +2840,8 @@ const communityCatalog = {
       "reviewed": null,
       "source": "Awesome Free AI Providers",
       "searchTerms": "Upstage Solar LLM + document OCR behind one OpenAI-compatible key",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "reportedTerms": "No sign-up credit amount is published: the terms define Free Credit as given via promotions or events. The FAQ says the API can be tried free from the API reference and Playground with no login or card; each Studio document agent includes 10 free runs. Solar LLM (chat + embeddings) plus Document Parse / OCR / information extraction · Tier 0 (below the Explore commitment tier): Solar Pro 4 100 RPM / 250,000 TPM; Solar Mini 4 100 RPM / 250,000 TPM (50,000 TPM on legacy tiers); Embeddings 100 RPM / 300,000 TPM; Document OCR 3 requests/second, 500 pages/minute · The Solar Pro 4 free window (2026-08-05 to 2026-08-11) has ended; standard pricing is $0.30 input / $1.20 output per 1M tokens. As of 2026-12-01 the getting-started, pricing and FAQ pages publish no sign-up credit: the FAQ (https://console.upstage.ai/docs/resources/faq.md) no longer mentions free credits for new accounts and says \"No login or credit card is required for basic testing.\" from the API Reference or Playground; the getting-started page goes from creating a key to \"Continue with paid usage\". The Terms of Use define \"Free Credit\" as credit \"provided by the Company for free via promotions, events, etc.\" and deduct free",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub"
@@ -3035,7 +3087,9 @@ const communityCatalog = {
       "reportedTerms": "Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only.",
       "termsSource": "Manifest Free LLM APIs",
       "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
-      "searchTerms": "CA Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only. command-a-plus-05-2026 command-a-03-2025 command-r-plus-08-2024 command-r-08-2024 command-r7b-12-2024 command-a-reasoning-08-2025 command-a-translate-08-2025 command-a-vision-07-2025 command-r7b-arabic-02-2025 c4ai-aya-expanse-32b c4ai-aya-vision-32b Command A, Aya, and embed models — 1,000 API calls/month. cohere [**Cohere**](https://dashboard.cohere.com) 🔁 Renews Free trial API key, limited to 1,000 API calls a month `https://api.cohere.ai/compatibility/v1` Trial keys are rate limited (e.g. 20 req/min on Chat) and not permitted for production or commercial purposes ✅ Free embeddings and rerank for RAG prototypes command-a-03-2025 command-r-plus-08-2024 command-r-08-2024 command-r7b-12-2024 embed-v4.0 rerank-v3.5"
+      "searchTerms": "CA Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only. command-a-plus-05-2026 command-a-03-2025 command-r-plus-08-2024 command-r-08-2024 command-r7b-12-2024 command-a-reasoning-08-2025 command-a-translate-08-2025 command-a-vision-07-2025 command-r7b-arabic-02-2025 c4ai-aya-expanse-32b c4ai-aya-vision-32b Command A, Aya, and embed models — 1,000 API calls/month. cohere [**Cohere**](https://dashboard.cohere.com) 🔁 Renews Free trial API key, limited to 1,000 API calls a month `https://api.cohere.ai/compatibility/v1` Trial keys are rate limited (e.g. 20 req/min on Chat) and not permitted for production or commercial purposes ✅ Free embeddings and rerank for RAG prototypes command-a-03-2025 command-r-plus-08-2024 command-r-08-2024 command-r7b-12-2024 embed-v4.0 rerank-v3.5",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "AxForge",
@@ -3125,7 +3179,9 @@ const communityCatalog = {
       "reportedTerms": "10,000 Neurons/day free, no credit card required. 60+ models available on the free tier.",
       "termsSource": "Manifest Free LLM APIs",
       "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
-      "searchTerms": "US 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. @cf/meta/llama-3.3-70b-instruct-fp8-fast @cf/meta/llama-4-scout-17b-16e-instruct @cf/openai/gpt-oss-120b @cf/google/gemma-4-26b-a4b-it @cf/zai-org/glm-4.7-flash @cf/mistralai/mistral-small-3.1-24b-instruct Edge AI inference — 10,000 neurons/day, 50+ models. cloudflare-workers-ai [**Cloudflare Workers AI**](https://dash.cloudflare.com/) 🔁 Renews 10,000 Neurons per day at no charge on the Workers Free plan `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` Resets daily at 00:00 UTC; above the free allocation you must upgrade to Workers Paid; standard limit 20 RPM ❔ Highest free daily volume for a real side project @cf/google/gemma-4-26b-a4b-it @cf/meta/llama-3.3-70b-instruct-fp8-fast @cf/mistralai/mistral-small-3.1-24b-instruct @cf/qwen/qwen2.5-coder-32b-instruct @cf/deepseek-ai/deepseek-r1-distill-qwen-32b Edge AI inference on Cloudflare's global network. 10,000 neurons/day free for text, audio, vision, and embeddings. llama-3.3-70b llama-3.1-8b deepseek-r1 whisper-large-v3 bge-large-en"
+      "searchTerms": "US 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. @cf/meta/llama-3.3-70b-instruct-fp8-fast @cf/meta/llama-4-scout-17b-16e-instruct @cf/openai/gpt-oss-120b @cf/google/gemma-4-26b-a4b-it @cf/zai-org/glm-4.7-flash @cf/mistralai/mistral-small-3.1-24b-instruct Edge AI inference — 10,000 neurons/day, 50+ models. cloudflare-workers-ai [**Cloudflare Workers AI**](https://dash.cloudflare.com/) 🔁 Renews 10,000 Neurons per day at no charge on the Workers Free plan `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` Resets daily at 00:00 UTC; above the free allocation you must upgrade to Workers Paid; standard limit 20 RPM ❔ Highest free daily volume for a real side project @cf/google/gemma-4-26b-a4b-it @cf/meta/llama-3.3-70b-instruct-fp8-fast @cf/mistralai/mistral-small-3.1-24b-instruct @cf/qwen/qwen2.5-coder-32b-instruct @cf/deepseek-ai/deepseek-r1-distill-qwen-32b Edge AI inference on Cloudflare's global network. 10,000 neurons/day free for text, audio, vision, and embeddings. llama-3.3-70b llama-3.1-8b deepseek-r1 whisper-large-v3 bge-large-en",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Gonka Broker",
@@ -3274,7 +3330,9 @@ const communityCatalog = {
       "reportedTerms": "Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.",
       "termsSource": "Manifest Free LLM APIs",
       "termsSourceUrl": "https://github.com/mnfst/awesome-free-llm-apis",
-      "searchTerms": "FR Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. Qwen3.5-397B-A17B gpt-oss-120b gpt-oss-20b Meta-Llama-3_3-70B-Instruct Qwen3.8-27B Qwen3.6-27B Qwen3.5-9B Qwen2.5-VL-72B-Instruct Mistral-Small-3.2-24B-Instruct-2506 EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier. ovhcloud-ai-endpoints EU-hosted, no-account access to open models Olala-v1.0-mini-7A1B Olala-v1.0-summarise Olala-v1.0-translate Qwen3Guard-Gen-8B Qwen3Guard-Gen-0.6B stable-diffusion-xl-base-v10 nvr-tts-de-de nvr-tts-es-es nvr-tts-it-it nvr-tts-en-us European sovereign AI endpoints with free tier. GDPR-compliant inference on OVHcloud infrastructure. mistral-7b llama-3-8b qwen-2-1.5b"
+      "searchTerms": "FR Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. Qwen3.5-397B-A17B gpt-oss-120b gpt-oss-20b Meta-Llama-3_3-70B-Instruct Qwen3.8-27B Qwen3.6-27B Qwen3.5-9B Qwen2.5-VL-72B-Instruct Mistral-Small-3.2-24B-Instruct-2506 EU-hosted free LLM APIs — GDPR compliant, no registration for anonymous tier. ovhcloud-ai-endpoints EU-hosted, no-account access to open models Olala-v1.0-mini-7A1B Olala-v1.0-summarise Olala-v1.0-translate Qwen3Guard-Gen-8B Qwen3Guard-Gen-0.6B stable-diffusion-xl-base-v10 nvr-tts-de-de nvr-tts-es-es nvr-tts-it-it nvr-tts-en-us European sovereign AI endpoints with free tier. GDPR-compliant inference on OVHcloud infrastructure. mistral-7b llama-3-8b qwen-2-1.5b",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Runcrate",
@@ -3723,7 +3781,9 @@ const communityCatalog = {
       "reportedTerms": "🟢 Always free · Free plan at $0 to test the models, no credit card · Throughput very limited; 2 parallel requests; free-plan request rate marked Variable",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://nlpcloud.com/pricing.html",
-      "searchTerms": "[**NLP Cloud**](https://nlpcloud.com/) 🟢 Always free Free plan at $0 to test the models, no credit card — Throughput very limited; 2 parallel requests; free-plan request rate marked Variable ✅ NLP tasks (NER, classification, summarization) on a $15 trial"
+      "searchTerms": "[**NLP Cloud**](https://nlpcloud.com/) 🟢 Always free Free plan at $0 to test the models, no credit card — Throughput very limited; 2 parallel requests; free-plan request rate marked Variable ✅ NLP tasks (NER, classification, summarization) on a $15 trial",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Nous Portal",
@@ -3944,6 +4004,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://docs.z.ai/guides/overview/pricing",
       "searchTerms": "[**Z.ai (Zhipu GLM) Flash models**](https://z.ai) 🟢 Always free Three models priced Free: GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash `https://api.z.ai/api/paas/v4/` Only these Flash models are free; others are paid (Limited-time Free applies to cached input storage only) ❔ Free Flash models with no trial clock glm-4.7-flash glm-4.5-flash glm-4.6v-flash",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "glm-4.7-flash",
         "glm-4.5-flash",
@@ -4061,6 +4123,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://www.ibm.com/products/watsonx-ai/pricing",
       "searchTerms": "[**IBM watsonx.ai (Lite plan)**](https://www.ibm.com/products/watsonx-ai/pricing) 🔁 Renews Free plan: up to 300,000 foundation model tokens per month — Free plan also lists up to 20 CUH per month; card requirement not stated on pricing page ❔ Governed enterprise inference with a monthly free quota ibm/granite-4-h-small meta-llama/llama-3-3-70b-instruct mistralai/mistral-small-3-1-24b-instruct-2503 openai/gpt-oss-120b",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "ibm/granite-4-h-small",
         "meta-llama/llama-3-3-70b-instruct",
@@ -4157,6 +4221,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://docs.meganova.ai/free-model-quota",
       "searchTerms": "[**MegaNova AI**](https://docs.meganova.ai/tiers) 🔁 Renews Tier 1 free registration: 50 free requests per day on selected models (Manta Mini, Manta Flash and others) — No credit card; free quota resets daily at 00:00 UTC; higher tiers need deposits or spend ✅ Daily free allowances on roleplay-tuned open models through an OpenAI-compatible API meganova-ai/manta-mini-1.0 meganova-ai/manta-flash-1.0 mistralai/Mistral-Small-3.2-24B-Instruct-2506 Steelskull/L3.3-MS-Nevoria-70b Sao10K/L3-70B-Euryale-v2.1 Sao10K/L3-8B-Stheno-v3.2 Qwen/Qwen3-Embedding-8B BAAI/bge-reranker-v2-m3",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "meganova-ai/manta-mini-1.0",
         "meganova-ai/manta-flash-1.0",
@@ -4190,7 +4256,9 @@ const communityCatalog = {
       "reportedTerms": "🔁 Renews · 100 free API calls per day with the free trial access token · Models marked free need purchase of any resource pack (FAQ Q1); trial token capped at 100 calls/day",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://moark.com/docs/FAQ",
-      "searchTerms": "[**Moark (Gitee AI)**](https://moark.com/docs/FAQ) 🔁 Renews 100 free API calls per day with the free trial access token `https://api.moark.com/v1` Models marked free need purchase of any resource pack (FAQ Q1); trial token capped at 100 calls/day ❔ Trying many open models (DeepSeek, Qwen, GLM) through one OpenAI-compatible API on a small daily allowance"
+      "searchTerms": "[**Moark (Gitee AI)**](https://moark.com/docs/FAQ) 🔁 Renews 100 free API calls per day with the free trial access token `https://api.moark.com/v1` Models marked free need purchase of any resource pack (FAQ Q1); trial token capped at 100 calls/day ❔ Trying many open models (DeepSeek, Qwen, GLM) through one OpenAI-compatible API on a small daily allowance",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "Munito AI",
@@ -4323,6 +4391,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://synap402.com/docs",
       "searchTerms": "[**Synap**](https://synap402.com) 🔁 Renews qwen3-coder-30b free: 100,000 tokens and 50 requests/day on day one, then 30,000 tokens and 25 requests/day `https://synap402.com/v1` Google or email sign-in; 10/min per key; resets 00:00 UTC; other models need credits; no card to start ✅ A no-card daily allowance on a coding model for Cline, Continue, Kilo Code or Claude Code qwen3-coder-30b",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "qwen3-coder-30b"
       ],
@@ -4394,6 +4464,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://vercel.com/docs/ai-gateway/pricing",
       "searchTerms": "[**Vercel AI Gateway**](https://vercel.com/ai-gateway) 🔁 Renews $5 of free AI Gateway credits per month on free tier eligible models `https://ai-gateway.vercel.sh/v1` Only a subset of models, with lower per-model rate limits; monthly free credit stops once you buy credits ✅ One key across many providers with a free monthly credit alibaba/qwen-3-14b amazon/nova-2-lite bytedance/seed-2.1-turbo callstack/apex cohere/command-a deepseek/deepseek-r1 elorian/glimpse google/gemini-2.5-flash",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "alibaba/qwen-3-14b",
         "amazon/nova-2-lite",
@@ -4537,7 +4609,9 @@ const communityCatalog = {
       "reportedTerms": "🎁 One-time · Trial plan includes EUR 5 in free starting credits · After the starting credits, an active plan from EUR 25/month is needed; standard rate limits",
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://berget.ai/en/pricing",
-      "searchTerms": "[**Berget AI**](https://berget.ai/) 🎁 One-time Trial plan includes EUR 5 in free starting credits `https://api.berget.ai` After the starting credits, an active plan from EUR 25/month is needed; standard rate limits ❔ EU-hosted open models with no prompt retention, tried with a €5 credit"
+      "searchTerms": "[**Berget AI**](https://berget.ai/) 🎁 One-time Trial plan includes EUR 5 in free starting credits `https://api.berget.ai` After the starting credits, an active plan from EUR 25/month is needed; standard rate limits ❔ EU-hosted open models with no prompt retention, tried with a €5 credit",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub"
     },
     {
       "name": "BF16",
@@ -4853,6 +4927,8 @@ const communityCatalog = {
       "termsSource": "Awesome Free AI · LLM",
       "termsSourceUrl": "https://regolo.ai/pricing/",
       "searchTerms": "[**Regolo.ai**](https://regolo.ai) 🎁 One-time 30-day free trial with up to 1M tokens per day on all Core models `https://api.regolo.ai/v1` No credit card required; lighter rate limits; then pay-as-you-go or subscription ✅ EU-hosted open models with zero data retention, for a month gpt-oss-120b gpt-oss-20b mistral-small-4-119b gemma4-31b qwen3.8-27b deepseek-v4.1-flash glm5.2 apertus-70b",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "models": [
         "gpt-oss-120b",
         "gpt-oss-20b",
@@ -5003,6 +5079,8 @@ const communityCatalog = {
       "reportedTerms": "$1 trial credit · 10 requests/min with no payment method or no credits; 6,000 RPM account-wide maximum once a payment method and active credits are on file · Fireworks uses prepaid credits. Its billing FAQ says that when the $1 credit runs out, an account without a payment method is suspended until one is added; with one, add credits (or enable Auto Reload) to continue. Request limits: 10 RPM with no payment method or no credits, 6,000 RPM account-wide maximum once a payment method and active credits are on file (account quotas page, read 2026-12-01). The terms (July 10, 2026, now a PDF linked from fireworks.ai/terms-of-service) grant use solely for personal use or internal business purposes.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Fast hosted open models to trial with $1 accounts/fireworks/models/deepseek-v4p1-flash accounts/fireworks/models/glm-5p3 accounts/fireworks/models/glm-5p3-flash accounts/fireworks/models/kimi-k3 accounts/fireworks/models/minimax-m3p1-flash"
     },
     {
@@ -5031,6 +5109,8 @@ const communityCatalog = {
       "reportedTerms": "New workspaces receive credits for testing and deployment; Baseten does not publish the amount or an expiry and has no separate free tier · Model APIs account defaults: Basic (unverified) 15 RPM / 100,000 TPM; Basic (verified) 120 RPM / 500,000 TPM; a model, service tier or organization configuration can set different limits; HTTP 429 when exceeded · Baseten's billing docs (read 2026-12-01): \"New workspaces receive credits for testing and deployment\" and \"Baseten doesn't offer a separate free tier or perpetual free plan\"; neither page gives an amount or expiration, and the current pricing page no longer mentions the credits. Without a payment method, models are deactivated when the credits run out. Model APIs are priced per token; dedicated deployments are priced by compute time.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free starter credits for evaluating hosted custom and open models deepseek-ai/DeepSeek-V4.1-Flash moonshotai/Kimi-K3 openai/gpt-oss-120b zai-org/GLM-5.3"
     },
     {
@@ -5059,6 +5139,8 @@ const communityCatalog = {
       "reportedTerms": "Typically 1,000,000 tokens per model for new users, Singapore region (International deployment scope) only; qwen-plus, qwen-flash and qwen-turbo no longer carry a free quota for new users · Per-model, account-level limits (International): e.g. qwen-plus 600 RPM / 1,000,000 TPM; qwen-flash 600 RPM / 5,000,000 TPM; qwen3.6-plus and qwen3.7-plus 15,000 RPM / 5,000,000 TPM. HTTP 429 when a limit is exceeded; HTTP 403 when the free quota is exhausted · Covers real-time inference only; excludes batch invocation, fine-tuning, model deployment, custom models, PAI-DSW and OSS fees. Account information must be completed before activation. One quota per account (shared with RAM users); re-registering does not grant a new one. Commercial terms: Model Studio Service Agreement (https://terms.alicdn.com/legal-agreement/terms/common_platform_service/20230728213935489/20230728213935489.html, effective 2026-09-02, read 2026-11-22) contemplates developing apps and providing services to others (§4.3.3) and tells users to evaluate carefully before external commercial use (§7.6); it prohibits only reselling the service and training competing products (§4.6), and its free-quota clauses (§3.2.3, §4.7) set",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Qwen models with a large free token quota (Singapore region) qwen4-max qwen3.8-max qwen3.7-max qwen3.7-plus"
     },
     {
@@ -5082,6 +5164,8 @@ const communityCatalog = {
       "reportedTerms": "$30/month recurring credit (Starter plan) · Starter: 250 containers + 10 GPU concurrency, 5 crons, 1-day log retention · Recurring monthly credit, not a one-time trial. Modal is serverless compute you deploy models on, not a hosted model API. A payment method on file is required to use Modal at all. Commercial terms: Modal Terms of Service (https://modal.com/legal/terms, effective May 2026, re-read 2026-11-27) authorize use «solely for Customer's internal business» (reselling direct access prohibited, §1.3), but Section 1.2 states «No-Fee Use» «may be subject to certain additional restrictions, limitations and differing terms» as specified in the corresponding «No-Fee Use Limitations», which Modal does not publish on modal.com; the pricing page (https://modal.com/pricing, read 2026-11-27) describes Starter ($0 + compute, $30/month free credits) as built for «small teams and independent developers» without granting or denying commercial use of the credit. No official sentence settles it, so commercial_ok remains null. The $30 Starter credit covers compute only: the pricing FAQ (read 2026-11-27) says free usage of Modal's own Model APIs is not part of the Starter plan, effective 2026",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Self-hosting open models on free monthly GPU credit"
     },
     {
@@ -5108,6 +5192,8 @@ const communityCatalog = {
       "reportedTerms": "Rate-limited free tier (applies when no payment method is linked) across the models listed in the Free Tier table · Free Tier: 20 RPM / 20 RPD / 200,000 TPD listed per model in the table (gpt-oss-120b, gemma-4-31B-it), enforcement scope not stated; Developer Tier (card required): 60 RPM / 12,000 RPD per model, 20M tokens per day across all models · Free Tier applies when no payment method is linked to the account. Commercial use: the SambaCloud end-user license agreement grants a non-exclusive license to use the Service and has no evaluation-only clause, but the rate-limits doc (https://docs.sambanova.ai/docs/en/models/rate-limits, read 2026-12-01) says all SambaCloud models are Preview models, «intended for evaluation purposes and developer experimentation only» and «should not be used in production environments»; as for other providers whose own pages restrict free use to evaluation (nvidia-nim, cohere), commercial_ok is false. The previously-listed \"$5 / 3 months\" trial could not be re-confirmed on official pages (2026-07-30). card_required is unconfirmed because SambaNova's own pages disagree (read 2026-12-01): the rate-limits doc (https://docs.sambanova.ai/docs/en/models/rate-",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Fast open models on a rate-limited free tier gpt-oss-120b gemma-4-31B-it"
     },
     {
@@ -5131,6 +5217,8 @@ const communityCatalog = {
       "reportedTerms": "Starter plan: $5 one-time credit (no card) — managed search stores (multimodal ingestion of PDF/image/doc/code, search with optional reranking); 3 stores, 100 queries/min · Starter plan: 100 queries/min and 6,000 uploads/min · Free credit is one-time and non-renewing; when it is used up, Mixedbread says to upgrade to the Scale plan ($20/month, returned as $20 of monthly credits, pay-as-you-go beyond that) to keep going. The standalone embedding and reranking API references (mxbai-embed-large-v1 and others) are no longer part of the current docs. Native REST API, not documented as OpenAI-compatible. No card required. Sources: https://www.mixedbread.com/pricing, https://www.mixedbread.com/docs/platform/billing and https://www.mixedbread.com/docs/models (read 2026-11-27)",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "No-card search credit (ingestion, search and rerank)"
     },
     {
@@ -5154,6 +5242,8 @@ const communityCatalog = {
       "reportedTerms": "$2 in free credits for new users who sign up with a business email, \"to explore the platform and test various models\" (the pages do not tie it to a specific API) · Per-organization REST rate limit counted in results per second (number not published; \"sits far above typical traffic\"); no hard concurrency limit (2-4 concurrent requests recommended) · The $2 requires signup with a business email; no credit card required. Commercial use of Outputs is allowed, subject to each model's licence (Partner Models are cleared for commercial use by Runware). Third-party provider models are subject to those providers' own rate limits.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Fast image models with a $2 no-card credit"
     },
     {
@@ -5184,6 +5274,8 @@ const communityCatalog = {
       "reportedTerms": "Starter base allowance: 5M embedding tokens/month per model (llama-text-embed-v2, multilingual-e5-large, pinecone-sparse-english-v0, text-embedding-3-small, text-embedding-3-large) and 500 rerank requests/month for bge-reranker-v2-m3; temporary promotions excluded · Starter: 5M embedding tokens/mo per model; 250K embedding tokens/min per model (passage); 500 rerank requests/mo and 60 rerank requests/min per model; 100 inference requests/s and 2,000/min per project · Base allowances only: the temporary embedding-token increase through 2026-12-31 is excluded. Monthly quotas are hard limits (429 on exhaustion). Pricing includes only bge-reranker-v2-m3 on Starter; the rate-limit docs also list pinecone-rerank-v0, so it is excluded from the sample. Phone, card and free-tier commercial permission are not stated on the official pages; an earlier no-card signup observation was not re-tested. Sources: https://www.pinecone.io/pricing/ and https://docs.pinecone.io/reference/api/database-limits/rate-limits (read 2026-11-27).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free embeddings + rerank for RAG (5M tokens/mo per model) llama-text-embed-v2 multilingual-e5-large pinecone-sparse-english-v0 text-embedding-3-small text-embedding-3-large bge-reranker-v2-m3"
     },
     {
@@ -5207,6 +5299,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan ($0/month): 3 GB cumulative storage and a \"Basic\" workload, usage capped at plan limits; the free tier includes Marengo 3.5 Embed and Analyze requests within the rate limits below · Free plan: Marengo 3.5 Embed video/audio 3,000 RPD, 25 RPM; embed text/image 3,000 RPD, 600 RPM; Analyze 1,000 RPD, 60 RPM · Marengo produces multimodal embeddings. No page read mentions OpenAI compatibility. On 2026-11-19 the pricing page did not list the Marengo/Pegasus free allowances or the 600 indexing minutes; its Free column shows 3 GB of storage and a \"Basic\" workload. Rate limits from https://docs.twelvelabs.io/docs/get-started/plans-and-billing/rate-limits/new-billing (2026-11-27); the earlier \"600 minutes of indexing\" figure is a per-hour duration limit, not a free total.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free multimodal (video/audio/image/text) embeddings"
     },
     {
@@ -5230,6 +5324,8 @@ const communityCatalog = {
       "reportedTerms": "25,000 conversions/month (Engine 1 & 2) plus 1,000 Engine 3 conversions/month; max 1 MB file, PDFs up to 3 pages · 500 requests per day per IP address · Free searchable-PDF output carries a watermark (raw text extraction is unrestricted); the free key needs only an email, no card. Commercial use permitted, with no uptime guarantee on the free plan (FAQ). Engine 1 is retired; calls to it are redirected to Engine 2 (OCR API page, 2026-12-01).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Classic free OCR (25k conversions/mo, no card)"
     },
     {
@@ -5253,6 +5349,8 @@ const communityCatalog = {
       "reportedTerms": "Pay-as-you-go: 10,000 free credits every month; Fast parsing uses 1 credit/page (up to 10,000 pages before add-ons). · Pay-as-you-go: 5 concurrent parse jobs; 1 project. · Pay-as-you-go overage: $1.50 per 1,000 credits. Parse tiers cost 1/3/10/25 credits per page (Fast/Cost-effective/Agentic/Agentic Plus); layout adds 3 credits/page and extraction is charged separately. Re-parsing cached files costs no credits.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free document parsing for RAG (~10k pages/mo)"
     },
     {
@@ -5276,6 +5374,8 @@ const communityCatalog = {
       "reportedTerms": "$50 in free credits on signup (one-time) across data-extraction / OCR workflows · Not published by the provider · One-time signup credit, not renewing (credits never expire); no credit card required to start. Paid plans start at $100/month afterwards.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Document extraction on a $50 no-card credit"
     },
     {
@@ -5299,6 +5399,8 @@ const communityCatalog = {
       "reportedTerms": "$5/month usage credits in every workspace (Free plan) for the Moondream vision model — caption, query (VQA), detect, point · 2 requests/sec on the free tier (10 req/sec with ≥$10 account balance); usage bounded by the $5/month credit · Last updated 2025-12-10. Commercial use of the free tier is unclear: §4.1 permits use for «internal business or personal purposes», while §4.2 prohibits «commercially exploit the Service or any portion of the Service». The terms do not explicitly clarify whether commercial use is permitted on the free tier.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Tiny vision model, OpenAI-compatible, monthly free credit"
     },
     {
@@ -5322,6 +5424,8 @@ const communityCatalog = {
       "reportedTerms": "$100 in free credits on signup (no payment card), valid for 12 months, one balance across Speech-to-Text, add-ons and Text-to-Speech; Text-to-Speech lists the first 1 million characters free · Free: 2 concurrent real-time sessions; Batch API: 10 new jobs/s and 50 job-status requests/s (bounded by the $100 credit) · One-time $100 credit grant, no card required; the pricing FAQ (read 2026-11-27) says \"Sign-up bonus, credit-pack credits and annual subscription credits last 12 months.\" On the free tier, API access pauses once the credits run out; to go beyond it, add a card and move to Pro (pay-as-you-go). Accounts created before 1 August 2026 received a one-time $25 transition credit. No data logging for model training by default. Terms of Service 3.1 licenses the Software to produce Integrated Products, 4.4 only bars reselling the Software as a standalone product, and 10.3 assigns to the customer all rights in the Transcripts; Free Usage (5.1) is part of the same terms, and no clause limits it to evaluation or non-commercial use. The pricing page (2026-11-19) confirms 2 concurrent real-time sessions on Free; the batch figures above are not on it.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "High-accuracy STT + TTS on a $100 no-card credit"
     },
     {
@@ -5345,6 +5449,8 @@ const communityCatalog = {
       "reportedTerms": "500K characters/month TTS for Simba 3.0 and 3.2, 333K for Simba 3.5 (hard cap; pauses until next month), catalog voices, streaming and SSML · Free: 3 concurrent requests, 1 request/s sustained (burst 10); hard monthly cap, no top-ups · Commercial use is allowed on the free tier. No credit card required. Free cannot top up and pauses when the monthly balance runs out. Voice cloning is on paid plans only. Rate limits from the API limits guide (https://docs.speechify.ai/build/guides/concepts/api-limits, as of 30 Sep 2026, read 2026-11-27).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free commercial TTS (500K chars/mo)"
     },
     {
@@ -5368,6 +5474,8 @@ const communityCatalog = {
       "reportedTerms": "250,000 characters TTS (~6 hours of audio) on the Free plan; the pricing page does not say whether the allowance is monthly · Free: 2 requests per second (the API docs, labelled Text-to-Speech API v7, list Free 2, Basic 8, Pro 32). Per-request size: /stream up to 1,000 characters, /speech up to 3,000, /synthesisTasks up to 500,000 · Commercial use allowed, but free-plan users must attribute Unreal Speech with a link when publishing audio. First-party REST endpoints.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Largest free TTS (250k chars, attribution)"
     },
     {
@@ -5397,6 +5505,8 @@ const communityCatalog = {
       "reportedTerms": "₹100 in free credits for verified users on signup, usable across any API including chat completion (Sarvam-105B) and speech (STT/TTS); credits never expire · Published Pay as you go limits: Sarvam-105B and sarvam-105b-conversations 60 req/min; gemma4, glm5.3, glm5.3-flash and deepseekv4.1-flash-1017 50 req/min. Speech to Text REST and realtime streaming, and Text to Speech REST, HTTP streaming and WebSocket, 150 req/min each. Signup-credit plan assignment is not explicitly stated. · One-time signup credit shared across all APIs; credits never expire. Sarvam-M has been deprecated (use Sarvam-105B). The commercial licensing page says the free credits are not limited to evaluation-only or non-commercial use and assigns Output (generated responses, including audio) to the user. Card/phone requirement not stated in the docs. The docs list limits per plan but do not explicitly assign signup-credit accounts to Pay as you go. India-focused provider (pricing in INR), strong Indic-language models. The five sampled serverless model IDs share the /v2 OpenAI-compatible endpoint. The model-specific documentation says sarvam-105b-conversations uses /v1 only, so it is excluded from this shared-end",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Indic-language chat + speech via one OpenAI-compatible key sarvam-105b glm5.3 glm5.3-flash gemma4 deepseekv4.1-flash-1017"
     },
     {
@@ -5420,6 +5530,8 @@ const communityCatalog = {
       "reportedTerms": "€50 signup credits valid for one year: approximately 312 async hours on Solaria-3, 185 async hours on Solaria-1, or 73 real-time hours at current rates · Free accounts (one-time €50 credit): 3 concurrent pre-recorded jobs and 1 live session. Paid Self-serve defaults: 25 async and 30 real-time concurrent requests · One-time grant that does not renew; prepaid model: top up once the credit is consumed. The pricing page lists 25 async and 30 real-time concurrent requests for the Self-serve plan that starts with the €50 credit, while the concurrency docs give free accounts 3 and 1. General Terms of Use (Gladia Inc, https://www.gladia.io/general-terms-of-use-gladia-inc, last updated 07/07/2025, read 2026-12-01) section 7 licenses Output solely for «internal, personal and commercial purposes», but conditions the licence on «payment of all applicable fees» and does not mention free credits or trials, so commercial use of the signup credit is unconfirmed. Card requirement not explicitly stated on the pricing page.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "High-accuracy async + real-time transcription to trial"
     },
     {
@@ -5443,6 +5555,8 @@ const communityCatalog = {
       "reportedTerms": "$50 of free usage every month across every Rime model; no credit card required; unused free usage does not roll over · $50/month usage allowance; concurrency limits apply, but the numeric limit for the current Free plan is unconfirmed · Free usage renews monthly; move to Flex to continue after the allowance runs out. Commercial use remains unconfirmed: the October 29, 2026 terms describe Free as evaluation and development and prohibit Caller audio, PHI and third-party personal data, despite pricing marketing real calls. Section 6.3 permits training on Free Plan Training Data, excluding Voice Recordings, natural-person voice audio and third-party personal data; its license survives termination and excludes submissions after upgrade. Paid-plan trials count as paid plans. The older August 22, 2025 privacy policy (https://www.rime.ai/privacy) says no training unless explicitly requested and agreed. The training policy remains unresolved; no fixed Free Plan Training Data retention is confirmed. Sources read 2026-12-01: https://www.rime.ai/pricing and https://www.rime.ai/terms.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Low-latency conversational TTS to prototype"
     },
     {
@@ -5471,6 +5585,8 @@ const communityCatalog = {
       "reportedTerms": "One-time TokenHub new-user trial (Hunyuan has moved to TokenHub): 1,000,000 free tokens for each language model and each multimodal-understanding model; each model's package can be claimed once per account and the quota applies at main-account level; the offer runs until 2026-12-31, after which Tencent says the arrangement may continue or be adjusted. The legacy Hunyuan free package (1,000,000 tokens shared across text/vision models plus 1,000,000 for Hunyuan-embedding) is no longer offered: the old platform stopped new purchases on 2026-06-30 · ChatCompletions (Tencent Cloud API): default 5 concurrent requests per account; GetEmbedding: 5 requests/second (both still marked pre-offline, expected 2026-12-21, on pages updated 2026-09-23 and re-read 2026-11-27). A limit of 20 requests/second for the other Hunyuan APIs is not stated on any official API page checked on 2026-10-15, so it is not confirmed · Tencent has moved Hunyuan to TokenHub, its model-service platform. Per Tencent's migration notice, the legacy platform stopped new purchases on 2026-06-30, and its console and APIs were due to close on 2026-09-30; the legacy ChatCompletions and GetEmbedding API pages (updated 2026-09-2",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Chinese-language LLM workloads via an OpenAI-compatible endpoint hy4 hy4-flash hy3 hunyuan-role-latest"
     },
     {
@@ -5494,6 +5610,8 @@ const communityCatalog = {
       "reportedTerms": "200M free tokens per model on current embedding models (voyage-4-large, voyage-4, voyage-4-lite, voyage-context-4, voyage-code-4) and on the rerankers rerank-3 and rerank-3-lite; voyage-multimodal-3.5 and voyage-multimodal-3 get 200M text tokens + 150B pixels; voyage-finance-2 and voyage-law-2 get 50M — the first tokens of each model are free for every account · No numeric limit published for accounts without a payment method. With a payment method (Tier 1, free tokens still apply), per model: voyage-4 / voyage-code-4 8M TPM, 2,000 RPM; voyage-4-large / voyage-context-4 3M TPM, 2,000 RPM; voyage-4-lite 16M TPM, 2,000 RPM; voyage-multimodal-3.5 2M TPM, 2,000 RPM; rerank-3 / rerank-2.5 2M TPM, 2,000 RPM; rerank-3-lite / rerank-2.5-lite 4M TPM, 2,000 RPM. HTTP 429 on exceed · The pricing page makes the first tokens of each listed model free for every account; no page says the allotment renews. Free tokens do not apply to Batch API usage or to older models (voyage-3.5, voyage-3-large, rerank-2.5 and others). On 2026-12-01 the pricing page agrees throughout that rerank-3 and rerank-3-lite get 200M free tokens, and voyage-code-2 is no longer listed with free tokens. The rate-limits page ",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Best-in-class embeddings and reranking with a large free allotment"
     },
     {
@@ -5517,6 +5635,8 @@ const communityCatalog = {
       "reportedTerms": "$25 in free credits on the On-demand plan ($50 with a work email); the docs do not say which component APIs (Parse, Rerank, Generate, LMUnit) the credits cover · Not published by the provider (Rerank requests capped at 400,000 tokens each) · One-time signup credit (does not renew); the instruction-following reranker is the standout free capability. Commercial use: the Terms of Use (https://contextual.ai/legal/terms-of-use, last updated August 26, 2025, read 2026-11-27) grant \"a non-exclusive, non-transferable, non-sublicensable, worldwide right to access and use the online services\" including \"the ability to create datastores and applications (\"Customer Applications\") and to make Customer Applications available to third parties\"; the grant names no plan and has no evaluation-only clause. The restriction on commercially exploiting the Services applies \"Except as expressly permitted hereunder\", which we read as covering resale of the Services themselves, not use in your own applications.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "A strong instruction-following reranker to try for free"
     },
     {
@@ -5540,6 +5660,8 @@ const communityCatalog = {
       "reportedTerms": "20,000 credits/month (~27 min of Sonic TTS or ~1h51 of Ink speech-to-text), plus a separate $1/month prepaid Managed Agents allowance · 2 concurrent TTS requests, 8 concurrent STT; 20,000 credits/month · Commercial use is NOT allowed on the free plan (the $5/mo Pro plan adds a commercial licence). Low-latency streaming voice over WebSocket/REST; own API (not OpenAI-shaped).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Low-latency streaming TTS + STT on a renewing monthly free quota"
     },
     {
@@ -5563,6 +5685,8 @@ const communityCatalog = {
       "reportedTerms": "App Free plan: 8,000 credits/month (~7 min, up to 500 characters per generation). API: the s2.1-pro-free TTS model is priced at $0 (pay-as-you-go API, no subscription); the docs no longer state an end date or fair-use limits · API: 5 concurrent requests (Starter tier, <$100 paid). App Free plan: 500 characters per generation, 8,000 credits/month · Free app plan is personal, non-commercial only (commercial use requires Premium). The $0 API model s2.1-pro-free is described as built for experimentation and prototyping, with no SLA, uptime or TTFA guarantees; requests may be used to improve model quality, and products with more than $1M ARR should contact Fish Audio first. No credit card required for the Free plan. On 2026-11-27 the pricing docs listed s2.1-pro-free at $0.00 per million UTF-8 bytes and stated no end date or fair-use limits.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free multilingual TTS with voice cloning for personal projects"
     },
     {
@@ -5586,6 +5710,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan: 5,000 credits one-time (no monthly renewal) across TTS, dubbing, speech and translation tools · API concurrency 1 on the Free plan; no request-rate limit published; bounded by the one-time 5,000-credit grant · Uses its own MARS voice models (not OpenAI-compatible). Free credits are a one-time grant, not monthly. The Free plan allows 500 characters per generation for text to speech and the API, and its videos are watermarked (https://www.camb.ai/pricing, read 2026-12-01). Card and commercial terms not stated on the pricing page.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Expressive multilingual TTS, STT and dubbing on one free quota"
     },
     {
@@ -5609,6 +5735,8 @@ const communityCatalog = {
       "reportedTerms": "Free credits equivalent to 5 hours of Reverb ASR (speech-to-text), usable across all Rev AI products · Bounded by the 5-hour credit grant · Free credits come with a free account. Section 2.1 limits use to internal business purposes during the applicable Order Term, while section 2.2(f) prohibits providing access as part of a service bureau or similar fee-for-service purpose. The terms do not say whether free credits constitute an Order, so commercial use of these credits is unconfirmed. Source: https://www.rev.com/legal/terms (updated October 14, 2026; read 2026-12-01).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "5 free hours of high-accuracy speech-to-text to evaluate"
     },
     {
@@ -5632,6 +5760,8 @@ const communityCatalog = {
       "reportedTerms": "$150 in free credit, one time, on the Personal plan (no card); documents then bill per page, from $0.002 (Fast) and $0.010 (Balanced) to $0.030 (VLM), audio $0.015/min · No public values for result size, request rate or concurrent jobs on the Transform API; one document per request, 100 MB per document (50 MB for MCP clients) · No credit card required. The $150 credit is one-time (\"Includes $150 in credit, one time.\"); balance can then be added from $50. The Transform page and its FAQ still say the first 10,000 pages are free (the FAQ says \"10,000 pages a month free\"), which the pricing page no longer states. Purpose-built to turn documents into clean, structured input for RAG/LLM pipelines. Commercial terms not stated on the pricing page.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Turning messy documents into LLM-ready structured data ($150 free credit to start)"
     },
     {
@@ -5655,6 +5785,8 @@ const communityCatalog = {
       "reportedTerms": "$5 of usage every month, shared across all APIs; unused monthly usage expires without rollover. Existing credits plans keep working as they do today until Nutrient offers a move to the new plans · $5/month shared API usage; Data Extraction Parse Text costs $1/1,000 pages, Structure $1.50, Understand $9 and Agentic $18; extraction adds $6/1,000 pages · No credit card required. Without a pay-as-you-go wallet, requests pause when monthly usage runs out and resume after it resets. Existing credits plans keep working as they do today; the pricing FAQ (read 2026-12-01) says Nutrient will tell their users when they can move to the new plans. The new dollar-denominated plan is not a stated increase to their quota. Formerly PSPDFKit. Extraction/OCR supports tables, key-value data and handwriting. Commercial-use eligibility remains unconfirmed.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Document data extraction with a genuinely renewing free monthly quota"
     },
     {
@@ -5678,6 +5810,8 @@ const communityCatalog = {
       "reportedTerms": "10 free production calls on the Remove Background API (one-time) plus 1,000 sandbox calls/month on the Image Editing API (watermarked) · 1,000 sandbox calls/month; 10 one-time production calls · The API pricing page says no card is needed, but the terms say a Free Account must provide a valid payment method at sign-up. Sandbox output is watermarked (for testing); the 10 production calls return clean output. Image editing/generation (AI backgrounds, relighting, shadows). The terms license Free Accounts for personal, non-commercial purposes only.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Programmatic background removal and AI image editing to prototype free"
     },
     {
@@ -5701,6 +5835,8 @@ const communityCatalog = {
       "reportedTerms": "Free developer API key via Poolside Platform for Poolside's Laguna coding models (current lineup: Laguna S 2.1, Laguna XS 2.1, Laguna M.1); which models and limits apply to the free key is not documented · Not published · Coding-focused models. Docs describe Poolside Platform as \"fast, free developer access\"; paid access with a larger context window is via OpenRouter. On 2026-11-24 Poolside Platform's own page said \"Poolside Platform inference will shut down on 31 October 2026. You can download our models from Hugging Face and host them yourself.\" (https://platform.poolside.ai); on 2026-11-26 that page served only a script-rendered shell; rendered in a browser on 2026-11-27 it still shows the same notice, so the shutdown date has passed. The docs still offer a free key (\"Looking for the fastest way to get a free Poolside API key? Choose Use Poolside Platform for free (recommended).\", https://docs.poolside.ai/get-started/log-in) and https://poolside.ai/models still says \"Free to use for a limited time\" (both read 2026-11-26). Whether free hosted access still works after 31 October 2026 could not be confirmed without an account (the docs and the shutdown notice disagree), so the entr",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free coding-focused LLMs behind an OpenAI-compatible key"
     },
     {
@@ -5724,6 +5860,8 @@ const communityCatalog = {
       "reportedTerms": "Free Forever plan: up to 100 documents/month with API access to 100+ document types; the Document to JSON structured extraction is not included on Free · 100 documents/month on the free plan · The pricing FAQ says the free plan starts with a 14-day trial, then up to 100 documents a month free, with no credit card. One document is one API request of up to 15 pages. The Free plan does not include Document to Markdown or Document to JSON. Proprietary OCR / document-intelligence REST API. On 2026-12-01 the two Veryfi pages still disagree on the Free plan quota: the pricing page (https://www.veryfi.com/pricing/) says \"Up to 100 docs / mo\", while the FAQ on API plans (https://faq.veryfi.com/en/articles/3743986-what-are-the-plans-prices-for-ocr-api) says \"Free plan includes 100 Documents in total\" under a \"0 to 100 (per month)\" heading.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Free-forever document OCR (100 docs/mo, no card)"
     },
     {
@@ -5747,6 +5885,8 @@ const communityCatalog = {
       "reportedTerms": "$50 in free credits on signup (no credit card) — speech-to-text; the console signup page gives $50 with a business email and $5 otherwise · Default for new accounts: 75 API requests/minute and 2,000/hour; 4 concurrent real-time ASR requests; OFF-LINE transcription up to 4 hours of audio per hour (queue of 10 jobs) · No credit card required to start — an explicit $50 platform credit on signup; afterwards cloud STT is billed at $0.00020/second of audio (6-second minimum per request). Commercial terms not stated on the pricing page. Native STT REST API. The former /pricing URL now redirects to /developers. Default limits confirmed on https://support.voicegain.ai/hc/en-us/articles/4411882926868-Rate-Limiting (read in a browser on 2026-11-20).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Largest no-card speech-to-text credit ($50)"
     },
     {
@@ -5770,6 +5910,8 @@ const communityCatalog = {
       "reportedTerms": "$10 in free credits with full access on Pay As You Go — TTS (Lightning v3.1), STT (Pulse) and voice agents; speech-to-speech (Hydra) is beta/request-access · Pay As You Go: 15 concurrent TTS streams, 100 TTS requests/min, 450M chars/month cap; 100 concurrent STT streams; 20 concurrent agent calls (bounded by the $10 credit) · $10 starting credit on Pay As You Go; the terms' Trial Services section says Smallest makes Trial Services available until usage meets the trial credit amount of $10. The models pricing page lists 15 concurrent TTS streams and 100 RPM for TTS APIs on Pay As You Go. The models table shows Voice Cloning 'No' for Pay As You Go although the TTS card advertises instant cloning. Terms of Service (effective 2026-10-21), section 9(j): «Use the Services, or any portion thereof, for any commercial purpose or for the benefit of any third party or in any manner not permitted by these Terms»; section 8(b): «You may not sell or share the Output with any third parties for commercial benefit or purposes». The Trial Services paragraph does not mention commercial use, so it does not exempt trial use. The same Terms describe the Services as letting you create AI agents that make",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Fast TTS + STT on a $10 credit"
     },
     {
@@ -5793,6 +5935,8 @@ const communityCatalog = {
       "reportedTerms": "$10 in free trial credits (once per email address) plus 20 concurrent calls included — voice-agent orchestration (STT + LLM + TTS) · 20 concurrent calls included per account (Pay-As-You-Go); more at $8 per concurrent call a month · $10 trial credit with full platform access, granted once per email address. A payment method is required only to buy phone numbers or use the service beyond the free trial. A voice-agent builder (orchestration), not a raw model API. Voice agents cost ~$0.07-$0.31/min after the credit. Terms of Service (updated 2026-10-25, https://www.retellai.com/terms-of-service) section 10.2 licenses the Service «for your personal or internal business purposes» and section 10.4 licenses AI-Generated Content «for Your personal or internal business purposes»; neither explicitly authorizes commercial use or mentions the $10 credit. Pricing page (https://www.retellai.com/pricing) advertises full platform access. Outbound calls need KYC verification, and the KYC docs say each person can verify only one account (read 2026-12-01).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Build a voice agent on a $10 no-card trial credit"
     },
     {
@@ -5816,6 +5960,8 @@ const communityCatalog = {
       "reportedTerms": "One-time credit for the hosted document AI API: $10 at signup plus $10 more after adding a card with a work email; $5 plus $5 with a personal email. The credit does not expire · Free: 25 requests/min and 25 concurrent requests (the limits docs and the pricing page agree) · The signup half of the credit needs no card; the second half requires adding one. Accounts created before the one-time credit keep their monthly usage allowance through 2026-11-30. The docs home page still says new accounts include $5 in free credits, which does not match the billing and pricing pages. Commercial permission for the hosted free credit remains unconfirmed; self-hosted model licence conditions are separate. The public pages do not say whether signup needs a phone. Sources: https://documentation.datalab.to/platform/billing, https://documentation.datalab.to/docs/common/limits and https://www.datalab.to/pricing (read 2026-11-27)",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Open-source-pedigree OCR (Marker/Surya) on a non-expiring free credit"
     },
     {
@@ -5850,6 +5996,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan with a default $100/month spending cap; each Forge plan includes an Inference allowance, but no Free amount is published (the pricing page shows \"Free credit for a limited time\" on the Pro plan, not on Free) · No RPM/TPM published; per-project and per-user concurrency limits (HTTP 429 when exceeded); default spending cap $100/month on the Free tier · W&B Inference is now documented as CoreWeave Forge Serverless Inference (docs.wandb.ai redirects to docs.coreweave.com; wandb.ai/site/pricing redirects to https://www.coreweave.com/forge-pricing). The $100/month figure is a default spending cap, not a stated free-credit amount. When the allowance runs out, Free accounts must activate pay-as-you-go on the Billing page or upgrade. The pricing page describes the Free plan as \"Designed for personal development of AI applications and models\" and lists \"$5/mo Free credit for a limited time\" only under Pro and \"Billed monthly\" under Free, so the Free amount is unclear. Available only from supported geographic locations. OpenAI-compatible endpoint at api.inference.wandb.ai/v1; API keys are created at forge.coreweave.com (read 2026-12-01).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Open-weight frontier models (DeepSeek, Llama, Qwen, GLM, GPT-OSS) behind one unified API with Weave tracing deepseek-ai/DeepSeek-V4.1-Flash deepseek-ai/DeepSeek-V4-Flash-0731 meta-llama/Llama-3.3-70B-Instruct meta-llama/Llama-3.1-8B-Instruct MiniMaxAI/MiniMax-M3 openai/gpt-oss-120b openai/gpt-oss-20b zai-org/GLM-5.2 google/gemma-4-31B-it nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B"
     },
     {
@@ -5878,6 +6026,8 @@ const communityCatalog = {
       "reportedTerms": "Free to use research showcase API — all Typhoon models at $0 · typhoon-v2.5-30b-a3b-instruct and typhoon-v2.1-12b-instruct: 5 requests/second, 200 requests/minute; typhoon-ocr: 2 requests/second, 20 requests/minute; typhoon-asr-realtime: 100 requests/minute · By SCB 10X, the venture arm of Siam Commercial Bank, focused on Thai-language models. The API models page lists typhoon-v2.5-30b-a3b-instruct, typhoon-v2.1-12b-instruct, typhoon-ocr and typhoon-asr-realtime; the hosted API is OpenAI-compatible. A research showcase API; the docs ask real production use to go through Together AI instead. Usage data is collected to improve the model; the terms give the user ownership of the Output. Sign up for a free API key on the Typhoon Playground (docs, read 2026-12-01).",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Thai-language LLMs, OCR and speech via an OpenAI-compatible research API typhoon-asr-realtime typhoon-ocr typhoon-v2.1-12b-instruct typhoon-v2.5-30b-a3b-instruct"
     },
     {
@@ -5910,6 +6060,8 @@ const communityCatalog = {
       "reportedTerms": "90-day free tier for new Google Cloud users: an API key and the express-mode Gemini models within free-tier quotas, no billing information · 10 requests/min each for gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite and gemini-2.5-flash-image; Gemini 3.x models listed as \"Dynamic\" · Formerly Vertex AI express mode; a different product from the Gemini API in AI Studio (google-gemini), with its own endpoint and key. Available only to developers with a @gmail.com Google Account who are new to Google Cloud; existing Google Cloud users, or enabling billing, remove the 90-day free tier. Not part of the Google Cloud Free Program. Uses the global aiplatform.googleapis.com endpoint with the key in the x-goog-api-key header; the express-mode page does not say it is OpenAI-compatible. Commercial-use terms for the free tier not stated. Express-mode overview (last updated 2026-11-24) read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying Gemini 2.5/3.x through Google Cloud without billing gemini-2.5-pro gemini-2.5-flash gemini-2.5-flash-lite gemini-2.5-flash-image gemini-3-flash-preview gemini-3.1-pro-preview gemini-3.1-flash-image gemini-3-pro-image"
     },
     {
@@ -5939,6 +6091,8 @@ const communityCatalog = {
       "reportedTerms": "One-time 100 million free tokens for every new account, shared across all Mercury models; no payment details required. The Mercury API is winding down and stops serving requests after 2026-12-28 · Free Tier: 1,000 requests, 1,000,000 input tokens and 100,000 output tokens per minute · Diffusion-based LLMs (Mercury 3, Mercury 2.5, Mercury 2, Mercury Edit 2 take text only; Mercury Decide on the Decisions endpoint also accepts images). The credit is shared across all models, not granted per model; add payment information to continue once it runs low. No official page states an expiry for the free tokens, but the Mercury API is winding down: it remains fully available through 2026-12-28; after that, API requests stop being served and access to the platform and its data ends. By default the terms let Inception use API submissions to train its models; this can be switched off with the 'Improve the model for everyone' setting. Quick start, models page, FAQ, rate-limit page, wind-down page and terms (effective 2025-09-01) read 2026-12-01.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Very fast diffusion LLMs for coding and agents, with a large one-time token grant mercury-3 mercury-decide mercury-2.5 mercury-2 mercury-edit-2"
     },
     {
@@ -5962,6 +6116,8 @@ const communityCatalog = {
       "reportedTerms": "Free (F0) tier, every month: 5 audio hours of real-time speech to text, 0.5 million neural text-to-speech characters and 5 audio hours of speech translation · F0: 1 concurrent real-time speech-to-text request; text to speech 20 transactions per 60 seconds; batch transcription and batch synthesis not available on F0 · Requires an Azure account: Azure asks for a phone number and a non-prepaid credit or debit card to verify identity (a temporary one-dollar hold may appear; free account customers are not charged). Azure lists Speech among its free services with no 12-month limit. Free speech-to-text hours are shared between Standard and Custom models, and batch is not supported on F0. F0 quotas cannot be raised. Not OpenAI-compatible (Speech SDK and REST APIs). The free account offer excludes sovereign clouds (US Government, Azure China, Azure Germany). Pricing page, free-account FAQ, quotas page and the speech-to-text and text-to-speech data-handling pages read 2026-12-01.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "A permanent monthly allowance of speech to text and neural text to speech from a major cloud"
     },
     {
@@ -5989,6 +6145,8 @@ const communityCatalog = {
       "reportedTerms": "First month free on the $5/month plan, which includes 10 million credits (about 30 hours of speech to text or 2 million characters of text to speech) · Not published; the terms allow a fair-use policy with rate limiting. Speech-to-text uploads up to 100 MB (1 GB by URL) · German provider (Lemon Fox GmbH); payments through Paddle. One account covers OpenAI-compatible speech to text (Whisper large-v3, 100+ languages, diarization), text to speech (OpenAI- and ElevenLabs-compatible), an LLM chat API (open-weight DeepSeek V4 Flash by default, also MiMo V2.5 Pro) and image generation; the site offers the free month on its APIs without saying which ones it covers. No public page says whether the free month needs a payment method. After the month the plan costs $5/month plus $0.50 per extra million credits. Processing in the EU is available at eu-api.lemonfox.ai for a 20% surcharge. The terms allow a fair-use policy that may rate-limit or restrict new users. Homepage, API docs, terms and data policy page read 2026-12-01.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Low-cost Whisper transcription and TTS, plus an OpenAI-compatible chat API, with a free first month whisper-large-v3 deepseek-v4-flash mimo-v2.5-pro"
     },
     {
@@ -6016,6 +6174,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan at $0/month with $1 in free credits refreshed every 4 weeks, usable on open models up to 7B parameters and on closed models (OpenAI, Anthropic, Google, Mistral, Cohere) at provider price plus 2% · Free plan: 1 concurrent request on open models, 10 requests/second on closed models · A model aggregator: open models run on Bytez serverless GPUs and are billed per second of inference (7B at $0.000072/second); closed models are passed through at the provider's price plus a 2% platform fee. Each $1 grant expires 4 weeks after it is issued, and larger open models (up to 120B) unlock only after buying credits. The OpenAI-compatible chat endpoint needs your own provider-key header for Cohere models. No public terms of service or privacy policy were found on bytez.com or docs.bytez.com, so commercial use and prompt handling are not recorded. Billing, OpenAI-compatible chat docs and pricing page read 2026-12-01; the $1 amount was read in the Markdown version of the billing docs (https://docs.bytez.com/model-api/docs/billing.md), because the text of the HTML page leaves out the dollar figures.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying many small open models and the big closed APIs behind one key, with a small credit that renews every 4 weeks Qwen/Qwen3-4B google/gemma-3-4b-it Qwen/Qwen2-Audio-7B-Instruct"
     },
     {
@@ -6039,6 +6199,8 @@ const communityCatalog = {
       "reportedTerms": "25 free credits for a new Developer Platform account created with Google sign-in (1 credit = $0.01, so about $0.25): for example 8 Stable Image Core images at 3 credits each, or 3 Stable Image Ultra images at 8 credits · 150 requests every 10 seconds; past that the API answers 429 and blocks for 60 seconds · The getting-started page ties the 25 credits to signing up with Google; it does not say whether a username-and-password account gets them. Credits are spent per call (e.g. SD 3.5 Large 6.5, Flash 2.5, Creative Upscaler 60) on image generation, editing, upscaling, 3D and Stable Audio; after that, credits cost $1 per 100. The terms say unused service credits, including promotional ones, expire one year after issuance unless otherwise specified. Commercial use of API outputs is allowed and you own the outputs; the terms forbid using outputs to train a model that competes with Stability. The Community License page (free below $1M annual revenue) is about self-hosting the models; it does not say the threshold applies to API outputs.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying Stable Image and Stable Diffusion 3.5 over an API with a small no-cost credit"
     },
     {
@@ -6066,6 +6228,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan at 0 yen per token for PLaMo 3.0 / 3.1 Prime and PLaMo 3.0 Fin Beta, available right after sign-up, with usage and rate limits · Free plan: 20 requests/min for plamo-3.0-prime and plamo-3.1-prime (Standard plan 100), counted per tenant; RPM is currently the only limit for these models, and TPM, RPD and TPD limits are added from 2027-02-01; plamo-3.0-fin-beta (trial version) is limited to 50 requests per user per 24 hours · Japanese-language LLMs from Preferred Networks, Inc. The terms (in Japanese) require users to be 18 or older and residents of Japan or Japanese corporations. On the Free plan, prompts and outputs are stored and used for training, ZDR does not apply, and personal information must not be entered; paid plans do not train on prompts. The docs call the API mostly compatible with the openai library. plamo-3.0-prime is discontinued on 2027-01-31 and switches to plamo-3.1-prime. The terms page renders only with JavaScript, so commercial use is not recorded as a flag here; the terms forbid using outputs to develop or train other models. English docs (pricing, limits, getting started, API reference) read 2026-12-01; the plan page and the terms render only with Ja",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Japanese-language chat and reasoning on a no-cost plan, for users in Japan plamo-3.1-prime plamo-3.0-prime plamo-3.0-fin-beta"
     },
     {
@@ -6095,6 +6259,8 @@ const communityCatalog = {
       "reportedTerms": "One-time $10 in free credits for new users, claimed after a temporary $1 card authorization hold; usable on the serverless open-model API · Rate limits may apply to requests, tokens or both (HTTP 429 when exceeded); no figures are published · EU provider (E3M d.o.o., Slovenia) running open models on its own GPUs in Slovenia. The card-setup credit must be claimed within 7 days of email verification and expires 14 days after it is granted unless you make a paid top-up; it is not available in every country or to every account, and only one account per person or organization is allowed. The terms say prompts and outputs are processed in memory and not stored, except a KV cache kept up to 7 days, and are not used for training. The terms let customers use output for lawful purposes but do not name commercial use. Landing page, LLM inference page, model list, pricing and terms (last updated 25 November 2026) read 2026-12-01; data-privacy page and privacy policy read 2026-11-25.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "EU-hosted open models (GLM, DeepSeek, Qwen, Gemma, gpt-oss) with no training on prompts, tried with a $10 credit zai-org/GLM-5.3 deepseek-ai/DeepSeek-V4.1-Flash-1017 zai-org/GLM-5.3-Flash google/gemma-4-31B-it openai/gpt-oss-120b"
     },
     {
@@ -6118,6 +6284,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan: 300 Netlify credits a month (hard limit, no top-up) shared across the platform; AI Gateway inference costs 180 credits per $1 of model usage, so at most about $1.67 of model usage a month if nothing else spends credits · Free plan: 90 credits per minute of AI Gateway usage across the team (about $0.50 of model usage a minute); input context limited to 200k tokens · A gateway inside Netlify's platform, not a standalone key: Netlify injects API keys and base URLs (OPENAI_API_KEY / OPENAI_BASE_URL and the Anthropic, Gemini and OpenRouter equivalents) into Netlify Functions and Edge Functions, and the Netlify CLI and Vite plugin support local development. A project must have had at least one production deploy before the gateway activates, and a production deploy itself costs 15 credits. The same 300 monthly credits also pay for deploys, compute, bandwidth and web requests; when they run out, Free projects wait for the next billing cycle. Models from Anthropic, OpenAI, Google Gemini, Meta and TypeSafe are served directly; others come through a partnership with OpenRouter and are routed only to providers with a Zero Data Retention policy. Netlify's pages do not name commercial",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Calling OpenAI, Anthropic, Gemini and OpenRouter models from a Netlify project without managing provider keys"
     },
     {
@@ -6148,6 +6316,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan: the models Requesty lists as free at $0 per token, 200 requests a day and 20 a minute per organization across all free models, with no credit card · New organizations: 200 requests/day and 20 requests/min across all free models combined; organizations that have paid: 1,000/day and 60/min · UK-based gateway (Requesty Ltd) routing to third-party model providers through one OpenAI-compatible endpoint; the free plan is any account that has not bought credits. The free model list changes (13 models from NVIDIA, Poolside, Google, Mistral and others on 2026-12-01), and the docs say free pricing may change with notice in the changelog. Requesty says it never trains on paid customers' data, but on the free plan it may train its routing and evaluation models on requests to models it labels Training Permitted Models, and those models' providers train on them too; such models are unsuitable for personal or confidential data. Prompt and output logging is on by default on self-serve plans, kept up to 30 days. The terms let Requesty require email, phone or identity verification for some features and do not say whether free-plan use may be commercial. They allow one account per individu",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "An OpenAI-compatible gateway with a daily free request quota and no card google/gemma-4-31b-it mistral/leanstral-1-5 novita/ling-3.1-flash nvidia/nemotron-3-super-120b-a12b nvidia/nemotron-3-ultra-550b-a55b poolside/laguna-m.1"
     },
     {
@@ -6174,6 +6344,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan: 1M input plus output tokens a day shared across GPT-6 Luna, DeepSeek V4.1 Flash and the Clef decision endpoint, at no per-token charge, after a $1 card verification that is refunded · Free core models: 10 requests/min and 250K tokens/min, 1M tokens/day shared, reset 00:00 UTC; HTTP 429 above a cap · US gateway (Experiential Labs, Y Combinator-backed) with one OpenAI-compatible key for about 1,000 models; models outside the free core set bill per token from credits, and the Free plan includes no credits. Free and promotional models need a verified card: a temporary $1 hold that is released, or a $1 charge credited to the balance. The catch is the data: the privacy policy says free plans are provided partly in exchange for including your content in its Data Licensing Program, under which the terms let it use free-plan prompts and outputs, after de-identification, to train AI models and to sell or license them to third parties. Storage of request content is on by default on free plans, and some free plans may show contextual ads. The terms say the service is mainly for business and commercial use. Pricing, billing docs, privacy policy and terms read 2026-12-01.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "A daily free token allowance on two fast chat models behind an OpenAI-compatible gateway deepseek-v4.1-flash gpt-6-luna"
     },
     {
@@ -6197,6 +6369,8 @@ const communityCatalog = {
       "reportedTerms": "Free usage limit every month: 4 million characters each of Standard and WaveNet voices, and 1 million characters each of Chirp 3: HD, Neural2, Polyglot (Preview) and Studio voices · Not published on the pricing page; Gemini-TTS models and Instant custom voice have no free usage · Billing must be enabled on the Google Cloud project: usage above the monthly free characters is charged automatically. The free usage applies per model tier (WaveNet and Standard are billed on the same SKU). Gemini-TTS models and Instant custom voice have no free usage limit (\"Not available\"). SSML tags except <mark> count as characters. Not OpenAI-compatible (Cloud Text-to-Speech REST and gRPC APIs, client libraries). Separate from the one-time $300 Google Cloud Free Trial credit. Pricing page, Google Cloud free page and REST reference read 2026-12-01; the phone and card checks rest on the pricing pages.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "A permanent monthly allowance of neural text to speech (WaveNet, Neural2, Chirp 3: HD) from a major cloud A permanent hour of speech to text a month from a major cloud A permanent monthly allowance of OCR, labelling and image analysis from a major cloud"
     },
     {
@@ -6223,6 +6397,8 @@ const communityCatalog = {
       "reportedTerms": "AWS Free Tier: $100 in credits at sign-up plus up to $100 more for exploring key services (up to $200 over 6 months); Amazon Bedrock is available on the Free plan · Not published for the Free plan; per-model token quotas apply per account and Region (bedrock-runtime and bedrock-mantle each have their own) · AWS-wide credit for new AWS customers, not a Bedrock-only allowance: it is shared with every other AWS service you use. The Free plan account closes 6 months after opening or when the credits run out, whichever comes first, and nothing is charged unless you convert to the Paid plan. AWS says a payment method is not required for most new customers but may ask for one to verify identity. The Free plan is limited to select services; Bedrock is listed as available on both plans, while Bedrock AgentCore is Paid-plan only. Which Bedrock models the Free plan can call is not stated per model. OpenAI-compatible Chat Completions and Responses APIs on the regional bedrock-runtime endpoint (/openai/v1), with a Bedrock API key or AWS credentials; GET /models is not implemented there. Commercial-use terms for the Free plan are not stated on these pages. AWS Free Tier page and FAQ, Bedrock Cha",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying Bedrock models through OpenAI-style Chat Completions on new-account AWS credit openai.gpt-oss-120b-1:0 openai.gpt-oss-20b-1:0"
     },
     {
@@ -6246,6 +6422,8 @@ const communityCatalog = {
       "reportedTerms": "$150 in free usage on the pay-as-you-go Standard plan (Parse, Extract, Split, Classify and Edit APIs); at list rates that is 150,000 pages of r-1 mini Parse or 15,000 pages of r-1 Parse · Standard plan: 500 concurrent pages on r-1 and 50 on r-1 mini (US; EU limits are half); limits are on concurrency, not per-second rate · \"Standard includes $150 of free usage, then list rates apply.\" List rates: $1 per 1,000 pages for r-1 mini Parse, $10 for r-1 Parse, $20 for Extract. No expiry or eligibility conditions are stated on the pricing page; a separate Startup Program and migration credits exist. Zero data retention is a Growth and Enterprise feature, not Standard. Not OpenAI-compatible (Reducto REST API and SDKs). Pricing page and docs read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Parsing and extracting structured data from PDFs, spreadsheets and scans on a generous sign-up credit"
     },
     {
@@ -6269,6 +6447,8 @@ const communityCatalog = {
       "reportedTerms": "Up to 40 million free tokens to start on Model APIs; the Free plan lists up to 30 credits ($1 = 1 credit) to start, usable for compute, inference and storage · Free plan: 15 requests/min and 120,000 tokens/min on Model APIs · The Model APIs docs say \"Users get up to 40 million free tokens to start\"; the pricing page lists \"Up to 30 credits to start\" on the Free plan, and the billing FAQ says free credits \"can be used for compute, inference, and storage\" and that Lightning AI may change grants or expiry at any time. How many tokens the credit buys depends on the model. Model APIs cover open and closed models (for example DeepSeek, GLM and OpenAI models) under one key; an OpenAI-compatible base URL https://lightning.ai/api/v1 is shown in the docs. The pricing page says no credit card is needed to start. Model APIs docs, pricing page and billing FAQ read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying many open and closed models under one key on a sign-up allowance"
     },
     {
@@ -6292,6 +6472,8 @@ const communityCatalog = {
       "reportedTerms": "$5 of free credit for every new account, usable on Nscale Serverless Inference (open-weight chat models such as GLM 5.3 and Qwen3.8) · Not published by the provider: Nscale says it does not enforce rate limits for serverless inference; usage is bounded by the credit balance · One-time sign-up credit: \"every new user can claim $5 of free credit to explore our models\", and the August 2026 getting-started post still says \"claim your $5 free credit\"; the docs quickstart words it more loosely (\"Early users may be eligible for free credits\"). No expiry is stated. A payment card is needed only to buy more credit. OpenAI-compatible Chat Completions, Responses and embeddings endpoints at https://inference.api.nscale.com/v1, plus an Anthropic-format Messages endpoint. Nscale says the serverless platform does not log or train on request or response content. UK-headquartered, with data centres in Norway, the UK and the US. Blog posts, quickstart, rate-limits FAQ and serverless models page read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying open-weight chat models through an OpenAI-compatible API on a small sign-up credit"
     },
     {
@@ -6320,6 +6502,8 @@ const communityCatalog = {
       "reportedTerms": "Free plan: 200 requests a month to Morph's coding-agent models (Fast Apply, WarpGrep and Compact); the plan table lists 250K credits a month (1 credit ≈ $0.00001) with low rate limits · Free plan: \"Low\" rate limits (no numbers published); 200 requests per month across Fast Apply, WarpGrep and Compact · The pricing page says \"Free tier: 200 requests/month\" and its FAQ says each API call to Fast Apply, WarpGrep or Compact counts against the free-tier 200/mo cap, after which per-token or plan-credit pricing applies; the subscription table lists the Free plan at $0 with 250K credits, and credits reset monthly. The free tier covers Morph's specialised models for coding agents (applying code edits, code search, context compaction), not its chat models (Kimi, GLM, DeepSeek), which are prepaid. Paid billing is prepaid: requests pause at $0 until you top up. Whether a card is needed for the free tier, and OpenAI compatibility, are not stated on the pricing page (the docs site could not be read from the checking environment). Operated by AutoInfra, Inc. (US). Pricing page (HTML and Markdown versions) read 2026-11-27.",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "free",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Fast code-edit merging and code search for coding agents on a small monthly allowance morph-v3-fast morph-v3-large morph-warp-grep-v2.1 morph-compactor"
     },
     {
@@ -6347,6 +6531,8 @@ const communityCatalog = {
       "reportedTerms": "One-time free inference quota for new BytePlus users: 500,000 tokens per model, counted separately for each model and shared across the primary account, for online pay-as-you-go inference on ModelArk's Seed, DeepSeek, GLM and other models · Not stated for the free quota; the model list gives each model's general limits (for example 500 requests/min and 1,000K tokens/min for dola-seed-2-1-turbo-260628, 30K requests/min and 1,500K tokens/min for seed-2-0-lite-260428) · International model API of BytePlus (its pages are signed BytePlus Pte Ltd); its model list names ByteDance as the provider of the Seed models.The free quota offsets only online inference billed per token: not batch inference, plugins, knowledge bases or context-cache storage. It is shared between a base model and the models fine-tuned from it, and once it is used up calls fail until you activate that model's paid service. An account that has not yet activated model services can turn on Free Tokens Only mode, which pauses the service when the free tokens are nearly gone (HTTP 429) instead of billing; once turned off it cannot be turned back on, and the mode covers identity-verified personal and enterprise accounts. The",
       "termsSource": "Free LLM API Hub",
       "termsSourceUrl": "https://github.com/pacocartones/free-llm-api-hub",
+      "accessClaim": "trial",
+      "accessClaimSource": "Free LLM API Hub",
       "searchTerms": "Trying ByteDance's Seed models and other hosted open models through an OpenAI-compatible API without being billed dola-seed-2-1-turbo-260628 seed-2-0-lite-260428 seed-2-0-mini-260428"
     },
     {
@@ -6408,7 +6594,7 @@ const communityCatalog = {
   ],
   "changes": [
     {
-      "at": "2026-12-19T22:59:02.996Z",
+      "at": "2026-12-19T22:59:40.474Z",
       "added": [
         {
           "name": "Fireworks AI",
@@ -7122,8 +7308,8 @@ const communityCatalog = {
     }
   ],
   "discovery": {
-    "lastSuccess": "2026-12-19T22:59:02.996Z",
-    "attemptedAt": "2026-12-19T22:59:02.996Z",
+    "lastSuccess": "2026-12-19T23:01:01.860Z",
+    "attemptedAt": "2026-12-19T23:01:01.860Z",
     "successful": 2,
     "queries": 2
   }
