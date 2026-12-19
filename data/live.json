@@ -1,0 +1,1013 @@
+{
+  "updatedAt": "2026-12-19T16:24:52.453Z",
+  "sources": [
+    "примеры из запроса",
+    "https://github.com/wynx1123/ai-welfare-hub"
+  ],
+  "checks": {
+    "method": "GET /v1/models без API-ключа; затем GET главной страницы",
+    "timeoutSeconds": 9
+  },
+  "sites": [
+    {
+      "name": "星驰 API / Xingchi API",
+      "homepage": "https://xingchiapi.com/",
+      "domain": "xingchiapi.com",
+      "source": "example",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.241Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.488Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "DuduPlus API",
+      "homepage": "https://api.duduplus.cv/",
+      "domain": "api.duduplus.cv",
+      "source": "example",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.478Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Rubk AI",
+      "homepage": "https://rubk.ai/",
+      "domain": "rubk.ai",
+      "source": "example",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "models",
+        "httpStatus": 200,
+        "modelCount": 2,
+        "modelNames": [
+          "gemini-4-carbon",
+          "gpt-6.3-astra"
+        ],
+        "checkedAt": "2026-12-19T16:24:33.775Z",
+        "detail": "Список моделей доступен без API-ключа"
+      }
+    },
+    {
+      "name": "A6API",
+      "homepage": "https://a6api.cc/",
+      "domain": "a6api.cc",
+      "source": "example",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.924Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "AgentRouter",
+      "homepage": "https://agentrouter.org/",
+      "domain": "agentrouter.org",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.878Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Matrix",
+      "homepage": "https://matrix.mzsjai.com/",
+      "domain": "matrix.mzsjai.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.905Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "肖恩Ai",
+      "homepage": "https://free.supxh.xin/",
+      "domain": "free.supxh.xin",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:33.929Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "SeekAI",
+      "homepage": "https://seekai.cc/",
+      "domain": "seekai.cc",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "httpStatus": 526,
+        "checkedAt": "2026-12-19T16:24:33.243Z",
+        "detail": "Сайт вернул HTTP 526"
+      },
+      "api": {
+        "state": "offline",
+        "httpStatus": 526,
+        "checkedAt": "2026-12-19T16:24:33.705Z",
+        "detail": "API вернул HTTP 526"
+      }
+    },
+    {
+      "name": "NOFX",
+      "homepage": "https://nofx.one/",
+      "domain": "nofx.one",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 307,
+        "checkedAt": "2026-12-19T16:24:33.693Z",
+        "detail": "Главная страница: HTTP 307"
+      },
+      "api": {
+        "state": "reachable",
+        "httpStatus": 307,
+        "checkedAt": "2026-12-19T16:24:33.795Z",
+        "detail": "API ответил, формат списка моделей не распознан"
+      }
+    },
+    {
+      "name": "维云",
+      "homepage": "https://vsllm.com/",
+      "domain": "vsllm.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:33.716Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:34.143Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "DoCode",
+      "homepage": "https://docode.cc/",
+      "domain": "docode.cc",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.037Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:34.569Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "TrueSOTA",
+      "homepage": "https://true-sota.com/",
+      "domain": "true-sota.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.099Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:34.499Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "幻城网安",
+      "homepage": "https://api.hcnsec.cn/",
+      "domain": "api.hcnsec.cn",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:34.218Z",
+        "detail": "Истекло время ожидания"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:43.303Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Vyce AI",
+      "homepage": "https://vyceai.com/",
+      "domain": "vyceai.com",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:34.364Z",
+        "detail": "Истекло время ожидания"
+      },
+      "api": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:43.410Z",
+        "detail": "API не ответил за 9 секунд"
+      }
+    },
+    {
+      "name": "ChatAnywhere",
+      "homepage": "https://chatanywhere.tech/",
+      "domain": "chatanywhere.tech",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.426Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "unsupported",
+        "httpStatus": 404,
+        "checkedAt": "2026-12-19T16:24:36.386Z",
+        "detail": "Эндпоинт /v1/models не подтверждён"
+      }
+    },
+    {
+      "name": "Long的AI",
+      "homepage": "https://aaawinn.xyz/",
+      "domain": "aaawinn.xyz",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.500Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:35.018Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "LiveLove AI",
+      "homepage": "https://livelove.dev/",
+      "domain": "livelove.dev",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "httpStatus": 525,
+        "checkedAt": "2026-12-19T16:24:34.502Z",
+        "detail": "Сайт вернул HTTP 525"
+      },
+      "api": {
+        "state": "offline",
+        "httpStatus": 525,
+        "checkedAt": "2026-12-19T16:24:36.008Z",
+        "detail": "API вернул HTTP 525"
+      }
+    },
+    {
+      "name": "Tokeness",
+      "homepage": "https://tokeness.ai/",
+      "domain": "tokeness.ai",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.529Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:36.500Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "星见雅 API",
+      "homepage": "https://new.xinjianya.top/",
+      "domain": "new.xinjianya.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:34.841Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:35.775Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "白嫖福利站",
+      "homepage": "https://ai.baipiao.co/",
+      "domain": "ai.baipiao.co",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:35.177Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:35.776Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "DeadlySignal API",
+      "homepage": "https://myapi.creitingameplays.com/",
+      "domain": "myapi.creitingameplays.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:35.532Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:35.936Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Future Hub",
+      "homepage": "https://api.futureppo.top/",
+      "domain": "api.futureppo.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:36.312Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:36.853Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Liminality",
+      "homepage": "https://beizhi.dedyn.io/",
+      "domain": "beizhi.dedyn.io",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:36.341Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:36.842Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "初叶 Furry API",
+      "homepage": "https://ai.chuyel.top/",
+      "domain": "ai.chuyel.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:36.370Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.248Z",
+        "detail": "API ответил, формат списка моделей не распознан"
+      }
+    },
+    {
+      "name": "KiosAPI",
+      "homepage": "https://kiosapi.com/",
+      "domain": "kiosapi.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:36.958Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:37.537Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "君の公益",
+      "homepage": "https://muyuan.do/",
+      "domain": "muyuan.do",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "httpStatus": 466,
+        "checkedAt": "2026-12-19T16:24:37.033Z",
+        "detail": "Сайт вернул HTTP 466"
+      },
+      "api": {
+        "state": "unsupported",
+        "httpStatus": 466,
+        "checkedAt": "2026-12-19T16:24:37.228Z",
+        "detail": "Эндпоинт вернул HTTP 466"
+      }
+    },
+    {
+      "name": "S3AI API",
+      "homepage": "https://ai.furry.vg/",
+      "domain": "ai.furry.vg",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 301,
+        "checkedAt": "2026-12-19T16:24:37.122Z",
+        "detail": "Главная страница: HTTP 301"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:37.994Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "免费 ChatGPT API",
+      "homepage": "https://free.v36.cm/",
+      "domain": "free.v36.cm",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:37.333Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:37.850Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "bmapi 公益站",
+      "homepage": "https://bmapi.020212.xyz/",
+      "domain": "bmapi.020212.xyz",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:37.386Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:38.043Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Grox",
+      "homepage": "https://www.mcgrox.top/",
+      "domain": "mcgrox.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:37.779Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:37.973Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "启源星",
+      "homepage": "https://chuan.sylu.cc/",
+      "domain": "chuan.sylu.cc",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:38.361Z",
+        "detail": "Не удалось установить соединение"
+      },
+      "api": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:38.396Z",
+        "detail": "Не удалось проверить API /v1/models"
+      }
+    },
+    {
+      "name": "黑与白公益站",
+      "homepage": "https://ai.hybgzs.com/",
+      "domain": "ai.hybgzs.com",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:24:38.377Z",
+        "detail": "Сайт вернул HTTP 403"
+      },
+      "api": {
+        "state": "limited",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:24:38.504Z",
+        "detail": "Доступ ограничен; причина не подтверждена"
+      }
+    },
+    {
+      "name": "小欢公益站",
+      "homepage": "https://free-llm.cups.moe/",
+      "domain": "free-llm.cups.moe",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.397Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:38.501Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Lunora API",
+      "homepage": "https://www.uselunora.com/",
+      "domain": "uselunora.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.588Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:39.339Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "橘子API",
+      "homepage": "https://api.juziai.cc/",
+      "domain": "api.juziai.cc",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.594Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:39.272Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "薄荷公益站",
+      "homepage": "https://x666.me/",
+      "domain": "x666.me",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.624Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:38.745Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "88888 AI",
+      "homepage": "https://88888.qzz.io/",
+      "domain": "88888.qzz.io",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.630Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "unsupported",
+        "httpStatus": 404,
+        "checkedAt": "2026-12-19T16:24:39.056Z",
+        "detail": "Эндпоинт /v1/models не подтверждён"
+      }
+    },
+    {
+      "name": "ShareLLM",
+      "homepage": "https://sharellm.net/",
+      "domain": "sharellm.net",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.858Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:39.487Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Ultra Router",
+      "homepage": "https://ultrarouter.org/",
+      "domain": "ultrarouter.org",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:38.921Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:39.427Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "熊猫API",
+      "homepage": "https://api520.pro/",
+      "domain": "api520.pro",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:39.470Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:40.417Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "DGB 公益站",
+      "homepage": "https://freeapi.dgbmc.top/",
+      "domain": "freeapi.dgbmc.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:39.564Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:40.820Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "V-API 公益站",
+      "homepage": "https://v-api.de5.net/",
+      "domain": "v-api.de5.net",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:39.634Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:40.207Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "聚合 API（aiyiwei）",
+      "homepage": "https://aiyiwei.vip/",
+      "domain": "aiyiwei.vip",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:39.840Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:40.540Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "api456 公益站",
+      "homepage": "https://api456.me/",
+      "domain": "api456.me",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:39.947Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:40.138Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "露娜",
+      "homepage": "https://freeapi.site/",
+      "domain": "freeapi.site",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "httpStatus": 403,
+        "checkedAt": "2026-12-19T16:24:40.047Z",
+        "detail": "Сайт вернул HTTP 403"
+      },
+      "api": {
+        "state": "unsupported",
+        "httpStatus": 404,
+        "checkedAt": "2026-12-19T16:24:40.462Z",
+        "detail": "Эндпоинт /v1/models не подтверждён"
+      }
+    },
+    {
+      "name": "词元枢阁 Token Nexus",
+      "homepage": "https://api.aisz.mom/",
+      "domain": "api.aisz.mom",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:40.676Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:41.396Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "cheap",
+      "homepage": "https://api.cheapcodex.online/",
+      "domain": "api.cheapcodex.online",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:40.735Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:41.281Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "HLOOL API",
+      "homepage": "https://api.hlool.top/",
+      "domain": "api.hlool.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:40.874Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:41.107Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Huainova",
+      "homepage": "https://ai.huaibao.top/",
+      "domain": "ai.huaibao.top",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:41.112Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:41.724Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "Moyuu AI 公益站",
+      "homepage": "https://moyuu.cc/",
+      "domain": "moyuu.cc",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:41.152Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:41.926Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "GGBOOM 公益站",
+      "homepage": "https://ai.qaq.al/",
+      "domain": "ai.qaq.al",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:41.815Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:42.216Z",
+        "detail": "API требует API-ключ"
+      }
+    },
+    {
+      "name": "NovAI",
+      "homepage": "https://aiapi-pro.com/",
+      "domain": "aiapi-pro.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:41.858Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "models",
+        "httpStatus": 200,
+        "modelCount": 119,
+        "modelNames": [
+          "glm-4.6v-flash",
+          "glm-4.7-flash",
+          "glm-4.1v-thinking-flash"
+        ],
+        "checkedAt": "2026-12-19T16:24:42.711Z",
+        "detail": "Список моделей доступен без API-ключа"
+      }
+    },
+    {
+      "name": "Impact Relay",
+      "homepage": "https://impact-relay.com/",
+      "domain": "impact-relay.com",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:42.062Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "models",
+        "httpStatus": 200,
+        "modelCount": 48,
+        "modelNames": [
+          "gpt-6.2-sol",
+          "gpt-6.3-astra",
+          "gpt-6.2-astra"
+        ],
+        "checkedAt": "2026-12-19T16:24:42.145Z",
+        "detail": "Список моделей доступен без API-ключа"
+      }
+    },
+    {
+      "name": "星河AI-key",
+      "homepage": "https://key.x-dun.com/",
+      "domain": "key.x-dun.com",
+      "source": "community",
+      "home": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:42.103Z",
+        "detail": "Не удалось установить соединение"
+      },
+      "api": {
+        "state": "offline",
+        "checkedAt": "2026-12-19T16:24:42.488Z",
+        "detail": "Не удалось проверить API /v1/models"
+      }
+    },
+    {
+      "name": "YisamaAPI",
+      "homepage": "https://api.yisama.asia/",
+      "domain": "api.yisama.asia",
+      "source": "community",
+      "home": {
+        "state": "reachable",
+        "httpStatus": 200,
+        "checkedAt": "2026-12-19T16:24:42.163Z",
+        "detail": "Главная страница: HTTP 200"
+      },
+      "api": {
+        "state": "auth",
+        "httpStatus": 401,
+        "checkedAt": "2026-12-19T16:24:42.866Z",
+        "detail": "API требует API-ключ"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+name: Предложить AI API
+description: Добавить публичный адрес AI API в каталог
+title: "Добавить API: "
+labels: ["site-submission"]
+body:
+  - type: input
+    id: homepage
+    attributes:
+      label: Ссылка на главную страницу
+      description: Вставьте публичный HTTPS-адрес площадки.
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Что известно о площадке?
+      description: Например, дата последней проверки или публичная документация API.
+    validations:
+      required: false
