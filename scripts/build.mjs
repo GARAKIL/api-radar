@@ -15,10 +15,18 @@ const revisions=new Map();
 for(const file of files.filter(f=>/\.(js|css)$/.test(f))){
   revisions.set(file,createHash("sha256").update(await readFile(new URL(file,root))).digest("hex").slice(0,12));
 }
-for(const page of files.filter(f=>f.endsWith(".html"))){
+const pages=files.filter(f=>f.endsWith(".html"));
+const pageRevisions=new Map();
+for(const page of pages){
+  pageRevisions.set(page,createHash("sha256").update(await readFile(new URL(page,root))).update(JSON.stringify([...revisions])).digest("hex").slice(0,12));
+}
+for(const page of pages){
   let html=await readFile(new URL(page,root),"utf8");
   for(const [file,hash] of revisions){
     html=html.replaceAll('"'+file+'"','"'+file+'?v='+hash+'"');
+  }
+  for(const [target,hash] of pageRevisions){
+    html=html.replaceAll('href="'+target+'"','href="'+target+'?v='+hash+'"');
   }
   await writeFile(new URL("dist/"+page,root),html);
 }
