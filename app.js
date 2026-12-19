@@ -51,18 +51,24 @@ function logo(p){
   box.append(img);return box;
 }function entry(p,withNote=false){
   const n=el("article","entry");
-  const identity=el("div","entry-identity"),id=el("div","provider-id"),name=el("div","provider-name");
-  name.append(el("h3","",p.name),el("span","type",p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
-  id.append(logo(p),name);identity.append(id,el("p","source-date",p.reviewed?"Документация: "+p.reviewed:"Условия не сверены"));
-  const description=el("div","entry-description");
-  description.append(el("p","summary",p.summary));
+  const top=el("div","entry-top"),id=el("div","provider-id");
+  id.append(logo(p),el("span","type",p.source||p.region==="community"?"Сообщество · без сверки":p.type==="unknown"?types[p.type]:types[p.type]+" · по документации"));
+  const save=button(saved.has(p.name)?"★":"☆",()=>{
+    if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
+  },saved.has(p.name));
+  save.classList.add("save-button");
+  save.setAttribute("aria-label",saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное");
+  save.title=saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное";
+  top.append(id,save);
+  n.append(top,el("h3","",p.name),el("p","summary",p.summary));
   const facts=el("div","facts");
-  facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));description.append(facts);
-  if(p.offer)description.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
-  if(p.reportedTerms&&!p.reviewed)description.append(el("p","model-list","По стороннему каталогу · "+p.reportedTerms.slice(0,180)+(p.reportedTerms.length>180?"…":"")));
-  if(p.models?.length)description.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
-  const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(p.tags.length)description.append(tags);
-  n.append(identity,description);
+  facts.append(el("span","fact-label","Лимит"),el("strong","",p.limit));
+  n.append(facts);
+  n.append(el("p","source-date",p.reviewed?"Документация: "+p.reviewed:"Условия не сверены"));
+  if(p.offer)n.append(el("p","model-list","Условия по документации · "+p.offer.checked+(p.offer.rows.length?" · "+p.offer.rows.length+" моделей/маршрутов":"")));
+  if(p.reportedTerms&&!p.reviewed)n.append(el("p","model-list","По стороннему каталогу · "+p.reportedTerms.slice(0,180)+(p.reportedTerms.length>180?"…":"")));
+  if(p.models?.length)n.append(el("p","model-list","Заявленные модели: "+p.models.slice(0,3).join(" · ")+(p.models.length>3?" и ещё "+(p.models.length-3):"")));
+  const tags=el("div","tags");p.tags.forEach(t=>tags.append(el("span","",t)));if(!p.tags.length)tags.append(el("span","","Возможности не указаны"));n.append(tags);
   if(withNote){
     const label=el("label","","Личная заметка"),input=el("textarea");
     input.value=typeof notes[p.name]==="string"?notes[p.name]:"";input.maxLength=2000;
@@ -73,16 +79,9 @@ function logo(p){
     if(compared.has(p.name))compared.delete(p.name);else if(compared.size<3)compared.add(p.name);changed();
   },compared.has(p.name));
   cmp.disabled=compared.size>=3&&!compared.has(p.name);
-  const save=button(saved.has(p.name)?"★":"☆",()=>{
-    if(saved.has(p.name))saved.delete(p.name);else saved.add(p.name);changed();
-  },saved.has(p.name));
-  save.classList.add("save-button");
-  save.setAttribute("aria-label",saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное");
-  save.title=saved.has(p.name)?"Убрать из избранного":"Сохранить в избранное";
-  actions.append(button("Подробнее",()=>detail(p)),cmp,save);n.append(actions);
+  actions.append(button("Подробнее →",()=>detail(p)),cmp);n.append(actions);
   return n;
 }
-
 function detail(p){
   const n=$("#detail-content");
   const heading=el("h2","",p.name);heading.id="detail-title";
