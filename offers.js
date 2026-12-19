@@ -21,8 +21,8 @@ const documentedOffers={
     ]
   },
   "OpenRouter":{
-    checked:"2026-12-19",source:"https://openrouter.ai/openrouter/free",
-    note:"Бесплатный маршрутизатор выбирает модель автоматически. Список доступных моделей меняется.",
+    checked:"2026-12-19",source:"https://openrouter.ai/collections/free-models/",
+    note:"Маршрутизатор выбирает бесплатную модель автоматически. OpenRouter указывает для бесплатных вариантов 20 запросов/мин и 50/день без пополнения. Лимит аккаунта может отличаться.",
     rows:[["openrouter/free","Маршрутизатор","Нулевая цена входных и выходных токенов"]]
   },
   "ModelScope 魔搭":{
