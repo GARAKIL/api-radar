@@ -84,3 +84,29 @@ documentedOffers["OpenCode Console"]={checked:"2026-12-19",source:"https://openc
 documentedOffers["AI Horde"]={checked:"2026-12-19",source:"https://oai.aihorde.net/docs",note:"Добровольная сеть. Список моделей и время ожидания меняются.",rows:[]};
 documentedOffers["Cerebras Inference"]={checked:"2026-12-19",source:"https://inference-docs.cerebras.ai/support/rate-limits",note:"Пробные $5 действуют 30 дней после добавления проверенного платёжного метода.",rows:[]};
 quotaOffers.push({provider:"Cerebras Inference",kind:"trial",amount:5,unit:"usd",period:"30days",scope:"Free Trial",source:"https://inference-docs.cerebras.ai/console/account-billing",note:"Требуется проверенный платёжный метод. Кредиты сгорают через 30 дней."});
+
+documentedOffers["Voyage AI"]={
+  checked:"2026-12-19",source:"https://docs.voyageai.com/docs/pricing",
+  note:"Начальные бесплатные токены предоставляются на аккаунт. После их исчерпания действует платный тариф.",
+  rows:[
+    ["voyage-4","Эмбеддинги","Первые 200 млн токенов"],
+    ["voyage-4-lite","Эмбеддинги","Первые 200 млн токенов"],
+    ["voyage-4-large","Эмбеддинги","Первые 200 млн токенов"],
+    ["voyage-law-2","Эмбеддинги","Первые 50 млн токенов"],
+    ["rerank-3","Ранжирование","Первые 200 млн токенов"]
+  ]
+};
+documentedOffers["Jina AI"]={
+  checked:"2026-12-19",source:"https://jina.ai/reader/",
+  note:"Пакет Toy Experiment предназначен для некоммерческого использования.",
+  rows:[["Jina Reader","Текст","10 млн токенов в бесплатном пакете"]]
+};
+documentedOffers["Cohere"]={
+  checked:"2026-12-19",source:"https://docs.cohere.com/v1/docs/rate-limits",
+  note:"Пробные ключи ограничены 1 000 вызовами в месяц. Производственные ключи платные.",
+  rows:[]
+};
+quotaOffers.push(
+  {provider:"Voyage AI",kind:"trial",amount:200000000,unit:"tokens",period:"unknown",scope:"voyage-4 и ряд моделей",source:"https://docs.voyageai.com/docs/pricing",note:"Начальный объём на аккаунт. После исчерпания действует платный тариф."},
+  {provider:"Jina AI",kind:"trial",amount:10000000,unit:"tokens",period:"unknown",scope:"Toy Experiment",source:"https://jina.ai/reader/",note:"Бесплатный пакет для некоммерческого использования."}
+);

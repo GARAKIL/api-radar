@@ -18,6 +18,8 @@ function mergeCatalogProviders(curated,community){
   }
   // Public listings require a dated documentation review of the access tier.
   // Community discoveries remain in the source snapshot until reviewed.
-  return result.filter(p=>["free","trial"].includes(p.type)&&!!p.reviewed&&
-    typeof p.limit==="string"&&!/квота не подтверждена/i.test(p.limit));
+  return result.filter(p=>(["free","trial"].includes(p.type)&&!!p.reviewed&&
+    typeof p.limit==="string"&&!/квота не подтверждена/i.test(p.limit))||
+    (p.type==="community"&&["free","trial"].includes(p.accessClaim)&&
+      typeof p.reportedTerms==="string"&&!!p.reportedTerms&&!!p.termsSourceUrl));
 }

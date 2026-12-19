@@ -2,7 +2,7 @@ const merged=mergeCatalogProviders(providers,communityCatalog.sites);
 providers.splice(0,providers.length,...merged);
 const $=s=>document.querySelector(s);
 const types={free:"Бесплатный уровень",trial:"Пробный доступ",unknown:"Не подтверждён",community:"Каталог сообщества"};
-function isFreeListing(p){return p.type==="free"||(p.type==="community"&&p.accessClaim==="free");}
+function isFreeListing(p){return p.type==="free";}
 const pageSize=100;
 let visibleLimit=pageSize;
 let urlUpdateTimer;
@@ -140,10 +140,13 @@ function render(){
     b.setAttribute("aria-pressed",String(tag?selectedTags.size===1&&selectedTags.has(tag):selectedTags.size===0));
   });
   const region=$("#region").value;
-  $("#free-explanation").hidden=access!=="free";
+  $("#free-explanation").hidden=!["free","reported-free"].includes(access);
+  $("#free-explanation").textContent=access==="reported-free"
+    ?"Эти квоты указаны сторонними каталогами. Проверьте условия у провайдера."
+    :"Бесплатные квоты по документации. Условия зависят от модели и аккаунта.";
   const activeFilters=Number(region!=="all")+Number(access!=="all")+selectedTags.size;
   $("#filter-active").textContent=activeFilters?String(activeFilters):"";
-  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||(access==="free"?isFreeListing(p):access==="trial"?p.type==="trial"||(p.type==="community"&&p.accessClaim==="trial"):p.type===access)||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
+  const matches=providers.filter(p=>(region==="all"||p.region===region)&&(access==="all"||(access==="free"?isFreeListing(p):access==="reported-free"?p.type==="community"&&p.accessClaim==="free":access==="trial"?p.type==="trial"||(p.type==="community"&&p.accessClaim==="trial"):p.type===access)||(access==="documented"&&!!p.offer))&&[...selectedTags].every(t=>p.tags.includes(t)))
     .map(p=>({p,score:catalogSearchScore(p,q)})).filter(x=>x.score>=0);
   if($("#sort").value==="name")matches.sort((a,b)=>a.p.name.localeCompare(b.p.name));
   else matches.sort((a,b)=>b.score-a.score||Number(a.p.region==="community")-Number(b.p.region==="community")||
@@ -224,7 +227,7 @@ window.addEventListener("hashchange",navigate);
 if(typeof window.location?.search==="string"){
   const params=new URLSearchParams(window.location.search);
   $("#search").value=(params.get("q")||"").slice(0,200);
-  for(const [id,allowed] of [["region",["all","china","global","community"]],["access",["all","documented","free","trial","unknown","community"]],["sort",["default","name"]]]){
+  for(const [id,allowed] of [["region",["all","china","global","community"]],["access",["all","documented","free","reported-free","trial","unknown","community"]],["sort",["default","name"]]]){
     if(allowed.includes(params.get(id)))$("#"+id).value=params.get(id);
   }
   const tags=new Set((params.get("tags")||"").split(","));

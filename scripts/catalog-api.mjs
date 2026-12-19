@@ -14,6 +14,7 @@ export function makeCatalog(providers,offers,updatedAt){
       offer:offers[p.name]||null,reportedModels:p.models||[],
       reportedModelsSource:p.modelsSource||null,reportedModelsSourceUrl:p.modelsSourceUrl||null,reportedTerms:p.reportedTerms||null,
       reportedTermsSource:p.termsSource||null,reportedTermsSourceUrl:p.termsSourceUrl||null,
+      communityAccessClaim:p.accessClaim||null,
       generationVerified:false};
   });
   const unique=[...new Map(items.map(p=>[p.id,p])).values()];

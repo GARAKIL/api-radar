@@ -31,4 +31,5 @@ const filter=vm.runInNewContext(quotaScript+";filterQuotas");
 assert.ok(catalog.quotas.length>=5);
 assert.ok(filter(catalog.quotas,{unit:"tokens",min:"1000000"}).every(q=>q.amount>=1000000));
 assert.ok(!catalog.quotas.some(q=>q.provider==="OpenMinds 公益站"));
-assert.ok(catalog.providers.every(p=>["free","trial"].includes(p.type)&&p.evidence.reviewedAt));
+assert.ok(catalog.providers.every(p=>["free","trial"].includes(p.type)?!!p.evidence.reviewedAt:
+  p.type==="community"&&["free","trial"].includes(p.communityAccessClaim)&&!!p.reportedTermsSourceUrl));
